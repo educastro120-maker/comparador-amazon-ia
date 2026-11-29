@@ -3663,5 +3663,41 @@
     "video_fecha": "2026-11-29",
     "video_estado": "auto",
     "video_posicion": "final"
+  },
+  "samsung-galaxy-a37": {
+    "categoria": "smartphone",
+    "marca": "Samsung",
+    "modelo": "Galaxy A37",
+    "titulo": "Samsung Galaxy A37 5G Awesome Graygreen 8 GB RAM 256 GB almacenamiento",
+    "url_post": "https://topcomparador.es/?p=1982",
+    "post_id": 1982,
+    "link_afiliado": "https://www.amazon.es/s?k=Samsung+Galaxy+A37&tag=topcomparad00-21",
+    "tiene_link_corto": false,
+    "precio": "295.71€",
+    "imagen": "",
+    "tiene_imagen": false,
+    "resumen": "El Samsung Galaxy A37 5G se posiciona como uno de los smartphones de gama media más completos y equilibrados del mercado actual. Destaca de forma sobresaliente por integrar funciones avanzadas de IA agéntica y un procesador Exynos de alta eficiencia energética, garantizando un rendimiento fluido y optimizado. Su sistema fotográfico incluye una triple cámara trasera con tecnología de vídeo de night",
+    "badge": "GAMA MEDIA CON IA AGÉNTICA",
+    "puntuacion": 9.4,
+    "fecha": "2026-11-29",
+    "fecha_lanzamiento": "2026-00"
+  },
+  "samsung-galaxy-a57-2026": {
+    "categoria": "smartphone",
+    "marca": "Samsung",
+    "modelo": "Galaxy A57 (2026)",
+    "titulo": "Samsung Galaxy A57 2026 Calidad-precio Exynos 2400 Triple Cámara 4900 mAh",
+    "url_post": "https://topcomparador.es/?p=1983",
+    "post_id": 1983,
+    "link_afiliado": "https://www.amazon.es/s?k=Samsung+Galaxy+A57+2026&tag=topcomparad00-21",
+    "tiene_link_corto": false,
+    "precio": "399.99€",
+    "imagen": "",
+    "tiene_imagen": false,
+    "resumen": "El Samsung Galaxy A57 (2026) se posiciona como una de las opciones más atractivas e inteligentes dentro de la gama media actual, destacando por integrar especificaciones técnicas sobresalientes a un precio muy competitivo desde 399,99 euros. Este dispositivo incorpora el potente procesador Exynos 2400, garantizando una fluidez excepcional en el sistema operativo y tareas exigentes. Su apartado mul",
+    "badge": "LÍDER EN CALIDAD-PRECIO",
+    "puntuacion": 9.4,
+    "fecha": "2026-11-29",
+    "fecha_lanzamiento": "2026-00"
   }
 }
