@@ -1535,7 +1535,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://www.xatakamovil.com/guias-de-compra/mejor-movil-samsung-calidad-precio",
       "https://www.xataka.com/seleccion/que-movil-samsung-comprar-2026-recomendacion-cada-rango-precio",
@@ -1545,7 +1545,8 @@
       "https://www.samsung.com/es/smartphones/galaxy-s"
     ],
     "descubierto_el": "2026-11-29",
-    "verificar": true
+    "verificar": true,
+    "publicado_el": "2026-11-30"
   },
   {
     "marca": "Samsung",
@@ -1559,7 +1560,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://www.xatakamovil.com/guias-de-compra/mejor-movil-samsung-calidad-precio",
       "https://www.xataka.com/seleccion/que-movil-samsung-comprar-2026-recomendacion-cada-rango-precio",
@@ -1569,7 +1570,8 @@
       "https://www.samsung.com/es/smartphones/galaxy-s"
     ],
     "descubierto_el": "2026-11-29",
-    "verificar": true
+    "verificar": true,
+    "publicado_el": "2026-11-30"
   },
   {
     "marca": "Honor",
@@ -1594,5 +1596,155 @@
     ],
     "descubierto_el": "2026-11-29",
     "verificar": true
+  },
+  {
+    "marca": "Motorola",
+    "modelo_corto": "Moto G17",
+    "busqueda": "Motorola Moto G17",
+    "titulo": "Motorola Moto G17 Smartphone Sensor 50 MP Pantalla 6,78 Pulgadas",
+    "especificaciones": "Este dispositivo de acceso integra un conjunto fotográfico capitaneado por un sensor Sony LYTIA 600 de 50 megapíxeles, en combinación con un ultra gran angular y una cámara frontal de 32 megapíxeles. Su estructura se complementa con paneles de 6,78 pulgadas que ofrecen mayor brillo respecto a ediciones anteriores, además de incluir especificaciones de resistencia frente al agua y al polvo.",
+    "precio": "199.00€",
+    "fecha_lanzamiento": "2026-01",
+    "categoria": "smartphone",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.zonamovilidad.es/imprimir-noticia.asp?noti=41047",
+      "https://www.larazon.es/tecnologia-consumo/compras/mejores-moviles-motorola.html",
+      "https://www.chollometro.com/categorias/smartphones-lenovo-motorola",
+      "https://computerhoy.20minutos.es/moviles/motorola-actualiza-su-gama-media-con-pantallas-mas-brillantes-estos-4-nuevos-moviles_6925194_0.html",
+      "https://www.larazon.es/tags/motorola",
+      "https://phonesdata.com/es/compare/motorola-edge-70-fusion-5465326-vs-motorola-edge-70-pro-5465863"
+    ],
+    "descubierto_el": "2026-11-30",
+    "verificar": true,
+    "publicado_el": "2026-11-30"
+  },
+  {
+    "marca": "OnePlus",
+    "modelo_corto": "15",
+    "busqueda": "OnePlus 15",
+    "titulo": "OnePlus 15 Snapdragon 8 Elite 7.300 mAh Batería Pantalla 165 Hz",
+    "especificaciones": "El OnePlus 15 cuenta con un procesador Snapdragon 8 Elite y una batería de 7.300 mAh con carga de 120W. Su pantalla OLED es de 6,78 pulgadas con una tasa de refresco adaptativa de 1 a 120 Hz y hasta 165 Hz en juegos, alcanzando 1800 nits HBM, con 10 bits y protección Gorilla Glass Victus 2. En el apartado fotográfico incluye triple cámara de 50 MP, destacando un teleobjetivo de 3,5x. Ofrece 4 versiones de Android y 6 años de seguridad. Su precio de lanzamiento en España fue de 979 euros, estando disponible en tiendas desde 729,99 euros.",
+    "precio": "979.00€",
+    "fecha_lanzamiento": "2025-11",
+    "categoria": "smartphone",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://androidpremium.es/mejores-oneplus-2026",
+      "https://androidpremium.es/por-que-esta-cayendo-oneplus",
+      "https://ahoraeg.com/radar/mejores-moviles-oneplus",
+      "https://smmart.es/mejores-marcas-moviles-chinos/oneplus",
+      "https://androidpremium.es/oneplus-absorbido-por-oppo-2026",
+      "https://www.chollometro.com/categorias/smartphones-oneplus"
+    ],
+    "descubierto_el": "2026-11-30",
+    "verificar": true,
+    "publicado_el": "2026-11-30"
+  },
+  {
+    "marca": "OnePlus",
+    "modelo_corto": "13",
+    "busqueda": "OnePlus 13",
+    "titulo": "OnePlus 13 Snapdragon 8 Elite 6.000 mAh Carga 100W Cámara Hasselblad",
+    "especificaciones": "El modelo OnePlus 13 integra el procesador Snapdragon 8 Elite y una batería de 6.000 mAh con carga por cable de 100W que se completa en 36 minutos, además de carga inalámbrica de 50W AirVOOC. Su precio de venta original en España se sitúa entre los 685 y 734 euros, con tarifas específicas de 1.029 euros para el almacenamiento de 256 GB y 1.179 euros para la versión de 512 GB. En el apartado multimedia y fotográfico incorpora triple cámara de 50 MP firmada por Hasselblad.",
+    "precio": "1029.00€",
+    "fecha_lanzamiento": "",
+    "categoria": "smartphone",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://androidpremium.es/mejores-oneplus-2026",
+      "https://androidpremium.es/por-que-esta-cayendo-oneplus",
+      "https://ahoraeg.com/radar/mejores-moviles-oneplus",
+      "https://smmart.es/mejores-marcas-moviles-chinos/oneplus",
+      "https://androidpremium.es/oneplus-absorbido-por-oppo-2026",
+      "https://www.chollometro.com/categorias/smartphones-oneplus"
+    ],
+    "descubierto_el": "2026-11-30",
+    "verificar": true,
+    "publicado_el": "2026-11-30"
+  },
+  {
+    "marca": "OnePlus",
+    "modelo_corto": "13R",
+    "busqueda": "OnePlus 13R",
+    "titulo": "OnePlus 13R Snapdragon 8 Gen 3 6.000 mAh Batería Carga 80W",
+    "especificaciones": "El OnePlus 13R funciona con el procesador Snapdragon 8 Gen 3 y cuenta con una batería de 6.000 mAh con carga de 80W, completando el ciclo en aproximadamente 52 minutos, sin soporte para carga inalámbrica. Su precio de lanzamiento en España se estableció en 769 euros. En la parte fotográfica incluye sensores de 50, 50 y 8 MP.",
+    "precio": "769.00€",
+    "fecha_lanzamiento": "",
+    "categoria": "smartphone",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://androidpremium.es/mejores-oneplus-2026",
+      "https://androidpremium.es/por-que-esta-cayendo-oneplus",
+      "https://ahoraeg.com/radar/mejores-moviles-oneplus",
+      "https://smmart.es/mejores-marcas-moviles-chinos/oneplus",
+      "https://androidpremium.es/oneplus-absorbido-por-oppo-2026",
+      "https://www.chollometro.com/categorias/smartphones-oneplus"
+    ],
+    "descubierto_el": "2026-11-30",
+    "verificar": true,
+    "publicado_el": "2026-11-30"
+  },
+  {
+    "marca": "OnePlus",
+    "modelo_corto": "Nord 5",
+    "busqueda": "OnePlus Nord 5",
+    "titulo": "OnePlus Nord 5 Snapdragon 8s 3 Gen Pantalla 144Hz 5200 mAh",
+    "especificaciones": "El OnePlus Nord 5 incorpora el procesador Snapdragon 8s Gen 3 junto con opciones de 8 o 12 GB de RAM LPDDR5X y almacenamiento UFS 3.1 de hasta 512 GB. Posee una pantalla AMOLED de 6,83 pulgadas a 144 Hz con resolución 1.5K, brillo máximo de 1800 nits, protección Gorilla Glass 7i y frecuencia táctil de 3000 Hz. Cuenta con un cuerpo de 211 g, resistencia IP65, batería de 5200 mAh con carga rápida de 80W SUPERVOOC, cámara principal Sony LYT-700 de 50 MP con OIS, ultra gran angular de 8 MP y cámara frontal de 50 MP.",
+    "precio": "Consultar",
+    "fecha_lanzamiento": "",
+    "categoria": "smartphone",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://androidpremium.es/mejores-oneplus-2026",
+      "https://androidpremium.es/por-que-esta-cayendo-oneplus",
+      "https://ahoraeg.com/radar/mejores-moviles-oneplus",
+      "https://smmart.es/mejores-marcas-moviles-chinos/oneplus",
+      "https://androidpremium.es/oneplus-absorbido-por-oppo-2026",
+      "https://www.chollometro.com/categorias/smartphones-oneplus"
+    ],
+    "descubierto_el": "2026-11-30",
+    "verificar": true,
+    "publicado_el": "2026-11-30"
+  },
+  {
+    "marca": "OnePlus",
+    "modelo_corto": "15R",
+    "busqueda": "OnePlus 15R",
+    "titulo": "OnePlus 15R Snapdragon 8 Gen 5 7400mAh Pantalla 165Hz",
+    "especificaciones": "El OnePlus 15R monta el procesador Snapdragon 8 Gen 5 con CPU Oryon hasta 3,8 GHz, acompañado de 12 GB de RAM LPDDR5X y almacenamiento UFS 4.1 de 256 o 512 GB. Su pantalla AMOLED es de 6,83 pulgadas con 450 ppi, 1800 nits HBM, 10 bits, 100% DCI-P3, Gorilla Glass 7i y refresco adaptativo con pasos de 60, 90, 120, 144 y 165 Hz. Dispone de una batería de 7400 mAh y triple cámara de 50 MP.",
+    "precio": "Consultar",
+    "fecha_lanzamiento": "",
+    "categoria": "smartphone",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://androidpremium.es/mejores-oneplus-2026",
+      "https://androidpremium.es/por-que-esta-cayendo-oneplus",
+      "https://ahoraeg.com/radar/mejores-moviles-oneplus",
+      "https://smmart.es/mejores-marcas-moviles-chinos/oneplus",
+      "https://androidpremium.es/oneplus-absorbido-por-oppo-2026",
+      "https://www.chollometro.com/categorias/smartphones-oneplus"
+    ],
+    "descubierto_el": "2026-11-30",
+    "verificar": true,
+    "publicado_el": "2026-11-30"
   }
 ]
