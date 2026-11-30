@@ -7,7 +7,7 @@
   },
   "tavily": {
     "mes": "2026-11",
-    "creditos": 256
+    "creditos": 260
   },
   "smartwatch": {
     "indice": 11,
@@ -22,10 +22,10 @@
     "ultima_ejecucion": "2026-11-27"
   },
   "smartphone:alta": {
-    "indice": 8,
+    "indice": 10,
     "fallos": 0,
-    "vueltas": 4,
-    "ultima_ejecucion": "2026-11-28"
+    "vueltas": 5,
+    "ultima_ejecucion": "2026-11-30"
   },
   "smartphone:nicho:plegables": {
     "indice": 12,
