@@ -20,7 +20,7 @@ from generar_paginas_etiqueta import paginar, fila_de_post
 
 WP, AUTH = gr.WP_URL, (gr.WP_USER, gr.WP_APP_PASSWORD)
 RUTA_CFG = os.path.join(gr.CARPETA_DATOS, "paginas_categoria.json")
-DISENO_CAT = "1"
+DISENO_CAT = "2"
 MARCA = "<!-- tc-cat:{} -->"
 ORDEN_GRUPOS = ["Por precio", "Por uso y necesidad", "Los más vendidos", "Novedades"]
 esc = gr.esc
@@ -102,52 +102,57 @@ def medios_de(ids):
 
 
 def tarjeta_top(titulo, desc, pagina, medios):
+    """Tarjeta compacta. Los enlaces son inline (imagen y título por separado): un <a> que envuelve <div> lo rompe el editor de WordPress."""
     img = medios.get(pagina.get("featured_media"), "")
-    imagen = (f'<img src="{esc(img)}" alt="{esc(titulo)}" loading="lazy" style="width:100%;height:150px;object-fit:cover;border-radius:8px 8px 0 0;display:block;">'
-              if img else '<div style="height:150px;background:linear-gradient(135deg,#0f172a,#334155);border-radius:8px 8px 0 0;"></div>')
-    texto = gr.recortar_frase(desc, 120) if desc else "Compara los mejores modelos de esta selección."
-    return (f'<a href="{esc(pagina["link"])}" style="text-decoration:none;color:inherit;border:1px solid #e2e8f0;border-radius:10px;background:#fff;'
-            f'display:flex;flex-direction:column;overflow:hidden;">{imagen}<div style="padding:12px;display:flex;flex-direction:column;gap:6px;flex:1;">'
-            f'<strong style="font-size:1.02em;line-height:1.3;">{esc(titulo)}</strong>'
-            f'<span style="font-size:.85em;color:#475569;line-height:1.45;">{esc(texto)}</span>'
-            f'<span style="margin-top:auto;font-weight:bold;color:#0284c7;font-size:.9em;">Ver el Top →</span></div></a>')
+    href = esc(pagina["link"])
+    imagen = (f'<a href="{href}" style="display:block;line-height:0;"><img src="{esc(img)}" alt="{esc(titulo)}" loading="lazy" '
+              f'style="width:100%;height:92px;object-fit:cover;border-radius:7px 7px 0 0;display:block;margin:0;"></a>'
+              if img else f'<a href="{href}" style="display:block;height:92px;background:linear-gradient(135deg,#0f172a,#334155);border-radius:7px 7px 0 0;"></a>')
+    texto = gr.recortar_frase(desc, 95) if desc else ""
+    desc_h = f'<p style="margin:0;font-size:.78em;color:#475569;line-height:1.35;">{esc(texto)}</p>' if texto else ""
+    return (f'<div style="border:1px solid #e2e8f0;border-radius:8px;background:#fff;overflow:hidden;display:flex;flex-direction:column;">{imagen}'
+            f'<div style="padding:8px 10px 10px;display:flex;flex-direction:column;gap:4px;flex:1;">'
+            f'<a href="{href}" style="font-weight:700;font-size:.88em;line-height:1.25;color:#0f172a;text-decoration:none;">{esc(titulo)}</a>{desc_h}'
+            f'<a href="{href}" style="margin-top:auto;font-weight:700;color:#0284c7;font-size:.78em;text-decoration:none;">Ver el Top →</a></div></div>')
 
 
 def tarjeta_analisis(f):
-    img = (f'<div style="text-align:center;"><img src="{esc(f["imagen"])}" alt="{esc(f["nombre"])}" loading="lazy" referrerpolicy="no-referrer" '
-           f'style="height:120px;max-width:100%;object-fit:contain;"></div>') if f.get("imagen") else ""
-    precio = f'<div style="font-size:.85em;"><span style="color:#64748b;">Precio orientativo:</span> <strong style="color:#b12704;">{esc(f["precio"])}</strong></div>' if f.get("precio") else ""
-    return (f'<a href="{esc(f["analisis"])}" style="text-decoration:none;color:inherit;border:1px solid #e2e8f0;border-radius:10px;padding:12px;background:#fff;'
-            f'display:flex;flex-direction:column;gap:6px;">{img}<strong style="font-size:.98em;line-height:1.3;">{esc(f["nombre"])}</strong>{precio}'
-            f'<span style="margin-top:auto;font-weight:bold;color:#0284c7;font-size:.85em;">Leer el análisis →</span></a>')
+    href = esc(f["analisis"])
+    img = (f'<a href="{href}" style="display:block;text-align:center;line-height:0;"><img src="{esc(f["imagen"])}" alt="{esc(f["nombre"])}" loading="lazy" '
+           f'referrerpolicy="no-referrer" style="height:84px;max-width:100%;object-fit:contain;margin:0 auto;display:inline-block;"></a>') if f.get("imagen") else ""
+    precio = (f'<span style="font-size:.78em;color:#b12704;font-weight:700;">{esc(f["precio"])}</span>') if f.get("precio") else ""
+    return (f'<div style="border:1px solid #e2e8f0;border-radius:8px;padding:8px 10px;background:#fff;display:flex;flex-direction:column;gap:4px;">{img}'
+            f'<a href="{href}" style="font-weight:700;font-size:.82em;line-height:1.25;color:#0f172a;text-decoration:none;">{esc(f["nombre"])}</a>'
+            f'<div style="margin-top:auto;display:flex;justify-content:space-between;align-items:baseline;gap:6px;">{precio}'
+            f'<a href="{href}" style="font-weight:700;color:#0284c7;font-size:.76em;text-decoration:none;white-space:nowrap;">Análisis →</a></div></div>')
 
 
 def construir(c, tops, analisis, medios, nombre_cat):
     slug = c.get("slug") or gr.slugify(c["titulo"])
-    grid_top = "display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;"
-    grid_an = "display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px;"
+    grid_top = "display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;"
+    grid_an = "display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;"
     h = [MARCA.format(slug) + f"<!-- tc-cat-diseno:{DISENO_CAT} -->",
          '<div style="max-width:1100px;margin:0 auto;font-family:system-ui,-apple-system,sans-serif;color:#1e293b;">',
-         f'<p style="font-size:1.05em;line-height:1.7;">{gr.negritas(c.get("intro", ""))}</p>',
-         f'<p><a href="#todos" style="font-weight:bold;">Ver todos los análisis de {esc(nombre_cat.lower())} ↓</a></p>']
+         f'<p style="font-size:1em;line-height:1.6;margin:0 0 8px;">{gr.negritas(c.get("intro", ""))}</p>',
+         f'<p style="margin:0 0 6px;"><a href="#todos" style="font-weight:bold;font-size:.9em;">Ver todos los análisis de {esc(nombre_cat.lower())} ↓</a></p>']
     grupos = {}
     for grupo, titulo, desc, pagina in tops:
         grupos.setdefault(grupo, []).append((titulo, desc, pagina))
     for grupo in ORDEN_GRUPOS + sorted(g for g in grupos if g not in ORDEN_GRUPOS):
         if grupo not in grupos:
             continue
-        h.append(f'<h2 style="margin-top:30px;">{esc(grupo)}</h2><div style="{grid_top}">')
+        h.append(f'<h2 style="margin:22px 0 10px;font-size:1.2em;">{esc(grupo)}</h2><div style="{grid_top}">')
         h += [tarjeta_top(t, d, p, medios) for t, d, p in sorted(grupos[grupo], key=lambda x: x[0].lower())]
         h.append("</div>")
     if not tops:
         h.append('<p style="color:#64748b;">Estamos preparando nuestros Top de esta categoría. Mientras tanto, consulta todos los análisis más abajo.</p>')
     visibles = int(c.get("visibles") or 12)
-    h.append(f'<h2 id="todos" style="margin-top:36px;">Todos los análisis de {esc(nombre_cat.lower())}</h2>')
+    h.append(f'<h2 id="todos" style="margin:28px 0 10px;font-size:1.2em;">Todos los análisis de {esc(nombre_cat.lower())}</h2>')
     h.append(f'<div style="{grid_an}">' + "".join(tarjeta_analisis(f) for f in analisis[:visibles]) + "</div>")
     if len(analisis) > visibles:
         resto = analisis[visibles:]
-        h.append(f'<details style="margin-top:16px;"><summary style="cursor:pointer;font-weight:bold;padding:10px 0;color:#0284c7;">'
-                 f'Ver los {len(resto)} análisis restantes</summary><div style="{grid_an}margin-top:12px;">'
+        h.append(f'<details style="margin-top:10px;"><summary style="cursor:pointer;font-weight:bold;padding:6px 0;color:#0284c7;font-size:.9em;">'
+                 f'Ver los {len(resto)} análisis restantes</summary><div style="{grid_an}margin-top:8px;">'
                  + "".join(tarjeta_analisis(f) for f in resto) + "</div></details>")
     h.append("</div>")
     return "".join(h)
