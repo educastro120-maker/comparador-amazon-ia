@@ -1,5 +1,1 @@
-# Un modelo por línea: categoria | Marca Modelo
-# Ejemplos (bórralos o cámbialos):
-# smartphone | Samsung Galaxy Z Fold7
-# smartphone | Honor Magic V5
-# smartwatch | Garmin Forerunner 970
+# smartphone | Google Pixel 10
