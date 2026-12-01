@@ -358,7 +358,7 @@ def validar(p, hoy, contexto, categoria=None):
     }, ""
 
 
-MODELOS = os.environ.get("DESCUBRIR_MODELOS", "").strip().lower() in ("si", "sí", "1", "true")
+MODO_MODELOS = os.environ.get("DESCUBRIR_MODELOS", "").strip().lower() in ("si", "sí", "1", "true")
 RUTA_DESEADOS = os.path.join(CARPETA_DATOS, "modelos_deseados.txt")   # TÚ: modelos concretos que quieres (ver abajo)
 
 
@@ -444,9 +444,9 @@ def main():
         print("🧪 MODO PRUEBA: se muestra todo pero NO se guarda nada.\n")
 
     try:
-        if MODELOS:
+        if MODO_MODELOS:
             total_nuevos += buscar_modelos_deseados(hoy, estado, cola, publicados, ids_conocidos)
-        for categoria in ([] if MODELOS else CATEGORIAS_ACTIVAS):
+        for categoria in ([] if MODO_MODELOS else CATEGORIAS_ACTIVAS):
             cfg = categorias.info(categoria)   # si no está en el archivo: categoría genérica con búsquedas libres
             pendientes_cat = sum(1 for c in cola if c.get("categoria") == categoria and c.get("estado", "pendiente") == "pendiente")
             minimo = int(cfg.get("cola_minima") or COLA_MINIMA)
