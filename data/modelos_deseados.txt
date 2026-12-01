@@ -1,17 +1,17 @@
-smartphone | Xiaomi Redmi Note 16
-smartphone | Apple iPhone 18 Plus
-smartphone | Apple iPhone 18 Air
-smartphone | Funker C300
-smartwatch | Huawei Watch GT 6
-smartwatch | Huawei Watch GT 6 Pro
-smartwatch | Huawei Watch GT 6
-smartwatch | Xiaomi Smart Band 9
-smartwatch | Xiaomi Smart Band 9 Pro
-smartwatch | Xiaomi Smart Band 10
-smartwatch | Amazfit Cheetah Pro
-smartwatch | Garmin Forerunner 165
-smartwatch | Garmin Forerunner 265
-smartwatch | Garmin Forerunner 570
-smartwatch | Polar Vantage M3
-smartwatch | Polar Vantage V3
-smartwatch | Polar Grit X2 Pro
+# no encontrado: smartphone | Xiaomi Redmi Note 16
+# no encontrado: smartphone | Apple iPhone 18 Plus
+# no encontrado: smartphone | Apple iPhone 18 Air
+# no encontrado: smartphone | Funker C300
+# hecho: smartwatch | Huawei Watch GT 6
+# hecho: smartwatch | Huawei Watch GT 6 Pro
+# hecho: smartwatch | Huawei Watch GT 6
+# hecho: smartwatch | Xiaomi Smart Band 9
+# hecho: smartwatch | Xiaomi Smart Band 9 Pro
+# hecho: smartwatch | Xiaomi Smart Band 10
+# hecho: smartwatch | Amazfit Cheetah Pro
+# hecho: smartwatch | Garmin Forerunner 165
+# hecho: smartwatch | Garmin Forerunner 265
+# hecho: smartwatch | Garmin Forerunner 570
+# hecho: smartwatch | Polar Vantage M3
+# hecho: smartwatch | Polar Vantage V3
+# hecho: smartwatch | Polar Grit X2 Pro
