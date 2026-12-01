@@ -8,30 +8,4 @@ smartphone | Redmi Note 17 Pro Max
 smartphone | POCO C81 Pro
 smartphone | Samsung Galaxy A16
 smartphone | Samsung Galaxy A26
-smartphone | Samsung Galaxy A36
-smartphone | Apple iPhone 18
-smartphone | Apple iPhone 18 Plus
-smartphone | Apple iPhone 18 Air
-smartphone | Samsung Galaxy S26
-smartphone | Honor Magic8 Pro
-smartphone | Motorola Razr Fold
-smartphone | Motorola Razr 60 Ultra
-smartphone | Xiaomi 17 Pro
-smartphone | Funker C200
-smartphone | Funker C300
-smartphone | SPC Stella 3
-smartphone | SPC Zeus 4G
-smartphone | Alcatel TMAX 10+
-smartwatch | Huawei Watch GT 6
-smartwatch | Huawei Watch GT 6 Pro
-smartwatch | Huawei Watch GT 6
-smartwatch | Xiaomi Smart Band 9
-smartwatch | Xiaomi Smart Band 9 Pro
-smartwatch | Xiaomi Smart Band 10
-smartwatch | Amazfit Cheetah Pro
-smartwatch | Garmin Forerunner 165
-smartwatch | Garmin Forerunner 265
-smartwatch | Garmin Forerunner 570
-smartwatch | Polar Vantage M3
-smartwatch | Polar Vantage V3
-smartwatch | Polar Grit X2 Pro
+
