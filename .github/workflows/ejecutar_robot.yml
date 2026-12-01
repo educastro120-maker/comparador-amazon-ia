@@ -108,6 +108,10 @@ jobs:
         continue-on-error: true
         run: python generar_paginas_etiqueta.py
 
+      - name: 6) Páginas de categoría (Top agrupados + todos los análisis)
+        continue-on-error: true
+        run: python generar_paginas_categoria.py
+
       - name: Guardar la memoria (carpeta data/)
         if: always()
         run: |
