@@ -1,16 +1,17 @@
-# no encontrado: smartphone | Xiaomi Redmi Note 16
-# hecho: smartphone | Xiaomi Redmi Note 16 Pro
-# hecho: smartphone | Samsung Galaxy A36
-# hecho: smartphone | Apple iPhone 18
-# no encontrado: smartphone | Apple iPhone 18 Plus
-# no encontrado: smartphone | Apple iPhone 18 Air
-# hecho: smartphone | Samsung Galaxy S26
-# hecho: smartphone | Honor Magic8 Pro
-# hecho: smartphone | Motorola Razr Fold
-# hecho: smartphone | Motorola Razr 60 Ultra
-# hecho: smartphone | Xiaomi 17 Pro
-# hecho: smartphone | Funker C200
-# no encontrado: smartphone | Funker C300
-# hecho: smartphone | SPC Stella 3
-# hecho: smartphone | SPC Zeus 4G
-# hecho: smartphone | Alcatel TMAX 10+
+smartphone | Xiaomi Redmi Note 16
+smartphone | Apple iPhone 18 Plus
+smartphone | Apple iPhone 18 Air
+smartphone | Funker C300
+smartwatch | Huawei Watch GT 6
+smartwatch | Huawei Watch GT 6 Pro
+smartwatch | Huawei Watch GT 6
+smartwatch | Xiaomi Smart Band 9
+smartwatch | Xiaomi Smart Band 9 Pro
+smartwatch | Xiaomi Smart Band 10
+smartwatch | Amazfit Cheetah Pro
+smartwatch | Garmin Forerunner 165
+smartwatch | Garmin Forerunner 265
+smartwatch | Garmin Forerunner 570
+smartwatch | Polar Vantage M3
+smartwatch | Polar Vantage V3
+smartwatch | Polar Grit X2 Pro
