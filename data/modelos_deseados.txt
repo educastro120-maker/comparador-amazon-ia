@@ -1,11 +1,16 @@
-# hecho: smartphone | Google Pixel 10
-# no encontrado: smartphone | Xiaomi Redmi Note 16
-# no encontrado: smartphone | Xiaomi Redmi Note 16 Pro
-# hecho: smartphone | Xiaomi Redmi Note 16 Pro Plus
-# hecho: smartphone | Xiaomi Redmi Note 17
-# hecho: smartphone | Redmi Note 17 Pro
-# hecho: smartphone | Redmi Note 17 Pro Max
-# hecho: smartphone | POCO C81 Pro
-# hecho: smartphone | Samsung Galaxy A16
-# hecho: smartphone | Samsung Galaxy A26
-
+smartphone | Xiaomi Redmi Note 16
+smartphone | Xiaomi Redmi Note 16 Pro
+smartphone | Samsung Galaxy A36
+smartphone | Apple iPhone 18
+smartphone | Apple iPhone 18 Plus
+smartphone | Apple iPhone 18 Air
+smartphone | Samsung Galaxy S26
+smartphone | Honor Magic8 Pro
+smartphone | Motorola Razr Fold
+smartphone | Motorola Razr 60 Ultra
+smartphone | Xiaomi 17 Pro
+smartphone | Funker C200
+smartphone | Funker C300
+smartphone | SPC Stella 3
+smartphone | SPC Zeus 4G
+smartphone | Alcatel TMAX 10+
