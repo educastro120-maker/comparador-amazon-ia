@@ -30,8 +30,8 @@ on:
       marcas:
         description: "Marcas a explorar por categoría en esta ejecución (vacío = las de siempre, 2). Para rellenar gamas, prueba 8"
         default: ""
-      modelos:
-        description: "Modelos de Gemini para redactar las fichas, separados por comas y en orden de preferencia"
+      modelos_ia:
+        description: "NO es para tus modelos de móvil. Modelos de Gemini (IA) para redactar las fichas; déjalo como está"
         default: "gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-3.8-flash"
       videos:
         description: "Añadir vídeos de YouTube a los borradores: si, prueba (solo muestra), no"
@@ -66,7 +66,7 @@ jobs:
       TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
       # Ejecuciones automáticas (sin formulario): 'prueba' hasta que cambies esta palabra por 'si'
       DESCUBRIR_MARCAS: ${{ github.event.inputs.marcas }}
-      GEMINI_MODELS: ${{ github.event.inputs.modelos || 'gemini-3.8-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite' }}
+      GEMINI_MODELS: ${{ github.event.inputs.modelos_ia || 'gemini-3.8-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite' }}
       DESCUBRIR_MODELOS: ${{ github.event.inputs.modelos_concretos }}
       DESCUBRIR_NICHO: ${{ github.event.inputs.nicho }}
       DESCUBRIR_GAMA: ${{ github.event.inputs.gama }}
