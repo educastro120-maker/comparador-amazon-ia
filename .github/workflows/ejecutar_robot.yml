@@ -21,6 +21,9 @@ on:
       gama:
         description: "Opcional: buscar solo una gama de precio (economica, media o alta). Vacío = cualquiera"
         default: ""
+      modelos_concretos:
+        description: "si = busca solo los modelos listados en data/modelos_deseados.txt (ignora marcas, gama y nicho)"
+        default: "no"
       nicho:
         description: "Opcional: buscar para un tema (smartphone: plegables, resistentes-golpes, resistentes-agua, sonido, carga-rapida, bateria, jugar, pantalla, compactos, mayores, novedades; smartwatch: novedades)"
         default: ""
@@ -64,6 +67,7 @@ jobs:
       # Ejecuciones automáticas (sin formulario): 'prueba' hasta que cambies esta palabra por 'si'
       DESCUBRIR_MARCAS: ${{ github.event.inputs.marcas }}
       GEMINI_MODELS: ${{ github.event.inputs.modelos || 'gemini-3.8-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite' }}
+      DESCUBRIR_MODELOS: ${{ github.event.inputs.modelos_concretos }}
       DESCUBRIR_NICHO: ${{ github.event.inputs.nicho }}
       DESCUBRIR_GAMA: ${{ github.event.inputs.gama }}
       DESCUBRIR_ENFOQUE: ${{ github.event.inputs.enfoque || 'mixto' }}
