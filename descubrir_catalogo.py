@@ -358,6 +358,81 @@ def validar(p, hoy, contexto, categoria=None):
     }, ""
 
 
+MODELOS = os.environ.get("DESCUBRIR_MODELOS", "").strip().lower() in ("si", "sí", "1", "true")
+RUTA_DESEADOS = os.path.join(CARPETA_DATOS, "modelos_deseados.txt")   # TÚ: modelos concretos que quieres (ver abajo)
+
+
+def _norm(t):
+    return re.sub(r"[^a-z0-9]+", " ", unicodedata.normalize("NFKD", str(t).lower()).encode("ascii", "ignore").decode()).strip()
+
+
+def buscar_modelos_deseados(hoy, estado, cola, publicados, ids_conocidos):
+    """
+    data/modelos_deseados.txt: un modelo por línea con el formato  categoria | Marca Modelo   (ej.: smartphone | Samsung Galaxy Z Fold7).
+    Las líneas que empiezan por # se ignoran. El robot busca cada modelo, lo añade a la cola y marca la línea (# hecho / # no encontrado).
+    """
+    if not os.path.exists(RUTA_DESEADOS):
+        print(f"ℹ️ No existe {RUTA_DESEADOS}. Créalo con líneas del tipo: smartphone | Samsung Galaxy Z Fold7")
+        return 0
+    with open(RUTA_DESEADOS, encoding="utf-8") as fh:
+        lineas = fh.read().splitlines()
+    global ENFOQUE, GAMA
+    ENFOQUE_ANT, GAMA_ANT = ENFOQUE, GAMA
+    ENFOQUE, GAMA = "mixto", ""   # buscando un modelo concreto no se filtra por fecha ni precio
+    nuevos = 0
+    try:
+        for i, linea in enumerate(lineas):
+            if not linea.strip() or linea.strip().startswith("#") or "|" not in linea:
+                continue
+            categoria, modelo = [x.strip() for x in linea.split("|", 1)]
+            categoria = categoria.lower()
+            cfg = categorias.info(categoria)
+            print(f"\n🎯 [{categoria}] Buscando: {modelo}")
+            resultados = buscar_tavily(f"{modelo} España precio características técnicas", estado)
+            if not resultados:
+                print("   ⚠️ Tavily no devolvió resultados (se reintentará en la próxima ejecución).")
+                continue
+            contexto = construir_contexto(resultados)
+            productos = estructurar_con_gemini(cfg["descripcion"], modelo, [], contexto, True)
+            if productos is None:
+                print("   ❌ Gemini no devolvió datos (se reintentará en la próxima ejecución).")
+                continue
+            fichas = _norm(modelo).split()
+            fuentes = [r.get("url", "") for r in resultados if r.get("url")][:6]
+            encontrado = False
+            for p in productos:
+                texto = _norm(f"{p.get('marca', '')} {p.get('modelo_corto', '')} {p.get('busqueda', '')} {p.get('titulo', '')}")
+                if not all(t in texto.split() or t in texto for t in fichas):
+                    continue
+                entrada, motivo = validar(p, hoy, contexto, categoria)
+                if not entrada:
+                    print(f"   ⏭️ Descartado '{p.get('modelo_corto', '?')}': {motivo}")
+                    continue
+                encontrado = True
+                pid = slugify(f"{entrada['marca']} {entrada['modelo_corto']}")
+                if pid in ids_conocidos:
+                    print(f"   ⏭️ Ya conocido: {entrada['marca']} {entrada['modelo_corto']}")
+                    break
+                entrada.update({"categoria": categoria, "link_afiliado": "", "asin": "", "imagen": "", "estado": "pendiente",
+                                "fuentes": fuentes, "descubierto_el": hoy.isoformat(), "verificar": True})
+                cola.append(entrada)
+                ids_conocidos.add(pid)
+                nuevos += 1
+                print(f"   ✅ {'(prueba) ' if MODO_PRUEBA else ''}Añadido a la cola: {entrada['marca']} {entrada['modelo_corto']} ({entrada['precio']})")
+                break
+            if encontrado:
+                lineas[i] = f"# hecho: {linea}"
+            else:
+                print("   ❌ No se encontró una ficha fiable de ese modelo.")
+                lineas[i] = f"# no encontrado: {linea}"
+    finally:
+        ENFOQUE, GAMA = ENFOQUE_ANT, GAMA_ANT
+        if not MODO_PRUEBA:
+            with open(RUTA_DESEADOS, "w", encoding="utf-8") as fh:
+                fh.write("\n".join(lineas) + "\n")
+    return nuevos
+
+
 def main():
     hoy = date.today()
     estado = cargar_json(RUTA_ESTADO, {})
@@ -369,7 +444,9 @@ def main():
         print("🧪 MODO PRUEBA: se muestra todo pero NO se guarda nada.\n")
 
     try:
-        for categoria in CATEGORIAS_ACTIVAS:
+        if MODELOS:
+            total_nuevos += buscar_modelos_deseados(hoy, estado, cola, publicados, ids_conocidos)
+        for categoria in ([] if MODELOS else CATEGORIAS_ACTIVAS):
             cfg = categorias.info(categoria)   # si no está en el archivo: categoría genérica con búsquedas libres
             pendientes_cat = sum(1 for c in cola if c.get("categoria") == categoria and c.get("estado", "pendiente") == "pendiente")
             minimo = int(cfg.get("cola_minima") or COLA_MINIMA)
