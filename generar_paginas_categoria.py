@@ -27,10 +27,10 @@ esc = gr.esc
 
 CFG_POR_DEFECTO = [
     {"categoria": "smartwatch", "titulo": "Smartwatches: los mejores Top y todos los análisis", "slug": "smartwatches-top-y-analisis",
-     "intro": "Encuentra tu **smartwatch** ideal: empieza por nuestros **Top** (por precio, por uso y novedades) o consulta **todos los análisis** de relojes inteligentes y pulseras de actividad que hemos revisado.",
+     "intro": "**{analisis} smartwatches analizados** y **{tops} rankings** para que no falles. Del más económico al más premium, comparamos batería, GPS, salud y precio para que encuentres el **mejor smartwatch para ti** sin perder horas buscando.",
      "orden": "puntuacion", "visibles": 15},
     {"categoria": "smartphone", "titulo": "Smartphones: los mejores Top y todos los análisis", "slug": "smartphones-top-y-analisis",
-     "intro": "Encuentra tu **smartphone** ideal: empieza por nuestros **Top** (por precio, por uso y novedades) o consulta **todos los análisis** de móviles que hemos revisado.",
+     "intro": "**{analisis} móviles analizados** y **{tops} rankings** sin rodeos. Cámara, batería, rendimiento y precio frente a frente para que encuentres el **mejor smartphone para ti**, tanto si buscas un gama alta como una ganga por menos de 200 €.",
      "orden": "puntuacion", "visibles": 15},
 ]
 
@@ -135,17 +135,18 @@ ESTILO = (
     ".tcc-i img{width:100%!important;height:100%!important;object-fit:cover;display:block;margin:0!important;transition:transform .35s ease;}"
     ".tcc-p .tcc-i img{object-fit:contain;padding:8px;box-sizing:border-box;}"
     ".tcc-c:hover .tcc-i img{transform:scale(1.08);}"
-    ".tcc-b{padding:7px 10px 9px;display:flex;flex-direction:column;gap:2px;flex:1;}"
-    ".tcc-t{font-weight:700;font-size:.86em;line-height:1.25;color:#0f172a!important;text-decoration:none!important;min-height:2.5em;"
-    "display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}"
-    ".tcc-d{margin:0!important;font-size:.76em;line-height:1.35;color:#475569;min-height:2.7em;"
-    "display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}"
-    ".tcc-f{margin-top:auto;padding-top:4px;display:flex;justify-content:space-between;align-items:baseline;gap:6px;}"
+    ".tcc-b{padding:6px 10px 8px;display:flex;flex-direction:column;gap:0;flex:1;}"
+    ".tcc-t{display:-webkit-box;margin:0!important;padding:0!important;font-weight:700;font-size:1em;line-height:1.22;color:#0f172a!important;text-decoration:none!important;"
+    "-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}"
+    ".tcc-d{margin:2px 0 0!important;padding:0!important;font-size:.78em;line-height:1.3;color:#475569;"
+    "display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;}"
+    ".tcc-f{margin-top:auto;padding-top:5px;display:flex;justify-content:space-between;align-items:baseline;gap:6px;}"
     ".tcc-l{font-weight:700;color:#0284c7!important;font-size:.76em;text-decoration:none!important;white-space:nowrap;}"
     ".tcc-x{font-size:.78em;font-weight:700;color:#b12704;}"
     ".tcc-n{position:absolute;top:6px;left:6px;background:rgba(15,23,42,.88);color:#fff;font-size:.6em;font-weight:700;letter-spacing:.05em;"
     "text-transform:uppercase;padding:2px 7px;border-radius:10px;line-height:1.4;z-index:1;}"
     ".tcc-h{margin:22px 0 10px!important;font-size:1.2em!important;}"
+    ".tcc-hook{font-size:1.08em;line-height:1.55;margin:0 0 10px;}"
     "</style>"
 )
 
@@ -155,6 +156,7 @@ def tarjeta_top(grupo, titulo, desc, pagina, medios):
     Los enlaces son inline (imagen y título por separado): un <a> que envuelve <div> lo rompe el editor de WordPress."""
     img = medios.get(pagina.get("featured_media"), "")
     href = esc(pagina["link"])
+    titulo = re.sub(r"\s*\([^)]*\)\s*$", "", titulo) or titulo   # sin "(2026)" ni "(menos de 100€)" al final: la descripción ya lo dice
     imagen = (f'<a class="tcc-i" href="{href}"><img src="{esc(img)}" alt="{esc(titulo)}" loading="lazy"></a>' if img
               else f'<a class="tcc-i" href="{href}" style="background:linear-gradient(135deg,#0f172a,#334155);"></a>')
     return (f'<div class="tcc-c"><span class="tcc-n">{esc(grupo)}</span>{imagen}<div class="tcc-b">'
@@ -176,12 +178,12 @@ def construir(c, tops, analisis, medios, nombre_cat):
     slug = c.get("slug") or gr.slugify(c["titulo"])
     h = [MARCA.format(slug) + f"<!-- tc-cat-diseno:{DISENO_CAT} -->", ESTILO,
          '<div style="max-width:1100px;margin:0 auto;font-family:system-ui,-apple-system,sans-serif;color:#1e293b;">',
-         f'<p style="font-size:1em;line-height:1.6;margin:0 0 8px;">{gr.negritas(c.get("intro", ""))}</p>',
+         f'<p class="tcc-hook">{gr.negritas(c.get("intro", "").replace("{analisis}", str(len(analisis))).replace("{tops}", str(len(tops))))}</p>',
          f'<p style="margin:0 0 6px;"><a href="#todos" style="font-weight:bold;font-size:.9em;">Ver todos los análisis de {esc(nombre_cat.lower())} ↓</a></p>']
     orden = {g: i for i, g in enumerate(ORDEN_GRUPOS)}
     tops = sorted(tops, key=lambda t: (orden.get(t[0], 99), t[0], t[1].lower()))
     if tops:
-        h.append(f'<h2 class="tcc-h">Nuestros Top de {esc(nombre_cat.lower())}</h2><div class="tcc-g">'
+        h.append('<div class="tcc-g" style="margin-top:12px;">'
                  + "".join(tarjeta_top(g, t, d, p, medios) for g, t, d, p in tops) + "</div>")
     else:
         h.append('<p style="color:#64748b;">Estamos preparando nuestros Top de esta categoría. Mientras tanto, consulta todos los análisis más abajo.</p>')
