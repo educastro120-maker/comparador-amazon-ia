@@ -123,7 +123,7 @@ def medios_de(ids):
     return medios
 
 
-ASPECTO_TOP = "4/3"   # proporción de la imagen de las tarjetas de los Top (ancho/alto). Más alta = imagen más grande: 1/1 es cuadrada, 3/2 la más baja
+ASPECTO_TOP = "3/2"   # proporción de la imagen de las tarjetas de los Top (ancho/alto). Más alta = imagen más grande: 1/1 es cuadrada, 3/2 la más baja
 ESTILO = (
     "<style>"
     ".tcc-g{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:0;}"
