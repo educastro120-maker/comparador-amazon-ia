@@ -5,7 +5,7 @@
     "slug": "smartwatches-top-y-analisis",
     "intro": "Encuentra tu **smartwatch** ideal: empieza por nuestros **Top** (por precio, por uso y novedades) o consulta **todos los análisis** de relojes inteligentes y pulseras de actividad que hemos revisado.",
     "orden": "puntuacion",
-    "visibles": 12
+    "visibles": 15
   },
   {
     "categoria": "smartphone",
@@ -13,6 +13,6 @@
     "slug": "smartphones-top-y-analisis",
     "intro": "Encuentra tu **smartphone** ideal: empieza por nuestros **Top** (por precio, por uso y novedades) o consulta **todos los análisis** de móviles que hemos revisado.",
     "orden": "puntuacion",
-    "visibles": 12
+    "visibles": 15
   }
 ]
