@@ -2734,7 +2734,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://www.idealo.es/cat/19116F5275156/moviles.html",
       "https://androidpremium.es/mejores-moviles-honor-2026",
@@ -2744,7 +2744,8 @@
       "https://androidphoria.com/android-tag/honor/feed"
     ],
     "descubierto_el": "2026-12-02",
-    "verificar": true
+    "verificar": true,
+    "publicado_el": "2026-12-02"
   },
   {
     "marca": "Honor",
@@ -2758,7 +2759,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://www.idealo.es/cat/19116F5275156/moviles.html",
       "https://androidpremium.es/mejores-moviles-honor-2026",
@@ -2768,7 +2769,8 @@
       "https://androidphoria.com/android-tag/honor/feed"
     ],
     "descubierto_el": "2026-12-02",
-    "verificar": true
+    "verificar": true,
+    "publicado_el": "2026-12-02"
   },
   {
     "marca": "Withings",
