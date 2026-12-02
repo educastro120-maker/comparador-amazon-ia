@@ -60,7 +60,7 @@ def grupo_de(nombre, e):
 
 def leer_paginas():
     return paginar("pages", {"status": "publish,draft,pending,private,future", "context": "edit",
-                             "_fields": "id,slug,status,title,link,featured_media"})
+                             "_fields": "id,slug,status,title,link,featured_media,content"})
 
 
 def descripcion_top(e, titulo, nombre_cat, grupo):
@@ -123,6 +123,7 @@ def medios_de(ids):
     return medios
 
 
+ASPECTO_TOP = "4/3"   # proporción de la imagen de las tarjetas de los Top (ancho/alto). Más alta = imagen más grande: 1/1 es cuadrada, 3/2 la más baja
 ESTILO = (
     "<style>"
     ".tcc-g{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:0;}"
@@ -137,6 +138,7 @@ ESTILO = (
     ".tcc-c:hover{box-shadow:0 8px 20px rgba(15,23,42,.16);transform:translateY(-3px);border-color:#94a3b8;}"
     ".tcc-c .tcc-i{display:block!important;overflow:hidden;line-height:0!important;aspect-ratio:3/2;background:#f1f5f9;line-height:0;}"
     ".tcc-i img{width:100%!important;height:100%!important;object-fit:cover;display:block;margin:0!important;transition:transform .35s ease;}"
+    ".tcc-top .tcc-i{aspect-ratio:" + ASPECTO_TOP + ";}"
     ".tcc-p .tcc-i img{object-fit:contain;padding:8px;box-sizing:border-box;}"
     ".tcc-c:hover .tcc-i img{transform:scale(1.08);}"
     ".tcc-c .tcc-b{padding:7px 10px 9px!important;display:flex;flex-direction:column;gap:0;flex:1;}"
@@ -158,12 +160,12 @@ ESTILO = (
 def tarjeta_top(grupo, titulo, desc, pagina, medios):
     """Tarjeta compacta: imagen con etiqueta del nicho, título justo debajo, descripción de 2 líneas y enlace.
     Los enlaces son inline (imagen y título por separado): un <a> que envuelve <div> lo rompe el editor de WordPress."""
-    img = medios.get(pagina.get("featured_media"), "")
+    img = medios.get(pagina.get("featured_media"), "") or gr.extraer_imagen((pagina.get("content") or {}).get("raw", ""))   # destacada; si no hay, la 1.ª imagen de la página
     href = esc(pagina["link"])
     titulo = re.sub(r"\s*\([^)]*\)\s*$", "", titulo) or titulo   # sin "(2026)" ni "(menos de 100€)" al final: la descripción ya lo dice
     imagen = (f'<a class="tcc-i" href="{href}"><img src="{esc(img)}" alt="{esc(titulo)}" loading="lazy"></a>' if img
               else f'<a class="tcc-i" href="{href}" style="background:linear-gradient(135deg,#0f172a,#334155);"></a>')
-    return (f'<div class="tcc-c"><span class="tcc-n">{esc(grupo)}</span>{imagen}<div class="tcc-b">'
+    return (f'<div class="tcc-c tcc-top"><span class="tcc-n">{esc(grupo)}</span>{imagen}<div class="tcc-b">'
             f'<a class="tcc-t" href="{href}">{esc(titulo)}</a><p class="tcc-d">{esc(desc)}</p>'
             f'<div class="tcc-f"><a class="tcc-l" href="{href}">Ver el Top →</a></div></div></div>')
 
