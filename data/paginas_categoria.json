@@ -3,7 +3,7 @@
     "categoria": "smartwatch",
     "titulo": "Smartwatches: los mejores Top y todos los análisis",
     "slug": "smartwatches-top-y-analisis",
-    "intro": "Encuentra tu **smartwatch** ideal: empieza por nuestros **Top** (por precio, por uso y novedades) o consulta **todos los análisis** de relojes inteligentes y pulseras de actividad que hemos revisado.",
+    "intro": "**{analisis} smartwatches analizados** y **{tops} rankings** para que no falles. Del más económico al más premium, comparamos batería, GPS, salud y precio para que encuentres el **mejor smartwatch para ti** sin perder horas buscando.",
     "orden": "puntuacion",
     "visibles": 15
   },
@@ -11,7 +11,7 @@
     "categoria": "smartphone",
     "titulo": "Smartphones: los mejores Top y todos los análisis",
     "slug": "smartphones-top-y-analisis",
-    "intro": "Encuentra tu **smartphone** ideal: empieza por nuestros **Top** (por precio, por uso y novedades) o consulta **todos los análisis** de móviles que hemos revisado.",
+    "intro": "**{analisis} móviles analizados** y **{tops} rankings** sin rodeos. Cámara, batería, rendimiento y precio frente a frente para que encuentres el **mejor smartphone para ti**, tanto si buscas un gama alta como una ganga por menos de 200 €.",
     "orden": "puntuacion",
     "visibles": 15
   }
