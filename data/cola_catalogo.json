@@ -2796,5 +2796,80 @@
     "descubierto_el": "2026-12-02",
     "verificar": true,
     "publicado_el": "2026-12-02"
+  },
+  {
+    "marca": "Huawei",
+    "modelo_corto": "Pura 90 Pro Max",
+    "busqueda": "Huawei Pura 90 Pro Max",
+    "titulo": "Huawei Pura 90 Pro Max 12 GB RAM OLED LTPO 6.9\" Batería 6000 mAh",
+    "especificaciones": "El smartphone Huawei Pura 90 Pro Max cuenta con una pantalla LTPO OLED de 6.9 pulgadas que ofrece una resolución de 1308 por 2880 píxeles, con una profundidad de color de 1B y protección Kunlun Glass. En su interior integra un procesador Kirin 9030S, acompañado por 12 GB de RAM y una batería de 6000 mAh de tipo Li-Po. El dispositivo tiene unas dimensiones de 164 por 77.1 por 8.1 mm y un peso de 230.5 gramos. Cuenta con conectividad Wi-Fi 802.11 a/b/g/n/ac/6/7 y GPS, entre otras características.",
+    "precio": "810.00€",
+    "fecha_lanzamiento": "2026-04",
+    "categoria": "smartphone",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://nanoreview.net/en/phone-list/all-huawei",
+      "https://phonesdata.com/es/smartphones/huawei",
+      "https://www.amazon.es/huawei-telefono-movil-2026/s?k=huawei+telefono+movil+2026",
+      "https://www.youtube.com/watch?v=4pzLq_K1wok",
+      "https://www.instagram.com/reel/DTaxJnjDP4w?hl=en",
+      "https://tr.todoandroid.es/yeni-huawei-zaten-burada-bize-ne-haber-getiriyorlar"
+    ],
+    "descubierto_el": "2026-12-03",
+    "verificar": true,
+    "publicado_el": "2026-12-03"
+  },
+  {
+    "marca": "Nothing",
+    "modelo_corto": "Phone (4b)",
+    "busqueda": "Nothing Phone (4b) 8GB 128GB",
+    "titulo": "Nothing Phone (4b) 5G - Smartphone de gama media con pantalla AMOLED de 120 Hz, Snapdragon 6 Gen 4 y batería de 5.200 mAh",
+    "especificaciones": "El Nothing Phone (4b) incorpora una pantalla AMOLED de 6,77 pulgadas con resolución Full HD+ de 2.344 × 1.080 píxeles y una tasa de refresco de 120 Hz. En su interior integra el procesador Snapdragon 6 Gen 4 junto con 8 GB de RAM y 128 GB de almacenamiento interno. Está equipado con una batería de 5.200 mAh compatible con carga rápida de 33 W y carga inversa por cable de 7,5 W. Su apartado fotográfico cuenta con una cámara principal de 50 MP con estabilización óptica (OIS) y apertura f/1.8, acompañada de un sensor ultra gran angular de 8 MP y una cámara frontal de 16 MP. Dispone de certificación IP64 de resistencia al polvo y salpicaduras, lector de huellas óptico en pantalla y funciona con Nothing OS 4.1 basado en Android 16.",
+    "precio": "329.00€",
+    "fecha_lanzamiento": "2026-07",
+    "categoria": "smartphone",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.smartphonezine.com/nothing-phone-4b-precio-caracteristicas",
+      "https://comprasmartphone.com/listas/mejores-moviles-nothing",
+      "https://www.chollometro.com/categorias/smartphones-nothing",
+      "https://www.xataka.com/moviles/nothing-phone-4a-phone-4a-pro-caracteristicas-precio-ficha-tecnica",
+      "https://moviltoday.com/nothing-phone-4b-precio-caracteristicas",
+      "https://www.thinkchip.es/comparativas/nothing-phone"
+    ],
+    "descubierto_el": "2026-12-03",
+    "verificar": true,
+    "publicado_el": "2026-12-03"
+  },
+  {
+    "marca": "Mibro",
+    "modelo_corto": "GS Explorer S",
+    "busqueda": "Mibro GS Explorer S",
+    "titulo": "Mibro GS Explorer S Smartwatch Deportivo GPS 10ATM AMOLED",
+    "especificaciones": "El Mibro GS Explorer S es un reloj inteligente diseñado para deportes al aire libre y acuáticos con resistencia 10ATM. Incorpora GPS de doble frecuencia con brújula y barómetro. Ofrece más de 150 modos deportivos, análisis de pádel en 6 dimensiones y llamadas Bluetooth. Su pantalla es AMOLED de 1,32 pulgadas. En cuanto a autonomía, proporciona hasta 20 días de uso diario, 50 días en modo básico y 25 horas de GPS activo.",
+    "precio": "159.00€",
+    "fecha_lanzamiento": "",
+    "categoria": "smartwatch",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.mibrofit.com/es/blogs/all-blogs/best-budget-smartwatch?_pos=1&_sid=b4a138734&_ss=r",
+      "https://www.pccomponentes.com/mibro-gs-explorer-s-smartwatch-estadisticas-padel-gps-10-atm-pantalla-amoled-1-32-autonomia-20-dias-doble-correa-titanium",
+      "https://www.zonamovilidad.es/mvc/amp/noticia/39048",
+      "https://www.muycomputer.com/2025/06/30/mibro-gs-series-relojes-deportivos",
+      "https://www.muycomputer.com/2026/10/15/mibro-aeropace-analisis-smartwatch",
+      "https://www.sportraining.es/2025/07/24/mibro-lanza-su-nueva-serie-de-smartwatches-gs-deportistas"
+    ],
+    "descubierto_el": "2026-12-03",
+    "verificar": true,
+    "publicado_el": "2026-12-03"
   }
 ]
