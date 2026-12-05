@@ -1,19 +1,19 @@
 {
   "smartphone": {
-    "indice": 56,
+    "indice": 58,
     "fallos": 0,
     "vueltas": 2,
-    "ultima_ejecucion": "2026-12-04"
+    "ultima_ejecucion": "2026-12-05"
   },
   "tavily": {
     "mes": "2026-12",
-    "creditos": 108
+    "creditos": 114
   },
   "smartwatch": {
-    "indice": 15,
+    "indice": 16,
     "fallos": 0,
     "vueltas": 0,
-    "ultima_ejecucion": "2026-12-04"
+    "ultima_ejecucion": "2026-12-05"
   },
   "smartphone:economica": {
     "indice": 31,
