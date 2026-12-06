@@ -137,6 +137,9 @@ def main():
         if e.get("pagina_id") and not adoptada:
             print(f"⚠️ {nombre}: la página {e['pagina_id']} indicada en etiquetas.json no existe. Se ignora.")
         existente = adoptada or por_slug.get(slug) or por_titulo.get(slug)
+        if existente and existente.get("status") == "publish":
+            # página visible para el público: solo entran entradas YA publicadas (un borrador daría un enlace roto)
+            filas = [f for f in filas if f.get("status") == "publish"]
         if not filas:
             print(f"— {nombre}: todavía no hay productos con esta etiqueta.")
             continue
