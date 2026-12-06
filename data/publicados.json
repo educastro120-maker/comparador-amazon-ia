@@ -5165,5 +5165,29 @@
     "video_fecha": "2026-12-06",
     "video_estado": "auto",
     "video_posicion": "final"
+  },
+  "motorola-moto-g34-5g": {
+    "categoria": "smartphone",
+    "marca": "Motorola",
+    "modelo": "Moto G34 5G",
+    "titulo": "Motorola Moto G34 5G 169 € altavoces estéreo Dolby Atmos",
+    "url_post": "https://topcomparador.es/?p=2438",
+    "post_id": 2438,
+    "link_afiliado": "https://www.amazon.es/s?k=Motorola+Moto+G34+5G&tag=topcomparad00-21",
+    "tiene_link_corto": false,
+    "precio": "169.00€",
+    "imagen": "",
+    "tiene_imagen": false,
+    "resumen": "El Motorola Moto G34 5G se posiciona como una alternativa sobresaliente dentro de la gama de entrada, destacando por integrar conectividad 5G avanzada a un precio sumamente competitivo de 169 euros. Impulsado por el eficiente procesador Snapdragon 695 5G y acompañado de 128 GB de almacenamiento ampliable, este terminal garantiza una fluidez notable en tareas cotidianas. Su pantalla con tasa de ref",
+    "badge": "MEJOR SMARTPHONE 5G ECONÓMICO",
+    "puntuacion": 9.4,
+    "fecha": "2026-12-06",
+    "fecha_lanzamiento": "",
+    "video_id": "kiSAWRUiwF0",
+    "video_titulo": "Moto G34 5G: ¿Vale la pena? Análisis completo",
+    "video_canal": "TecnoClips",
+    "video_fecha": "2026-12-06",
+    "video_estado": "auto",
+    "video_posicion": "final"
   }
 }

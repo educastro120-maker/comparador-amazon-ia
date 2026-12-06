@@ -3095,5 +3095,30 @@
     "descubierto_el": "2026-12-06",
     "verificar": true,
     "publicado_el": "2026-12-06"
+  },
+  {
+    "marca": "Motorola",
+    "modelo_corto": "Moto G34 5G",
+    "busqueda": "Motorola Moto G34 5G",
+    "titulo": "Motorola Moto G34 5G 169 € altavoces estéreo Dolby Atmos",
+    "especificaciones": "El Motorola Moto G34 5G llega a España con conectividad 5G gracias al procesador Snapdragon 695 5G, acompañado de 4 GB de memoria RAM y 128 GB de almacenamiento interno ampliable mediante tarjeta microSD de hasta 1 TB. Dispone de una pantalla LCD de 6,53 pulgadas con una tasa de refresco de 120 Hz y resolución HD+. En el apartado fotográfico incluye un sensor principal de 50 MP y una lente macro de 2 MP. Viene equipado con el sistema operativo Android 14, lector de huellas lateral, radio FM y unos altavoces estéreo con sonido Dolby Atmos. Su precio oficial de salida es de 169 euros.",
+    "precio": "169.00€",
+    "fecha_lanzamiento": "",
+    "categoria": "smartphone",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.lavanguardia.com/comprar/tecnologia/20260605/11556797/moviles-mejor-sonido-2026-altavoces-estereo-dolby-atmos-colaboraciones-bose-esperabas-encontrar-precio-mkt-alie.html",
+      "https://ww2.movistar.cl/blog/post/dolby-atmos-celulares",
+      "https://www.zonamovilidad.es/sony-xperia-5-caracteristicas-precio-y-ficha-tecnica",
+      "https://gagadget.es/501961-mejor-barra-de-sonido-dolby-atmos",
+      "https://www.xatakandroid.com/moviles-android/motorola-moto-g34-5g-caracteristicas-precio-ficha-tecnica",
+      "https://www.youtube.com/watch?v=nabDHXd9GO0"
+    ],
+    "descubierto_el": "2026-12-06",
+    "verificar": true,
+    "publicado_el": "2026-12-06"
   }
 ]
