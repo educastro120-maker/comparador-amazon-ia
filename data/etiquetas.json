@@ -6,7 +6,8 @@
     "criterio": "",
     "pagina": "auto",
     "min": 0,
-    "max": 200
+    "max": 200,
+    "actualizar": true
   },
   {
     "nombre": "Top Smartphones gama media (entre 200€ y 500€)",
@@ -15,7 +16,8 @@
     "criterio": "",
     "pagina": "auto",
     "min": 200,
-    "max": 500
+    "max": 500,
+    "actualizar": true
   },
   {
     "nombre": "Top smartphones gama alta (más de 500€)",
@@ -24,7 +26,8 @@
     "criterio": "",
     "pagina": "auto",
     "min": 500,
-    "max": ""
+    "max": "",
+    "actualizar": true
   },
   {
     "nombre": "Top smartwatches económicos (menos de 100€)",
@@ -35,7 +38,8 @@
     "min": 0,
     "max": 100,
     "pagina_id": 349,
-    "maximo": 10
+    "maximo": 10,
+    "actualizar": true
   },
   {
     "nombre": "Top smartwatches económicos (menos de 100€)",
@@ -49,7 +53,8 @@
     "maximo": 40,
     "solo_pagina": true,
     "titulo_pagina": "Todos los smartwatches económicos (menos de 100€)",
-    "intro": "Si tu presupuesto es ajustado, aquí tienes **todos los smartwatches económicos por menos de 100 euros** que hemos analizado, no solo los diez mejores. Compara precio, características y puntuación de cada uno para elegir el **smartwatch barato** que mejor encaje con lo que buscas."
+    "intro": "Si tu presupuesto es ajustado, aquí tienes **todos los smartwatches económicos por menos de 100 euros** que hemos analizado, no solo los diez mejores. Compara precio, características y puntuación de cada uno para elegir el **smartwatch barato** que mejor encaje con lo que buscas.",
+    "actualizar": true
   },
   {
     "nombre": "Top Smartwatches gama media (entre 100€ y 300€)",
@@ -58,7 +63,8 @@
     "criterio": "",
     "pagina": "auto",
     "min": 100,
-    "max": 300
+    "max": 300,
+    "actualizar": true
   },
   {
     "nombre": "Top Smartwatches gama alta (más de 300€)",
@@ -67,7 +73,8 @@
     "criterio": "",
     "pagina": "auto",
     "min": 300,
-    "max": ""
+    "max": "",
+    "actualizar": true
   },
   {
     "nombre": "Top novedades en Smartphones",
@@ -130,7 +137,8 @@
     "tipo": "criterio",
     "criterio": "Gama alta: materiales premium (titanio, zafiro), procesador potente, muchas funciones de salud y deporte",
     "pagina": "auto",
-    "pagina_id": 405
+    "pagina_id": 405,
+    "actualizar": true
   },
   {
     "nombre": "Top 10 Smartwatches para deportes",
@@ -159,7 +167,8 @@
     "tipo": "criterio",
     "criterio": "Batería de 5.000 mAh o más y autonomía destacada (aguanta día y medio o más de uso real); la carga rápida suma.",
     "pagina": "auto",
-    "revisar_existentes": true
+    "revisar_existentes": true,
+    "actualizar": true
   },
   {
     "nombre": "Top 10 Smartphones para jugar",
@@ -167,7 +176,8 @@
     "tipo": "criterio",
     "criterio": "Procesador de gama alta o específico para juegos, pantalla de 120 Hz o más, buena refrigeración y batería amplia; incluye móviles gaming.",
     "pagina": "auto",
-    "revisar_existentes": true
+    "revisar_existentes": true,
+    "actualizar": true
   },
   {
     "nombre": "Top 10 Smartphones con mejor pantalla",
@@ -175,7 +185,8 @@
     "tipo": "criterio",
     "criterio": "Panel OLED/AMOLED de alto brillo y 120 Hz o más, con resolución alta y buena calidad de imagen.",
     "pagina": "auto",
-    "revisar_existentes": true
+    "revisar_existentes": true,
+    "actualizar": true
   },
   {
     "nombre": "Top 10 Smartphones compactos",
@@ -183,7 +194,8 @@
     "tipo": "criterio",
     "criterio": "Pantalla de 6,3 pulgadas o menos y tamaño y peso contenidos: se manejan con una mano.",
     "pagina": "auto",
-    "revisar_existentes": true
+    "revisar_existentes": true,
+    "actualizar": true
   },
   {
     "nombre": "Top 10 Smartphones plegables",
@@ -191,7 +203,8 @@
     "tipo": "criterio",
     "criterio": "Móvil plegable (tipo libro o tipo concha).",
     "pagina": "auto",
-    "revisar_existentes": true
+    "revisar_existentes": true,
+    "actualizar": true
   },
   {
     "nombre": "Top 10 Smartphones para mayores",
@@ -199,7 +212,8 @@
     "tipo": "criterio",
     "criterio": "Pantalla grande y legible, interfaz sencilla o modo fácil, batería duradera, altavoz potente o botón SOS; o modelos pensados expresamente para mayores.",
     "pagina": "auto",
-    "revisar_existentes": true
+    "revisar_existentes": true,
+    "actualizar": true
   },
   {
     "nombre": "Top 10 Smartphones con carga rápida",
@@ -207,7 +221,8 @@
     "tipo": "criterio",
     "criterio": "Carga rápida de 45 W o más con cargador compatible, con la potencia indicada en la ficha; la carga inalámbrica suma.",
     "pagina": "auto",
-    "revisar_existentes": true
+    "revisar_existentes": true,
+    "actualizar": true
   },
   {
     "nombre": "Top 10 Smartphones resistentes a golpes",
@@ -215,7 +230,8 @@
     "tipo": "criterio",
     "criterio": "Diseño reforzado contra caídas y golpes: certificación militar MIL-STD-810, vidrio especialmente resistente (Gorilla Glass Victus o similar) o modelo rugerizado.",
     "pagina": "auto",
-    "revisar_existentes": true
+    "revisar_existentes": true,
+    "actualizar": true
   },
   {
     "nombre": "Top 10 Smartphones resistentes al agua",
@@ -223,7 +239,8 @@
     "tipo": "criterio",
     "criterio": "Certificación de resistencia al agua IP67, IP68 o IP69 indicada en la ficha técnica.",
     "pagina": "auto",
-    "revisar_existentes": true
+    "revisar_existentes": true,
+    "actualizar": true
   },
   {
     "nombre": "Top 10 Smartphones con mejor sonido",
@@ -231,6 +248,7 @@
     "tipo": "criterio",
     "criterio": "Altavoces estéreo potentes y de calidad destacada (o certificación de audio), y buena calidad de sonido en llamadas y multimedia.",
     "pagina": "auto",
-    "revisar_existentes": true
+    "revisar_existentes": true,
+    "actualizar": true
   }
 ]
