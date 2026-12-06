@@ -5141,5 +5141,29 @@
     "video_fecha": "2026-12-05",
     "video_estado": "auto",
     "video_posicion": "final"
+  },
+  "vivo-x200-fe": {
+    "categoria": "smartphone",
+    "marca": "Vivo",
+    "modelo": "X200 FE",
+    "titulo": "Vivo X200 FE Móvil Compacto 6,31 Pulgadas 12 GB RAM",
+    "url_post": "https://topcomparador.es/?p=2398",
+    "post_id": 2398,
+    "link_afiliado": "https://www.amazon.es/s?k=Vivo+X200+FE&tag=topcomparad00-21",
+    "tiene_link_corto": false,
+    "precio": "Consultar",
+    "imagen": "",
+    "tiene_imagen": false,
+    "resumen": "El Vivo X200 FE se posiciona como una de las opciones más atractivas y equilibradas del mercado actual para aquellos usuarios que buscan un formato compacto sin renunciar a la máxima potencia. Equipado con una brillante pantalla de 6,31 pulgadas y un sistema fotográfico de tres sensores firmado por la prestigiosa óptica Zeiss, este smartphone destaca por integrar un potente procesador MediaTek Dim",
+    "badge": "MÓVIL COMPACTO DE ALTO RENDIMIENTO",
+    "puntuacion": 9.4,
+    "fecha": "2026-12-06",
+    "fecha_lanzamiento": "",
+    "video_id": "QMCuV3Ptl2I",
+    "video_titulo": "Vivo X200 FE REVIEW, el móvil COMPACTO del año!!!",
+    "video_canal": "Topes de Gama",
+    "video_fecha": "2026-12-06",
+    "video_estado": "auto",
+    "video_posicion": "final"
   }
 }
