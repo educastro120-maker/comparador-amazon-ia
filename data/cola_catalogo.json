@@ -3195,5 +3195,30 @@
     "descubierto_el": "2026-12-06",
     "verificar": true,
     "publicado_el": "2026-12-06"
+  },
+  {
+    "marca": "Fossil",
+    "modelo_corto": "Gen 6",
+    "busqueda": "Fossil Gen 6",
+    "titulo": "Fossil Gen 6 Smartwatch con Pantalla AMOLED, GPS y Wear OS",
+    "especificaciones": "El smartwatch Fossil Gen 6 cuenta con una pantalla AMOLED de 1,28 pulgadas con resolución de 416 x 416 píxeles y una densidad de 326 píxeles por pulgada. Funciona con el procesador Snapdragon Wear 4100+, acompañado de 1 GB de memoria RAM y 8 GB de almacenamiento interno. Incorpora conectividad Bluetooth 5.0 LE, WiFi, GPS y NFC. Su resistencia al agua es de 3 ATM y dispone de tres botones físicos. Entre sus sensores incluye acelerómetro, giroscopio, brújula, altímetro, sensor de ritmo cardíaco con PPG, SpO2, sensor infrarrojo fuera del cuerpo y luz ambiental. Ofrece carga rápida capaz de alcanzar el 80% de la batería en treinta minutos, con una autonomía estimada entre uno y tres días según el modo de gestión energética elegido. Está disponible en tamaños de 42 mm y 44 mm con un grosor de 11,5 mm.",
+    "precio": "299.00€",
+    "fecha_lanzamiento": "2021-09",
+    "categoria": "smartwatch",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.vitonica.com/ecommerce/relojes-deportivos-smartwatches-pulseras-cuantificadoras-para-regalar-san-valentin-17-opciones-fitbit-garmin-polar",
+      "https://www.xataka.com/relojes-inteligentes/fossil-gen-6-caracteristicas-precio-ficha-tecnica/amp",
+      "https://androidphoria.com/gadgets/smartwatches-fossil-6",
+      "https://www.ebay.com/b/Fossil-Smart-Watches/178893/bn_25763032",
+      "https://ve.ebay.com/b/Fossil-GPS-4-GB-Smart-Watches/178893/bn_70644176",
+      "https://www.amazon.com/-/es/Fossil-inteligente-inoxidable-pantalla-t%C3%A1ctil/dp/B09B2XG2RT"
+    ],
+    "descubierto_el": "2026-12-07",
+    "verificar": true,
+    "publicado_el": "2026-12-07"
   }
 ]

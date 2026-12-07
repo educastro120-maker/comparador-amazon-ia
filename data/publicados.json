@@ -5261,5 +5261,29 @@
     "video_fecha": "2026-12-06",
     "video_estado": "auto",
     "video_posicion": "final"
+  },
+  "fossil-gen-6": {
+    "categoria": "smartwatch",
+    "marca": "Fossil",
+    "modelo": "Gen 6",
+    "titulo": "Fossil Gen 6 Smartwatch con Pantalla AMOLED, GPS y Wear OS",
+    "url_post": "https://topcomparador.es/?p=2446",
+    "post_id": 2446,
+    "link_afiliado": "https://www.amazon.es/s?k=Fossil+Gen+6&tag=topcomparad00-21",
+    "tiene_link_corto": false,
+    "precio": "299.00€",
+    "imagen": "",
+    "tiene_imagen": false,
+    "resumen": "El Fossil Gen 6 se posiciona como una opción destacada dentro del ecosistema Wear OS, combinando un diseño elegante con acabados metálicos y especificaciones técnicas muy competentes. Impulsado por el procesador Snapdragon Wear 4100+, ofrece una fluidez notable en la interfaz, respaldado por 1 GB de RAM y 8 GB de almacenamiento interno. Su pantalla AMOLED de alta resolución garantiza una visibilid",
+    "badge": "SMARTWATCH WEAR OS AVANZADO",
+    "puntuacion": 8.8,
+    "fecha": "2026-12-07",
+    "fecha_lanzamiento": "2021-09",
+    "video_id": "9WASn5j_Xxk",
+    "video_titulo": "Fossil Gen 6 Review: High Speeds, Hard Specs, Soft Wear",
+    "video_canal": "MrMobile [Michael Fisher]",
+    "video_fecha": "2026-12-07",
+    "video_estado": "auto",
+    "video_posicion": "final"
   }
 }
