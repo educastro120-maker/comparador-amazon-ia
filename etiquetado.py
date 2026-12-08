@@ -104,6 +104,28 @@ def nombres_para(categoria, precio, ficha_texto, llamar_ia):
     return nombres
 
 
+def _plano(t):
+    import unicodedata
+    return re.sub(r"[^a-z0-9]+", " ", unicodedata.normalize("NFKD", str(t).lower()).encode("ascii", "ignore").decode()).strip()
+
+
+def por_palabras(categoria, texto):
+    """Etiquetas de TU lista pedidas a mano (campo opcional de modelos_deseados.txt: 'sonido, cámara').
+    Cada palabra o frase se busca dentro del nombre de las etiquetas de esa categoría (sin tildes ni mayúsculas)."""
+    out, cat = [], _plano(categoria)
+    for frase in re.split(r"[,;]", str(texto or "")):
+        f = _plano(frase)
+        if not f:
+            continue
+        hallada = [e["nombre"] for e in cargar() if e.get("categoria", "").lower() in ("", cat, cat.rstrip("s")) and f in _plano(e["nombre"])]
+        if not hallada:
+            print(f"   ⚠️ Etiqueta pedida «{frase.strip()}»: no coincide con ninguna etiqueta de {categoria} en etiquetas.json.")
+        for n in hallada:
+            if n not in out:
+                out.append(n)
+    return out
+
+
 def precio_de_contenido(contenido, precio_registro=""):
     """Precio de una entrada: memoria del robot -> 'Precio orientativo' -> 'Precio ...: N €' -> primer 'N €' del texto."""
     if a_numero(precio_registro):
