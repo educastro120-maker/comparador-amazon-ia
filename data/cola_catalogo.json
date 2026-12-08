@@ -3332,7 +3332,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://andro4all.com/moviles-chinos/nubia-z70-ultra-analisis-opinion",
       "https://www.xataka.com/moviles/nubia-z70-ultra-caracteristicas-precio-ficha-tecnica",
@@ -3342,7 +3342,8 @@
       "https://androidphoria.com/moviles/nubia-z70-ultra-todas-las-especificaciones-y-precios"
     ],
     "descubierto_el": "2026-12-08",
-    "verificar": true
+    "verificar": true,
+    "publicado_el": "2026-12-08"
   },
   {
     "marca": "Samsung",
@@ -3439,6 +3440,56 @@
       "https://www.xataka.com/moviles/poco-f8-pro-caracteristicas-precio-ficha-tecnica/amp",
       "https://consejerotech.com/movil/poco-f8-pro",
       "https://www.kimovil.com/es/poco-f8-pro/price/ES"
+    ],
+    "descubierto_el": "2026-12-08",
+    "verificar": true,
+    "publicado_el": "2026-12-08"
+  },
+  {
+    "marca": "Xiaomi",
+    "modelo_corto": "Redmi 15 5G",
+    "busqueda": "Xiaomi Redmi 15 5G",
+    "titulo": "Xiaomi Redmi 15 5G, pantalla 6,9 pulgadas 90 Hz, batería 7.000 mAh",
+    "especificaciones": "Smartphone con pantalla LCD de 6,9 pulgadas a 90 Hz. Equipado con procesador Snapdragon 6s Gen 3. Cuenta con una batería de alta capacidad de 7.000 mAh con carga rápida de 33 W. Ofrece resistencia IP64. Un dispositivo enfocado en la gama de entrada con especificaciones equilibradas para el uso diario.",
+    "precio": "189.99€",
+    "fecha_lanzamiento": "",
+    "categoria": "smartphone",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://tecnoia360.com/que-xiaomi-comprar-en-2026-los-25-modelos-del-mas-barato-al-mas-caro-y-los-gemelos-que-nadie-te-cuenta",
+      "https://tecnoia360.com/smartphones-de-2026-avances-tecnologicos-y-modelos-confirmados-que-llegaran-este-ano",
+      "https://tiendamovilspain.com/blog/mejores-moviles-xiaomi-de-2026-modelos-y-cual-elegir-b94.html",
+      "https://www.xatakamovil.com/otras/el-catalogo-de-xiaomi-en-espana-smartphones-para-todos-los-gustos-desde-99-hasta-499-euros",
+      "https://www.chollometro.com/categorias/smartphones-xiaomi",
+      "https://smmart.es/mejores-marcas-moviles-chinos/xiaomi"
+    ],
+    "descubierto_el": "2026-12-08",
+    "verificar": true,
+    "publicado_el": "2026-12-08"
+  },
+  {
+    "marca": "Casio",
+    "modelo_corto": "Pro Trek Smart WSD-F21HR",
+    "busqueda": "Casio Pro Trek Smart WSD-F21HR",
+    "titulo": "Casio Pro Trek Smart WSD-F21HR con sensor cardíaco y GPS",
+    "especificaciones": "Smartwatch resistente con certificación militar MIL-STD-810G e impermeable hasta 50 metros. Integra sensor de frecuencia cardíaca, GPS compatible con GLONASS y QZSS, y mapas a color offline. Su pantalla de 1.32 pulgadas utiliza tecnología de doble capa, combinando un panel TFT de 320x300px para Wear OS con una capa monocroma para funciones de ahorro energético. Disponible en colores rojo y negro.",
+    "precio": "Consultar",
+    "fecha_lanzamiento": "",
+    "categoria": "smartwatch",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.chollodeportes.com/casio-pro-trek-smart",
+      "https://www.idealo.es/cat/25496F7565641-10142448/smartwatches-y-relojes-inteligentes.html",
+      "https://www.youtube.com/watch?v=iDzrKftQzAE",
+      "https://maroyjoyeros.com/categoria/relojes-casio",
+      "https://www.casio.com/es/watches/types/sport-watches",
+      "https://www.xatakamovil.com/analisis/casio-g-shock-dw-h5600-analisis-caracteristicas-precio-especificaciones"
     ],
     "descubierto_el": "2026-12-08",
     "verificar": true,
