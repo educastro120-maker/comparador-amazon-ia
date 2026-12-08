@@ -1,12 +1,1 @@
-# no encontrado: smartphone | Xiaomi Redmi Note 16
-# no encontrado: smartphone | Apple iPhone 18 Plus
-# no encontrado: smartphone | Apple iPhone 18 Air
-# no encontrado: smartphone | Funker C300
-# hecho: smartphone | Realme GT 7 Pro
-# hecho: smartphone | Xiaomi 15T Pro
-# hecho: smartphone | Motorola Edge 60 Pro
-# hecho: smartphone | Nubia Z70 Ultra
-# hecho: smartphone | Samsung Galaxy S25 Ultra
-# hecho: smartphone | ASUS ROG Phone 9 Pro
-# hecho: smartphone | Samsung Galaxy Z Fold 7
-# hecho: smartphone | POCO F8 Pro
+# smartphone | Samsung Galaxy S26 Ultra | sonido
