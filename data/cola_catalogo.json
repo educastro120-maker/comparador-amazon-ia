@@ -3494,5 +3494,30 @@
     "descubierto_el": "2026-12-08",
     "verificar": true,
     "publicado_el": "2026-12-08"
+  },
+  {
+    "marca": "Redmi",
+    "modelo_corto": "Turbo 5",
+    "busqueda": "Redmi Turbo 5",
+    "titulo": "Xiaomi Redmi Turbo 5 con pantalla AMOLED de 6,59 pulgadas, procesador MediaTek Dimensity 8500 Ultra y batería de 7.560 mAh",
+    "especificaciones": "El smartphone Redmi Turbo 5 cuenta con una pantalla AMOLED de 6,59 pulgadas con una tasa de refresco de 120 Hz y un brillo de pico de 3.500 nits. En su interior integra el procesador MediaTek Dimensity 8500 Ultra, acompañado por una configuración de memoria de 12 GB de RAM y 256 GB de almacenamiento. En el apartado fotográfico dispone de una cámara dual de 50 MP. Destaca especialmente por su gran batería de 7.560 mAh con soporte de carga rápida de 100 W. Su precio se sitúa en 387 €.",
+    "precio": "387.00€",
+    "fecha_lanzamiento": "",
+    "categoria": "smartphone",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://androidpremium.es/mejores-redmi-calidad-precio-2026",
+      "https://www.zonetechonline.com/blog/xiaomi-catalogo-espana-2026",
+      "https://tecnoia360.com/que-xiaomi-comprar-en-2026-los-25-modelos-del-mas-barato-al-mas-caro-y-los-gemelos-que-nadie-te-cuenta",
+      "https://androidpremium.es/mejores-moviles-menos-de-600-euros-2026",
+      "https://computerhoy.20minutos.es/moviles/guia-compra-xiaomi-2026-los-moviles-redmi-poco-recomendados-por-menos-200-300-euros_7016087_0.html",
+      "https://tiendamovilspain.com/blog/mejores-moviles-xiaomi-de-2026-modelos-y-cual-elegir-b94.html"
+    ],
+    "descubierto_el": "2026-12-08",
+    "verificar": true,
+    "publicado_el": "2026-12-08"
   }
 ]

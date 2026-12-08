@@ -5539,5 +5539,29 @@
     "video_fecha": "2026-12-08",
     "video_estado": "auto",
     "video_posicion": "final"
+  },
+  "redmi-turbo-5": {
+    "categoria": "smartphone",
+    "marca": "Redmi",
+    "modelo": "Turbo 5",
+    "titulo": "Xiaomi Redmi Turbo 5 con pantalla AMOLED de 6,59 pulgadas, procesador MediaTek Dimensity 8500 Ultra y batería de 7.560 mAh",
+    "url_post": "https://topcomparador.es/?p=2546",
+    "post_id": 2546,
+    "link_afiliado": "https://www.amazon.es/s?k=Redmi+Turbo+5&tag=topcomparad00-21",
+    "tiene_link_corto": false,
+    "precio": "387.00€",
+    "imagen": "",
+    "tiene_imagen": false,
+    "resumen": "El Xiaomi Redmi Turbo 5 redefine las expectativas de la gama media-alta al integrar una monstruosa batería de 7.560 mAh con carga ultrarrápida de 100 W, ofreciendo una autonomía líder en la industria. Equipado con el potente procesador MediaTek Dimensity 8500 Ultra y 12 GB de RAM, garantiza una fluidez sobresaliente en multitarea y juegos exigentes. Su deslumbrante pantalla AMOLED de 6,59 pulgadas",
+    "badge": "BEST SELLER EN BATERÍA Y RENDIMIENTO",
+    "puntuacion": 9.4,
+    "fecha": "2026-12-08",
+    "fecha_lanzamiento": "",
+    "video_id": "tkHvdDTQG9Y",
+    "video_titulo": "Redmi Turbo 5 After 30 Days Review | Asli Sach | Battery, Camera, Performance Tested",
+    "video_canal": "SparkNherd",
+    "video_fecha": "2026-12-08",
+    "video_estado": "auto",
+    "video_posicion": "final"
   }
 }
