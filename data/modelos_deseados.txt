@@ -1,12 +1,12 @@
-smartphone | Xiaomi Redmi Note 16
-smartphone | Apple iPhone 18 Plus
-smartphone | Apple iPhone 18 Air
-smartphone | Funker C300
-smartphone | Realme GT 7 Pro
-smartphone | Xiaomi 15T Pro
-smartphone | Motorola Edge 60 Pro
-smartphone | Nubia Z70 Ultra
-smartphone | Samsung Galaxy S25 Ultra
-smartphone | ASUS ROG Phone 9 Pro
-smartphone | Samsung Galaxy Z Fold 7
-smartphone | POCO F8 Pro
+# no encontrado: smartphone | Xiaomi Redmi Note 16
+# no encontrado: smartphone | Apple iPhone 18 Plus
+# no encontrado: smartphone | Apple iPhone 18 Air
+# no encontrado: smartphone | Funker C300
+# hecho: smartphone | Realme GT 7 Pro
+# hecho: smartphone | Xiaomi 15T Pro
+# hecho: smartphone | Motorola Edge 60 Pro
+# hecho: smartphone | Nubia Z70 Ultra
+# hecho: smartphone | Samsung Galaxy S25 Ultra
+# hecho: smartphone | ASUS ROG Phone 9 Pro
+# hecho: smartphone | Samsung Galaxy Z Fold 7
+# hecho: smartphone | POCO F8 Pro

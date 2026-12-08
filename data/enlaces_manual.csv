@@ -1,4 +1,5 @@
 ﻿id;categoria;marca;modelo;url_post;link_afiliado;imagen
+asus-rog-phone-9-pro;smartphone;ASUS;ROG Phone 9 Pro;https://topcomparador.es/?p=2494;;
 alcatel-tmax-10;smartphone;Alcatel;TMAX 10+;https://topcomparador.es/?p=2068;;
 apple-iphone-16;smartphone;Apple;iPhone 16;https://topcomparador.es/analisis-y-opinion-apple-iphone-16-128-gb-smartphone-con-apple-intelligence-control-de-camara-y-pantalla-de-61-pulgadas/;;
 apple-iphone-17;smartphone;Apple;iPhone 17;https://topcomparador.es/analisis-y-opinion-apple-iphone-17-256-gb-pantalla-de-63-pulgadas-con-promotion-chip-a19-camara-frontal-center-stage-y-mayor-resistencia-a-los-aranazos/;;
@@ -30,6 +31,7 @@ huawei-pura-80-ultra;smartphone;Huawei;Pura 80 Ultra;https://topcomparador.es/an
 huawei-pura-90-pro-max;smartphone;Huawei;Pura 90 Pro Max;https://topcomparador.es/?p=2305;;
 infinix-smart-20;smartphone;Infinix;Smart 20;https://topcomparador.es/?p=2440;;
 invens-note-tk01;smartphone;Invens;Note TK01;https://topcomparador.es/?p=1807;;
+motorola-edge-60-pro;smartphone;Motorola;Edge 60 Pro;https://topcomparador.es/?p=2492;;
 motorola-edge-70-fusion;smartphone;Motorola;Edge 70 Fusion;https://topcomparador.es/analisis-y-opinion-motorola-edge-70-fusion-5g-8-gb-256-gb-smartphone-con-pantalla-amoled-de-678-pulgadas-a-144-hz-camara-sony-lyt-710-de-50-mp-y-carga-inalambrica/;;
 motorola-moto-g17;smartphone;Motorola;Moto G17;https://topcomparador.es/?p=2008;;
 motorola-moto-g34-5g;smartphone;Motorola;Moto G34 5G;https://topcomparador.es/?p=2438;;
@@ -57,6 +59,7 @@ oneplus-nord-ce-4-lite;smartphone;OnePlus;Nord CE 4 Lite;https://topcomparador.e
 oppo-find-n2-flip;smartphone;Oppo;Find N2 Flip;https://topcomparador.es/?p=1959;;
 poco-f7-pro;smartphone;POCO;F7 Pro;https://topcomparador.es/?p=1596;;
 poco-f7-ultra;smartphone;POCO;F7 Ultra;https://topcomparador.es/?p=1595;;
+poco-f8-pro;smartphone;POCO;F8 Pro;https://topcomparador.es/?p=2496;;
 poco-f8-ultra;smartphone;POCO;F8 Ultra;https://topcomparador.es/?p=1609;;
 poco-m7;smartphone;POCO;M7;https://topcomparador.es/?p=1887;;
 poco-x8-pro;smartphone;POCO;X8 Pro;https://topcomparador.es/?p=1597;;
@@ -74,17 +77,20 @@ samsung-galaxy-a57-2026;smartphone;Samsung;Galaxy A57 (2026);https://topcomparad
 samsung-galaxy-a57-5g;smartphone;Samsung;Galaxy A57 5G;https://topcomparador.es/analisis-y-opinion-samsung-galaxy-a57-5g-256-gb-smartphone-android-de-gama-media-con-pantalla-super-amoled-plus-de-67-pulgadas-ip68-y-anos-de-actualizaciones/;;
 samsung-galaxy-s25;smartphone;Samsung;Galaxy S25;https://topcomparador.es/?p=2007;;
 samsung-galaxy-s25-fe;smartphone;Samsung;Galaxy S25 FE;https://topcomparador.es/?p=2006;;
+samsung-galaxy-s25-ultra;smartphone;Samsung;Galaxy S25 Ultra;https://topcomparador.es/?p=2493;;
 samsung-galaxy-s26-fe;smartphone;Samsung;Galaxy S26 FE;https://topcomparador.es/?p=1920;;
 samsung-galaxy-s26-ultra;smartphone;Samsung;Galaxy S26 Ultra;https://topcomparador.es/analisis-y-opinion-samsung-galaxy-s26-ultra-256-gb-smartphone-con-camara-principal-de-200-mp-doble-teleobjetivo-3x-y-5x-pantalla-qhd-de-69-pulgadas-y-galaxy-ai/;;
 samsung-galaxy-s26;smartphone;Samsung;Galaxy S26+;https://topcomparador.es/?p=1467;;
 samsung-galaxy-z-flip-6;smartphone;Samsung;Galaxy Z Flip 6;https://topcomparador.es/?p=1960;;
 samsung-galaxy-z-flip8;smartphone;Samsung;Galaxy Z Flip8;https://topcomparador.es/?p=1962;;
+samsung-galaxy-z-fold-7;smartphone;Samsung;Galaxy Z Fold 7;https://topcomparador.es/?p=2495;;
 samsung-galaxy-z-fold8;smartphone;Samsung;Galaxy Z Fold8;https://topcomparador.es/?p=1931;;
 samsung-galaxy-z-fold8-ultra;smartphone;Samsung;Galaxy Z Fold8 Ultra;https://topcomparador.es/?p=1930;;
 sony-xperia-1-v;smartphone;Sony;Xperia 1 V;https://topcomparador.es/?p=2365;;
 sony-xperia-1-viii;smartphone;Sony;Xperia 1 VIII;https://topcomparador.es/?p=1873;;
 vivo-x-fold-6;smartphone;Vivo;X Fold 6;https://topcomparador.es/?p=1961;;
 vivo-x200-fe;smartphone;Vivo;X200 FE;https://topcomparador.es/?p=2398;;
+xiaomi-15t-pro;smartphone;Xiaomi;15T Pro;https://topcomparador.es/?p=2491;;
 xiaomi-17;smartphone;Xiaomi;17;https://topcomparador.es/analisis-xiaomi-redmi-note-17/;;
 xiaomi-17-pro;smartphone;Xiaomi;17 Pro;https://topcomparador.es/?p=2064;;
 xiaomi-17-ultra;smartphone;Xiaomi;17 Ultra;https://topcomparador.es/analisis-y-opinion-xiaomi-17-ultra-smartphone-con-optica-leica-summilux-sensor-principal-de-gran-tamano-y-teleobjetivo-para-retrato-y-zoom-a-distancia-con-kit-fotografico/;;
@@ -115,6 +121,7 @@ realme-14-5g;smartphone;realme;14 5G;https://topcomparador.es/?p=2224;;
 realme-14t-5g;smartphone;realme;14T 5G;https://topcomparador.es/?p=1830;;
 realme-16-5g;smartphone;realme;16 5G;https://topcomparador.es/?p=1829;;
 realme-c71;smartphone;realme;C71;https://topcomparador.es/?p=1808;;
+realme-gt-7-pro;smartphone;realme;GT 7 Pro;https://topcomparador.es/?p=2490;;
 realme-gt7-5g;smartphone;realme;GT7 5G;https://topcomparador.es/?p=1820;;
 realme-gt8;smartphone;realme;GT8;https://topcomparador.es/?p=2223;;
 realme-gt8-pro;smartphone;realme;GT8 Pro;https://topcomparador.es/?p=1831;;
