@@ -368,7 +368,7 @@ def _norm(t):
 
 def buscar_modelos_deseados(hoy, estado, cola, publicados, ids_conocidos):
     """
-    data/modelos_deseados.txt: un modelo por línea con el formato  categoria | Marca Modelo   (ej.: smartphone | Samsung Galaxy Z Fold7).
+    data/modelos_deseados.txt: un modelo por línea con el formato  categoria | Marca Modelo | etiquetas (opcional)   (ej.: smartphone | Samsung Galaxy Z Fold7 | plegables, mejor pantalla).
     Las líneas que empiezan por # se ignoran. El robot busca cada modelo, lo añade a la cola y marca la línea (# hecho / # no encontrado).
     """
     if not os.path.exists(RUTA_DESEADOS):
@@ -384,7 +384,9 @@ def buscar_modelos_deseados(hoy, estado, cola, publicados, ids_conocidos):
         for i, linea in enumerate(lineas):
             if not linea.strip() or linea.strip().startswith("#") or "|" not in linea:
                 continue
-            categoria, modelo = [x.strip() for x in linea.split("|", 1)]
+            partes = [x.strip() for x in linea.split("|")]
+            categoria, modelo = partes[0], partes[1] if len(partes) > 1 else ""
+            etiquetas_pedidas = partes[2] if len(partes) > 2 else ""   # opcional: etiquetas que debe llevar sí o sí (ej.: sonido, cámara)
             categoria = categoria.lower()
             cfg = categorias.info(categoria)
             print(f"\n🎯 [{categoria}] Buscando: {modelo}")
@@ -414,7 +416,8 @@ def buscar_modelos_deseados(hoy, estado, cola, publicados, ids_conocidos):
                     print(f"   ⏭️ Ya conocido: {entrada['marca']} {entrada['modelo_corto']}")
                     break
                 entrada.update({"categoria": categoria, "link_afiliado": "", "asin": "", "imagen": "", "estado": "pendiente",
-                                "fuentes": fuentes, "descubierto_el": hoy.isoformat(), "verificar": True})
+                                "fuentes": fuentes, "descubierto_el": hoy.isoformat(), "verificar": True,
+                                "etiquetas_pedidas": etiquetas_pedidas})
                 cola.append(entrada)
                 ids_conocidos.add(pid)
                 nuevos += 1
