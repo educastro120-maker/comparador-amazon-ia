@@ -5285,5 +5285,23 @@
     "video_fecha": "2026-12-07",
     "video_estado": "auto",
     "video_posicion": "final"
+  },
+  "xiaomi-17": {
+    "categoria": "smartphone",
+    "marca": "Xiaomi",
+    "modelo": "17",
+    "titulo": "Xiaomi 17 móvil compacto con pantalla AMOLED de 6,3 pulgadas y 3500 nits",
+    "url_post": "https://topcomparador.es/analisis-xiaomi-redmi-note-17/",
+    "post_id": 2045,
+    "link_afiliado": "https://www.amazon.es/s?k=Xiaomi+17&tag=topcomparad00-21",
+    "tiene_link_corto": false,
+    "precio": "Consultar",
+    "imagen": "",
+    "tiene_imagen": false,
+    "resumen": "",
+    "badge": "",
+    "puntuacion": null,
+    "fecha": "2026-12-08",
+    "fecha_lanzamiento": ""
   }
 }

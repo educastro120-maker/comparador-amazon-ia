@@ -7,7 +7,7 @@
   },
   "tavily": {
     "mes": "2026-12",
-    "creditos": 134
+    "creditos": 146
   },
   "smartwatch": {
     "indice": 18,
@@ -46,10 +46,10 @@
     "ultima_ejecucion": "2026-11-30"
   },
   "smartphone:nicho:compactos": {
-    "indice": 2,
+    "indice": 8,
     "fallos": 0,
-    "vueltas": 0,
-    "ultima_ejecucion": "2026-12-06"
+    "vueltas": 2,
+    "ultima_ejecucion": "2026-12-08"
   },
   "smartphone:nicho:sonido": {
     "indice": 2,

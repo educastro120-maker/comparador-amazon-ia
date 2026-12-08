@@ -3220,5 +3220,29 @@
     "descubierto_el": "2026-12-07",
     "verificar": true,
     "publicado_el": "2026-12-07"
+  },
+  {
+    "marca": "Xiaomi",
+    "modelo_corto": "17",
+    "busqueda": "Xiaomi 17",
+    "titulo": "Xiaomi 17 móvil compacto con pantalla AMOLED de 6,3 pulgadas y 3500 nits",
+    "especificaciones": "El Xiaomi 17 es un smartphone compacto que permite llegar a cualquier parte de la pantalla con una sola mano gracias a su tamaño de 6,3 pulgadas. Cuenta con tecnología AMOLED, un brillo de 3.500 nits y compatibilidad con HDR10+. Funciona con el procesador Snapdragon 8 Elite Gen 5 e integra una batería de 6.330 mAh en un panel OLED.",
+    "precio": "Consultar",
+    "fecha_lanzamiento": "",
+    "categoria": "smartphone",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://comparatech.es/mejores-moviles-gama-alta-2026",
+      "https://andro4all.com/compras/mejores-moviles-compactos-de-2022-pantallas-de-62-pulgadas-o-menos",
+      "https://www.larazon.es/tecnologia-consumo/compras/mejores-moviles-compactos-de-2022-pantallas-de-62-pulgadas-o-menos_202211126a69e48771b42a0b5dcccf07.html",
+      "https://comprasmartphone.com/listas/mejores-moviles-gama-alta-premium",
+      "https://ilikephone.es/blog/mejores-moviles-calidad-precio-2025-2026",
+      "https://atedian.com/analisis/mejores-moviles-calidad-precio-2026"
+    ],
+    "descubierto_el": "2026-12-08",
+    "verificar": true
   }
 ]
