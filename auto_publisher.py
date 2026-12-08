@@ -876,6 +876,9 @@ def procesar_y_publicar(producto):
         ficha = f"{producto['marca']} {producto['modelo_corto']} ({producto['titulo']}). Precio: {producto['precio']}. " + json.dumps(
             {k: v for k, v in datos_ia.items() if k in ("resumen_ejecutivo", "specs", "pros", "contras", "badge")}, ensure_ascii=False)
         nombres = etiquetado.nombres_para(categoria_str, producto["precio"], ficha, llamar_gemini_con_respaldo)
+        for n in etiquetado.por_palabras(categoria_str, producto.get("etiquetas_pedidas", "")):   # las que TÚ pediste para este modelo
+            if n not in nombres:
+                nombres.append(n)
         print(f"   🏷️ Etiquetas elegidas: {', '.join(nombres) or '(ninguna)'}")
         etiquetas_ids = sorted(set(etiquetas_ids) | {i for i in (obtener_o_crear_etiqueta(n) for n in nombres) if i})
 
@@ -1139,6 +1142,7 @@ def main():
     candidatos += [("cola", it) for it in cola if it.get("estado", "pendiente") == "pendiente"]
 
     pendientes, ya_publicados, descartados, vistos = [], 0, 0, set()
+    fuera_filtro = {}
     for origen, it in candidatos:
         faltan = [c for c in CAMPOS_OBLIGATORIOS if not str(it.get(c, "")).strip()]
         if faltan:
@@ -1151,6 +1155,7 @@ def main():
             descartados += 1
             continue
         if CATEGORIA_FILTRO and "todas" not in CATEGORIA_FILTRO.split(",") and it["categoria"].lower() not in [c.strip() for c in CATEGORIA_FILTRO.split(",")]:
+            fuera_filtro[it["categoria"].lower()] = fuera_filtro.get(it["categoria"].lower(), 0) + 1
             continue   # fuera del filtro de esta ejecución: se deja para otra
         pid = slug_producto(it)
         if pid in vistos:   # el mismo producto en el archivo y en la cola: solo se cuenta una vez
@@ -1165,6 +1170,15 @@ def main():
         pendientes.append((origen, it, pid))
     if cola:
         guardar_json(RUTA_COLA, cola)
+    if fuera_filtro:
+        pend_cola = {}
+        for it in cola:
+            if it.get("estado", "pendiente") == "pendiente" and it.get("categoria", "").lower() in fuera_filtro:
+                pend_cola[it["categoria"].lower()] = pend_cola.get(it["categoria"].lower(), 0) + 1
+        print(f"🔎 Filtro de categorías activo ({CATEGORIA_FILTRO}): se ignoran productos de otras categorías "
+              f"({', '.join(f'{k}: {v}' for k, v in fuera_filtro.items())}"
+              + (f"; de ellos pendientes en la cola: {', '.join(f'{k}: {v}' for k, v in pend_cola.items())}" if pend_cola else "")
+              + "). Deja «categorias» vacío para incluirlos.")
 
     # NUEVO: añade las etiquetas de los Top 10 a entradas ya publicadas que aún no las tienen
     sincronizadas = sincronizar_taxonomias()
