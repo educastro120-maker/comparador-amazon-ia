@@ -3983,5 +3983,30 @@
     "verificar": true,
     "etiquetas_pedidas": "novedades",
     "publicado_el": "2026-12-09"
+  },
+  {
+    "marca": "OPPO",
+    "modelo_corto": "A6 Pro",
+    "busqueda": "OPPO A6 Pro",
+    "titulo": "OPPO A6 Pro Móvil resistente con pantalla AMOLED de 6,57 pulgadas y gran batería de 6.500 mAh",
+    "especificaciones": "El OPPO A6 Pro ofrece una pantalla AMOLED de 6,57 pulgadas con resolución FHD+ y una tasa de refresco de 120 Hz, alcanzando un brillo pico de 1.400 nits. En su interior monta el procesador MediaTek Dimensity 6300 junto a 8 GB de RAM LPDDR4X y 256 GB de almacenamiento UFS 2.2 bajo Android 15. Dispone de una cámara principal de 50 megapíxeles con gran angular, sensor monocromo de 2 megapíxeles y una cámara frontal de 16 megapíxeles. Su batería de 6.500 mAh cuenta con carga rápida de 80W, y ofrece dimensiones de 158,20 x 75,02 x 8,00 mm con un peso de 185 gramos, resistencia IP69, doble SIM y NFC. Su precio en España es de 279 euros en distribuidores como Amazon y PcComponentes.",
+    "precio": "279.00€",
+    "fecha_lanzamiento": "",
+    "categoria": "smartphone",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://androidpremium.es/mejores-moviles-oppo-2026",
+      "https://www.xataka.com/seleccion/mejores-moviles-oppo-2026-cual-comprar-seis-modelos-recomendados",
+      "https://ahoraeg.com/listas/mejores-moviles-oppo",
+      "https://andro4all.com/compras/mejores-moviles-oppo",
+      "https://www.oppo.com/es/smartphones",
+      "https://hiraoka.com.pe/blog/post/guia-de-celulares-oppo-modelos-caracteristicas-y-precio"
+    ],
+    "descubierto_el": "2026-12-09",
+    "verificar": true,
+    "publicado_el": "2026-12-09"
   }
 ]

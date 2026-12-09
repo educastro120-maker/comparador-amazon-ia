@@ -5985,5 +5985,29 @@
     "video_fecha": "2026-12-09",
     "video_estado": "auto",
     "video_posicion": "final"
+  },
+  "oppo-a6-pro": {
+    "categoria": "smartphone",
+    "marca": "OPPO",
+    "modelo": "A6 Pro",
+    "titulo": "OPPO A6 Pro Móvil resistente con pantalla AMOLED de 6,57 pulgadas y gran batería de 6.500 mAh",
+    "url_post": "https://topcomparador.es/?p=2648",
+    "post_id": 2648,
+    "link_afiliado": "https://www.amazon.es/s?k=OPPO+A6+Pro&tag=topcomparad00-21",
+    "tiene_link_corto": false,
+    "precio": "279.00€",
+    "imagen": "",
+    "tiene_imagen": false,
+    "resumen": "El OPPO A6 Pro redefine la gama media al combinar una ingeniería sumamente estilizada con una resistencia extrema certificada con IP69. A pesar de albergar una monumental batería de 6.500 mAh con carga ultrarrápida SUPERVOOC de 80W, el dispositivo mantiene un grosor milimétrico de solo 8,00 mm y un peso de apenas 185 gramos. Su pantalla AMOLED de 6,57 pulgadas a 120 Hz garantiza una experiencia mu",
+    "badge": "LÍDER EN AUTONOMÍA Y RESISTENCIA EXTREMA",
+    "puntuacion": 8.7,
+    "fecha": "2026-12-09",
+    "fecha_lanzamiento": "",
+    "video_id": "7auYZyuYiVQ",
+    "video_titulo": "Review del OPPO A6 Pro | El móvil que NADIE esperaba en 2026 😱",
+    "video_canal": "ChinaBay",
+    "video_fecha": "2026-12-09",
+    "video_estado": "auto",
+    "video_posicion": "final"
   }
 }
