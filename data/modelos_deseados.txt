@@ -1,12 +1,12 @@
 # smartphone | Samsung Galaxy S26 Ultra | sonido
-smartphone | Samsung Galaxy S26 | compactos
-smartphone | Motorola Razr 70 Ultra | compactos
-smartphone | SPC Zeus 2 Elite | mayores
-smartphone | SPC Zeus 2 | mayores
-smartphone | SPC Zeus 2 Elite | mayores
-smartphone | Samsung Galaxy A27 5G | mayores
-smartphone | Apple iPhone 17 Plus | mayores
-smartphone | Samsung Galaxy XCover 7 Pro | resistentes-golpes
-smartphone | Crosscall Stellar-X5s | resistentes-golpes
-smartphone | Oukitel WP210 | resistentes-golpes
-smartphone | AGM G3 Pro | resistentes-golpes
+# hecho: smartphone | Samsung Galaxy S26 | compactos
+# hecho: smartphone | Motorola Razr 70 Ultra | compactos
+# hecho: smartphone | SPC Zeus 2 Elite | mayores
+# hecho: smartphone | SPC Zeus 2 | mayores
+# hecho: smartphone | SPC Zeus 2 Elite | mayores
+# hecho: smartphone | Samsung Galaxy A27 5G | mayores
+# no encontrado: smartphone | Apple iPhone 17 Plus | mayores
+# hecho: smartphone | Samsung Galaxy XCover 7 Pro | resistentes-golpes
+# hecho: smartphone | Crosscall Stellar-X5s | resistentes-golpes
+# hecho: smartphone | Oukitel WP210 | resistentes-golpes
+# hecho: smartphone | AGM G3 Pro | resistentes-golpes
