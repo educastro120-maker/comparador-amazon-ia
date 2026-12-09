@@ -3662,7 +3662,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://www.crosscall.com/en/products/stellar-x5s",
       "https://www.crosscall.com/en-de/products/stern-x5s",
@@ -3673,7 +3673,8 @@
     ],
     "descubierto_el": "2026-12-09",
     "verificar": true,
-    "etiquetas_pedidas": "resistentes-golpes"
+    "etiquetas_pedidas": "resistentes-golpes",
+    "publicado_el": "2026-12-09"
   },
   {
     "marca": "Oukitel",
@@ -3687,7 +3688,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://www.kimovil.com/es/donde-comprar-oukitel-wp210-5g",
       "https://oukitel.com/pages/oukitel-wp210-specs",
@@ -3698,7 +3699,8 @@
     ],
     "descubierto_el": "2026-12-09",
     "verificar": true,
-    "etiquetas_pedidas": "resistentes-golpes"
+    "etiquetas_pedidas": "resistentes-golpes",
+    "publicado_el": "2026-12-09"
   },
   {
     "marca": "AGM",
@@ -3712,7 +3714,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://www.youtube.com/watch?v=blyW8WmENik",
       "https://es.agmmobile.com/products/agm-g3-pro",
@@ -3723,6 +3725,81 @@
     ],
     "descubierto_el": "2026-12-09",
     "verificar": true,
-    "etiquetas_pedidas": "resistentes-golpes"
+    "etiquetas_pedidas": "resistentes-golpes",
+    "publicado_el": "2026-12-09"
+  },
+  {
+    "marca": "Motorola",
+    "modelo_corto": "Moto G87",
+    "busqueda": "Motorola Moto G87",
+    "titulo": "Motorola Moto G87, cámara de 200 MP y pantalla Extreme AMOLED 1.5K",
+    "especificaciones": "Móvil con cámara principal de 200 megapíxeles con estabilización óptica. Pantalla Extreme AMOLED de 6,78 pulgadas, resolución 1.5K, 120 Hz y 5.000 nits de brillo. Batería de 5.200 mAh con carga de 30 W. Incluye resistencia IP66/IP68/IP69, certificación MIL-STD-810H, Gorilla Glass 7i y sistema Android 16 con Hello UX. Disponible en configuraciones de 8 GB/256 GB y 12 GB/256 GB.",
+    "precio": "399.00€",
+    "fecha_lanzamiento": "",
+    "categoria": "smartphone",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.geeknetic.es/Noticia/38465/Motorola-va-a-por-todas-en-2026-nueve-moviles-tres-plegables-y-una-edicion-con-Swarovski-para-hacerse-notar.html",
+      "https://www.rincondego.com/moviles/top6-moviles-baratos-2026.html",
+      "https://tecnoia360.com/smartphones-de-2026-avances-tecnologicos-y-modelos-confirmados-que-llegaran-este-ano",
+      "https://andro4all.com/compras/mejores-moviles-motorola",
+      "https://smartphones-baratos.com",
+      "https://www.elotrolado.net/tag/motorola"
+    ],
+    "descubierto_el": "2026-12-09",
+    "verificar": true,
+    "publicado_el": "2026-12-09"
+  },
+  {
+    "marca": "Motorola",
+    "modelo_corto": "Moto G05",
+    "busqueda": "Motorola Moto G05",
+    "titulo": "Motorola Moto G05, 256 GB de almacenamiento y altavoces estéreo",
+    "especificaciones": "Smartphone con 256 GB de almacenamiento y 8 GB de RAM física. Pantalla de 6,67 pulgadas a 60 Hz. Cámara de 50 MP con IA y modo Retrato. Batería de 5.200 mAh con carga TurboPower. Incluye altavoces estéreo con refuerzo de graves, protección Gorilla Glass 3, diseño en cuero vegano y sistema Android 15.",
+    "precio": "88.93€",
+    "fecha_lanzamiento": "",
+    "categoria": "smartphone",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.geeknetic.es/Noticia/38465/Motorola-va-a-por-todas-en-2026-nueve-moviles-tres-plegables-y-una-edicion-con-Swarovski-para-hacerse-notar.html",
+      "https://www.rincondego.com/moviles/top6-moviles-baratos-2026.html",
+      "https://tecnoia360.com/smartphones-de-2026-avances-tecnologicos-y-modelos-confirmados-que-llegaran-este-ano",
+      "https://andro4all.com/compras/mejores-moviles-motorola",
+      "https://smartphones-baratos.com",
+      "https://www.elotrolado.net/tag/motorola"
+    ],
+    "descubierto_el": "2026-12-09",
+    "verificar": true,
+    "publicado_el": "2026-12-09"
+  },
+  {
+    "marca": "Apple",
+    "modelo_corto": "Watch Ultra 4",
+    "busqueda": "Apple Watch Ultra 4",
+    "titulo": "Apple Watch Ultra 4 - Smartwatch resistente con GPS de doble frecuencia y SOS por satélite",
+    "especificaciones": "El Apple Watch Ultra 4 ofrece hasta 84 horas en bajo consumo y hasta 45 horas en el modo de entrenamiento prolongado al máximo. Con 15 minutos de carga recupera hasta 18 horas. Todas las versiones llevan LTE para llamar y escuchar música con los AirPods sin el iPhone. Cuenta con GPS de doble frecuencia y SOS por satélite. Su precio oficial parte de 899 euros.",
+    "precio": "899.00€",
+    "fecha_lanzamiento": "",
+    "categoria": "smartwatch",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.correrjuntos.com/blog/smartwatch-vs-reloj-gps-running",
+      "https://www.xataka.com/seleccion/guia-compra-relojes-gps-deportivos-2020-12-modelos-149-euros-600-euros",
+      "https://relojea.es/relojes-apple-watch",
+      "https://www.arkaiacorp.com/blog/mejores-smartwatches",
+      "https://esbellsa.com/fitness/smartwatches",
+      "https://www.macysdigital.com/mejores-smartwatches-pulseras-inteligentes"
+    ],
+    "descubierto_el": "2026-12-09",
+    "verificar": true
   }
 ]
