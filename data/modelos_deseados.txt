@@ -1,12 +1,10 @@
 # smartphone | Samsung Galaxy S26 Ultra | sonido
-# hecho: smartphone | Samsung Galaxy S26 | compactos
-# hecho: smartphone | Motorola Razr 70 Ultra | compactos
-# hecho: smartphone | SPC Zeus 2 Elite | mayores
-# hecho: smartphone | SPC Zeus 2 | mayores
-# hecho: smartphone | SPC Zeus 2 Elite | mayores
-# hecho: smartphone | Samsung Galaxy A27 5G | mayores
-# no encontrado: smartphone | Apple iPhone 17 Plus | mayores
-# hecho: smartphone | Samsung Galaxy XCover 7 Pro | resistentes-golpes
-# hecho: smartphone | Crosscall Stellar-X5s | resistentes-golpes
-# hecho: smartphone | Oukitel WP210 | resistentes-golpes
-# hecho: smartphone | AGM G3 Pro | resistentes-golpes
+smartphone | Xiaomi 18 Pro Max | novedades
+smartphone | Xiaomi 18 Pro | novedades
+smartphone | OPPO Find X10 Pro Max | novedades
+smartphone | OPPO Find X10 | novedades
+smartphone | vivo X500 Pro Max | novedades
+smartphone | vivo X500 | novedades
+smartphone | Apple iPhone 18 Pro Max | novedades
+smartphone | Apple iPhone Duo | novedades
+smartphone | Google Pixel 11 Pro XL | novedades
