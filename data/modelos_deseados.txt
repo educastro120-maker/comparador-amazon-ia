@@ -1,10 +1,10 @@
 # smartphone | Samsung Galaxy S26 Ultra | sonido
-smartphone | Xiaomi 18 Pro Max | novedades
-smartphone | Xiaomi 18 Pro | novedades
-smartphone | OPPO Find X10 Pro Max | novedades
-smartphone | OPPO Find X10 | novedades
-smartphone | vivo X500 Pro Max | novedades
-smartphone | vivo X500 | novedades
-smartphone | Apple iPhone 18 Pro Max | novedades
-smartphone | Apple iPhone Duo | novedades
-smartphone | Google Pixel 11 Pro XL | novedades
+# hecho: smartphone | Xiaomi 18 Pro Max | novedades
+# hecho: smartphone | Xiaomi 18 Pro | novedades
+# hecho: smartphone | OPPO Find X10 Pro Max | novedades
+# hecho: smartphone | OPPO Find X10 | novedades
+# hecho: smartphone | vivo X500 Pro Max | novedades
+# hecho: smartphone | vivo X500 | novedades
+# hecho: smartphone | Apple iPhone 18 Pro Max | novedades
+# hecho: smartphone | Apple iPhone Duo | novedades
+# hecho: smartphone | Google Pixel 11 Pro XL | novedades
