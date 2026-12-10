@@ -8,7 +8,7 @@ Para cada entrada de análisis (publicada o en borrador) busca en la biblioteca 
 No toca entradas que ya tienen imagen destacada y/o imagen en el contenido (solo completa lo que falta).
 Variables: MODO=prueba|si (por defecto prueba: solo muestra qué haría).  Usa WP_URL, WP_USER, WP_APP_PASSWORD.
 """
-import os, re, html, sys
+import os, re, html, sys, json
 import requests
 import imagenes_biblioteca as ib
 
@@ -35,7 +35,24 @@ def entradas():
     return out
 
 
+def registro_por_post():
+    """{id de la entrada: (marca, modelo)} desde la memoria del robot (data/publicados.json): es el nombre limpio del modelo."""
+    ruta = os.path.join(os.environ.get("CARPETA_DATOS", "data"), "publicados.json")
+    try:
+        with open(ruta, encoding="utf-8") as fh:
+            reg = json.load(fh)
+    except (OSError, ValueError):
+        return {}
+    return {r["post_id"]: (r.get("marca", ""), r.get("modelo", "")) for r in reg.values()
+            if isinstance(r, dict) and r.get("post_id") and r.get("marca") and r.get("modelo")}
+
+
+REG = {}
+
+
 def marca_modelo(p):
+    if p.get("id") in REG:
+        return REG[p["id"]]
     meta = p.get("meta") or {}
     if meta.get("top_marca") and meta.get("top_modelo"):
         return meta["top_marca"], meta["top_modelo"]
@@ -47,6 +64,7 @@ def marca_modelo(p):
 def main():
     if not WP or not AUTH[0]:
         print("❌ Faltan WP_URL, WP_USER o WP_APP_PASSWORD."); sys.exit(1)
+    REG.update(registro_por_post())
     print(f"🖼️ Modo {'REAL' if MODO == 'si' else 'PRUEBA (no se cambia nada)'}")
     pos = [p for p in entradas() if re.match(r"\s*an[aá]lisis y opini[oó]n", (p.get("title") or {}).get("raw", ""), re.I)]
     hechas = sin_foto = 0
