@@ -321,7 +321,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://tumovilideal.com/mejor-google-pixel",
       "https://www.kimovil.com/es/donde-comprar-google-pixel-11",
@@ -331,7 +331,8 @@
       "https://www.xataka.com/moviles/google-pixel-11-pixel-11-pro-pixel-11-pro-xl-caracteristicas-precio-ficha-tecnica"
     ],
     "descubierto_el": "2026-11-22",
-    "verificar": true
+    "verificar": true,
+    "publicado_el": "2026-12-10"
   },
   {
     "marca": "Google",
