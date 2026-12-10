@@ -4008,5 +4008,57 @@
     "descubierto_el": "2026-12-09",
     "verificar": true,
     "publicado_el": "2026-12-09"
+  },
+  {
+    "marca": "Oppo",
+    "modelo_corto": "Find N6",
+    "busqueda": "Oppo Find N6 512GB",
+    "titulo": "Oppo Find N6 Plegable 5G 16GB RAM 512GB Almacenamiento 200 MP",
+    "especificaciones": "El Oppo Find N6 es un teléfono móvil plegable que integra una pantalla exterior OLED LTPO de 6.62 pulgadas y una pantalla interior de 8.12 pulgadas, ambas con una tasa de refresco adaptativa de hasta 120 Hz y un brillo máximo de 1800 nits. En su interior alberga el procesador Qualcomm Snapdragon 8 Elite Gen 5 de 3 nm junto con la GPU Adreno 840, acompañado por configuraciones de memoria que incluyen opciones de 12 GB o 16 GB de RAM LPDDR5X y almacenamiento interno de 256 GB o 512 GB en formato UFS 4.1. Su apartado fotográfico trasero principal consta de un sensor de 200 MP con apertura f/1.8 y OIS, un gran angular de 50 MP y un teleobjetivo periscópico de 50 MP con zoom óptico 3x, además de una cámara frontal de 20 mAh y 20 MP. Cuenta con una batería de 6000 mAh que soporta carga rápida por cable de 80 W y carga inalámbrica de 50 W. Funciona con Android 16 bajo la capa ColorOS 16 y ofrece conectividad 5G, Wi-Fi 7 y certificación IP56, IP58 e IP59. Pesa 225 gramos y sus dimensiones desplegadas son de 159.9 por 145.6 por 4.2 mm.",
+    "precio": "1250.00€",
+    "fecha_lanzamiento": "2026-03",
+    "categoria": "smartphone",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://phonesdata.com/es/smartphones/oppo/find-n6-5465551",
+      "https://www.kimovil.com/es/donde-comprar-oppo-find-n6",
+      "https://www.xataka.com/moviles/oppo-find-n6-caracteristicas-precio-ficha-tecnica",
+      "https://androidphoria.com/moviles/oppo-find-n6-especificaciones-precio-oficial",
+      "https://cincodias.elpais.com/smartlife/smartphones/2026-03-17/el-oppo-find-n6-ya-es-oficial-asi-es-el-plegable-sin-arruga-que-llegara-a-espana.html",
+      "https://comprasmartphone.com/telefonos/oppo-find-n6"
+    ],
+    "descubierto_el": "2026-12-10",
+    "verificar": true,
+    "etiquetas_pedidas": "plegables",
+    "publicado_el": "2026-12-10"
+  },
+  {
+    "marca": "vivo",
+    "modelo_corto": "X Fold6",
+    "busqueda": "vivo X Fold6 12GB 512GB",
+    "titulo": "vivo X Fold6 5G 12+512GB Cámara ZEISS 200MP y Batería 6900mAh",
+    "especificaciones": "El smartphone plegable vivo X Fold6 cuenta con una pantalla AMOLED de 6,51 pulgadas y pantalla interior LTPO AMOLED de 8,02 pulgadas, ambas con una tasa de refresco de 120 Hz y una luminosidad de 5.000 nits. En su interior integra el procesador MediaTek Dimensity 9500 Super Edition junto a 12 GB de RAM y 512 GB de almacenamiento UFS 4.1. Su sistema fotográfico incluye una cámara principal ZEISS de 200 MP, un ultra gran angular de 50 MP y un teleobjetivo, además de dos cámaras frontales de 20 MP. Dispone de una batería de 6.900 mAh con soporte para carga rápida por cable de 80 W y carga inalámbrica de 40 W. Ofrece conectividad Wi-Fi 7, Bluetooth 6 y certificación de resistencia al agua y polvo IP58 y IP59, funcionando con OriginOS 7 Fold basado en Android 17.",
+    "precio": "2199.00€",
+    "fecha_lanzamiento": "",
+    "categoria": "smartphone",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://androidpremium.es/vivo-x-fold-6-espana-precio-lanzamiento",
+      "https://www.xataka.com/moviles/vivo-x-fold6-caracteristicas-precio-ficha-tecnica/amp",
+      "https://www.xataka.com/moviles/vivo-x-fold6-caracteristicas-precio-ficha-tecnica",
+      "https://www.mediamarkt.es/es/product/_vivo-x-fold6-horizon-blue-512gb-12gb-ram-651-amoled-dimensity-9500-super-edition-6900-mah-1674310.html",
+      "https://www.kimovil.com/en/where-to-buy-vivo-x-fold6",
+      "https://www.idealo.es/precios/214396664/vivo-x-fold6.html"
+    ],
+    "descubierto_el": "2026-12-10",
+    "verificar": true,
+    "etiquetas_pedidas": "plegables",
+    "publicado_el": "2026-12-10"
   }
 ]
