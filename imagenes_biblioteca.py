@@ -12,6 +12,9 @@ import unicodedata
 import requests
 
 
+VARIANTES = {"pro", "plus", "ultra", "max", "lite", "mini", "fe", "se", "xl", "fold", "flip", "air", "neo", "gt", "turbo", "classic", "active", "prime", "ultimate", "smart"}
+
+
 def slugify(t):
     t = unicodedata.normalize("NFKD", str(t).lower()).encode("ascii", "ignore").decode()
     return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
@@ -33,6 +36,8 @@ def elegir(medios, marca, modelo):
         extra = len([t for t in tokens if t not in pal_modelo and t not in pal_marca])
         if extra > 3:
             continue
+        if any(t in VARIANTES and t not in pal_modelo for t in slug.split("-")):
+            continue   # el archivo es de otra variante (Pro, XL, Lite...) que el modelo pedido
         if mejor_extra is None or extra < mejor_extra:
             mejor, mejor_extra = med, extra
     return mejor
