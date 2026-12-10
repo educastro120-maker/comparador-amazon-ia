@@ -89,6 +89,7 @@ _estado = {"gemini_agotado": False, "groq_agotado": False, "modelos_descartados"
 
 
 import categorias   # categorías configurables (data/categorias.json)
+import imagenes_biblioteca   # fotos desde la biblioteca de medios
 import etiquetado   # etiquetas SOLO de tu lista (data/etiquetas.json)
 
 
@@ -810,6 +811,10 @@ def procesar_y_publicar(producto):
           </tr>
         """
 
+    media_id = None
+    if not imagen_url:   # sin URL en el catálogo: se busca en tu biblioteca de medios una foto con el nombre del modelo
+        media_id, imagen_url = imagenes_biblioteca.buscar(WP_URL, (WP_USER, WP_APP_PASSWORD), producto.get("marca", ""), producto.get("modelo_corto", ""))
+        print(f"   🖼️ Imagen de la biblioteca: {imagen_url}" if imagen_url else "   🖼️ No hay foto con el nombre de este modelo en la biblioteca de medios (sube marca-modelo.jpg y usa poner_imagenes.py).")
     bloque_imagen = ""
     if imagen_url:
         bloque_imagen = f"""
@@ -917,6 +922,8 @@ def procesar_y_publicar(producto):
         "meta": meta_payload
     }
 
+    if media_id:
+        payload["featured_media"] = media_id   # la misma foto como imagen destacada
     if categoria_id:
         payload["categories"] = [categoria_id]
     if etiquetas_ids:
