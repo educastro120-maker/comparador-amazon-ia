@@ -1,10 +1,7 @@
 # smartphone | Samsung Galaxy S26 Ultra | sonido
-# hecho: smartphone | Xiaomi 18 Pro Max | novedades
-# hecho: smartphone | Xiaomi 18 Pro | novedades
-# hecho: smartphone | OPPO Find X10 Pro Max | novedades
-# hecho: smartphone | OPPO Find X10 | novedades
-# hecho: smartphone | vivo X500 Pro Max | novedades
-# hecho: smartphone | vivo X500 | novedades
-# hecho: smartphone | Apple iPhone 18 Pro Max | novedades
-# hecho: smartphone | Apple iPhone Duo | novedades
-# hecho: smartphone | Google Pixel 11 Pro XL | novedades
+smartphone | Samsung Galaxy Z Fold8 Ultra | plegables
+smartphone | OPPO Find N6 | plegables
+smartphone | vivo X Fold6 | plegables
+smartphone | Google Pixel 11 Pro Fold | plegables
+smartphone | Samsung Galaxy Z Flip8 | plegables
+smartphone | Motorola Razr 70 Ultra | plegables
