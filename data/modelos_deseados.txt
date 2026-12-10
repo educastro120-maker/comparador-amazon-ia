@@ -1,7 +1,2 @@
 # smartphone | Samsung Galaxy S26 Ultra | sonido
-# hecho: smartphone | Samsung Galaxy Z Fold8 Ultra | plegables
-# hecho: smartphone | OPPO Find N6 | plegables
-# hecho: smartphone | vivo X Fold6 | plegables
-# no encontrado: smartphone | Google Pixel 11 Pro Fold | plegables
-# hecho: smartphone | Samsung Galaxy Z Flip8 | plegables
-# hecho: smartphone | Motorola Razr 70 Ultra | plegables
+smartphone | Google Pixel 11 Pro | compactos
