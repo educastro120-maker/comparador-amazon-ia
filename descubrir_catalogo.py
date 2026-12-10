@@ -402,10 +402,23 @@ def buscar_modelos_deseados(hoy, estado, cola, publicados, ids_conocidos):
             fichas = _norm(modelo).split()
             fuentes = [r.get("url", "") for r in resultados if r.get("url")][:6]
             encontrado = False
+            # Solo vale el MISMO modelo: contiene todas las palabras pedidas y no añade una variante (XL, Pro, Ultra, Plus...)
+            # que tú no pediste. Primero los más parecidos (menos palabras de más en el nombre del modelo).
+            VARIANTES = {"xl", "pro", "ultra", "plus", "max", "mini", "fold", "flip", "fe", "lite", "se", "air", "edge", "neo", "gt", "turbo", "prime", "active", "classic", "ultimate", "5g", "4g"}
+            pedidas = set(fichas)
+            candidatos = []
             for p in productos:
+                nombre_p = _norm(f"{p.get('marca', '')} {p.get('modelo_corto', '')}").split()
                 texto = _norm(f"{p.get('marca', '')} {p.get('modelo_corto', '')} {p.get('busqueda', '')} {p.get('titulo', '')}")
                 if not all(t in texto.split() or t in texto for t in fichas):
                     continue
+                extra = [t for t in nombre_p if t not in pedidas]
+                if any(t in VARIANTES for t in extra):
+                    print(f"   ⏭️ '{p.get('modelo_corto', '?')}' es otra variante (lleva de más: {', '.join(t for t in extra if t in VARIANTES)}): no es el que pediste.")
+                    continue
+                candidatos.append((len(extra), p))
+            candidatos.sort(key=lambda x: x[0])
+            for _, p in candidatos:
                 entrada, motivo = validar(p, hoy, contexto, categoria)
                 if not entrada:
                     print(f"   ⏭️ Descartado '{p.get('modelo_corto', '?')}': {motivo}")
