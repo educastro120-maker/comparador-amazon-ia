@@ -95,6 +95,12 @@ jobs:
         continue-on-error: true
         run: python auto_publisher.py
 
+      - name: 2b) Poner imagen (destacada y dentro de la entrada) a las que no la tengan, desde la biblioteca de medios
+        continue-on-error: true
+        env:
+          MODO: si
+        run: python poner_imagenes.py
+
       - name: 3) Añadir vídeos de YouTube a los borradores
         if: ${{ (github.event.inputs.videos || 'si') != 'no' }}
         continue-on-error: true
