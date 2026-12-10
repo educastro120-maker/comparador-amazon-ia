@@ -197,7 +197,7 @@ def titulos_publicados_en_wp():
     return titulos
 
 
-PALABRAS_VARIANTE = {"pro", "plus", "ultra", "max", "lite", "classic", "fe", "mini", "se", "air", "neo", "turbo", "edge", "fold", "flip", "gt", "active"}
+PALABRAS_VARIANTE = {"pro", "plus", "ultra", "max", "lite", "classic", "fe", "mini", "se", "air", "neo", "turbo", "edge", "fold", "flip", "gt", "active", "xl", "prime", "ultimate"}
 RUTA_YA_CREADOS = os.path.join(CARPETA_DATOS, "ya_creados.txt")   # TÚ: lista de productos que ya tienen entrada (uno por línea)
 
 
