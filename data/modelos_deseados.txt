@@ -1,21 +1,21 @@
 # smartphone | Samsung Galaxy S26 Ultra | sonido
-smartwatch | Apple Watch Series 12 | novedades
-smartwatch | Samsung Galaxy Watch9 | novedades
-smartwatch | Google Pixel Watch 5 | novedades
-smartwatch | Xiaomi Watch S5 | novedades
-smartwatch | Garmin Venu 4 | novedades
-smartwatch | Huawei Watch GT 6 | novedades
-smartwatch | COROS PACE 4 | novedades
-smartwatch | Apple Watch Hermès Ultra 4 | novedades
-smartwatch | Garmin fēnix 9 Pro | novedades
-smartwatch | Amazfit T-Rex Dual Solar | novedades
-smartphone | Apple iPhone 18 Pro Max | novedades
-smartphone | Apple iPhone Duo | novedades
-smartphone | Samsung Galaxy S26 Ultra | novedades
-smartphone | Samsung Galaxy Z Fold8 | novedades
-smartphone | Google Pixel 11 Pro | novedades
-smartphone | Xiaomi 17 Ultra | novedades
-smartphone | OPPO Find X9 Ultra | novedades
-smartphone | vivo X300 Ultra | novedades
-smartphone | HONOR Magic V6 | novedades
-smartphone | OnePlus 15 | novedades
+# hecho: smartwatch | Apple Watch Series 12 | novedades
+# hecho: smartwatch | Samsung Galaxy Watch9 | novedades
+# hecho: smartwatch | Google Pixel Watch 5 | novedades
+# hecho: smartwatch | Xiaomi Watch S5 | novedades
+# hecho: smartwatch | Garmin Venu 4 | novedades
+# hecho: smartwatch | Huawei Watch GT 6 | novedades
+# hecho: smartwatch | COROS PACE 4 | novedades
+# no encontrado: smartwatch | Apple Watch Hermès Ultra 4 | novedades
+# hecho: smartwatch | Garmin fēnix 9 Pro | novedades
+# hecho: smartwatch | Amazfit T-Rex Dual Solar | novedades
+# hecho: smartphone | Apple iPhone 18 Pro Max | novedades
+# hecho: smartphone | Apple iPhone Duo | novedades
+# hecho: smartphone | Samsung Galaxy S26 Ultra | novedades
+# hecho: smartphone | Samsung Galaxy Z Fold8 | novedades
+# hecho: smartphone | Google Pixel 11 Pro | novedades
+# hecho: smartphone | Xiaomi 17 Ultra | novedades
+# no encontrado: smartphone | OPPO Find X9 Ultra | novedades
+# hecho: smartphone | vivo X300 Ultra | novedades
+# hecho: smartphone | HONOR Magic V6 | novedades
+# hecho: smartphone | OnePlus 15 | novedades
