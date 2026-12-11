@@ -1,21 +1,59 @@
-# smartphone | Samsung Galaxy S26 Ultra | sonido
-# hecho: smartwatch | Apple Watch Series 12 | novedades
-# hecho: smartwatch | Samsung Galaxy Watch9 | novedades
-# hecho: smartwatch | Google Pixel Watch 5 | novedades
-# hecho: smartwatch | Xiaomi Watch S5 | novedades
-# hecho: smartwatch | Garmin Venu 4 | novedades
-# hecho: smartwatch | Huawei Watch GT 6 | novedades
-# hecho: smartwatch | COROS PACE 4 | novedades
-# no encontrado: smartwatch | Apple Watch Hermès Ultra 4 | novedades
-# hecho: smartwatch | Garmin fēnix 9 Pro | novedades
-# hecho: smartwatch | Amazfit T-Rex Dual Solar | novedades
-# hecho: smartphone | Apple iPhone 18 Pro Max | novedades
-# hecho: smartphone | Apple iPhone Duo | novedades
-# hecho: smartphone | Samsung Galaxy S26 Ultra | novedades
-# hecho: smartphone | Samsung Galaxy Z Fold8 | novedades
-# hecho: smartphone | Google Pixel 11 Pro | novedades
-# hecho: smartphone | Xiaomi 17 Ultra | novedades
-# no encontrado: smartphone | OPPO Find X9 Ultra | novedades
-# hecho: smartphone | vivo X300 Ultra | novedades
-# hecho: smartphone | HONOR Magic V6 | novedades
-# hecho: smartphone | OnePlus 15 | novedades
+# Formato: categoria | Marca Modelo | etiquetas
+# - El robot busca SOLO ese modelo exacto (nunca variantes) y se salta los que ya tienes.
+# - Etiquetas de PRECIO (económicos / gama media / gama alta): las pone el robot solo, con el precio real de la ficha.
+# - Etiquetas de CRITERIO de la 3.ª columna: las añade siempre a ese modelo (se buscan por palabra dentro del nombre de tu etiqueta).
+#   Si pones varias, sepáralas con comas. Además, Gemini puede añadir hasta 2 más si la ficha las cumple.
+# - Los Top «por regla» (cámara, batería, pantalla, calidad-precio, deporte, caídas, carga, compactos, agua, lápiz, SIM...)
+#   NO necesitan etiqueta: el robot los ordena con los datos de la ficha de todas las entradas.
+
+# --- Smartphones (etiquetas posibles: jugar, plegables, mayores, golpes, sonido) ---
+smartphone | Apple iPhone 17 | sonido
+smartphone | Apple iPhone 17 Pro | jugar
+smartphone | Apple iPhone 16e | mayores
+smartphone | Samsung Galaxy S26 | sonido
+smartphone | Samsung Galaxy S26+ | sonido
+smartphone | Samsung Galaxy A56 | mayores
+smartphone | Samsung Galaxy A36 | mayores
+smartphone | Samsung Galaxy A17 | mayores
+smartphone | Xiaomi Redmi Note 15 | mayores
+smartphone | Xiaomi Redmi Note 14 | mayores
+smartphone | Xiaomi Redmi 15C | mayores
+smartphone | POCO F8 Pro | jugar
+smartphone | POCO X7 Pro | jugar
+smartphone | Google Pixel 10a | mayores
+smartphone | Google Pixel 10 | sonido
+smartphone | Motorola Moto G86 | mayores
+smartphone | Motorola Edge 70 | sonido
+smartphone | OnePlus 15 | jugar
+smartphone | Nothing Phone (3a) | sonido
+smartphone | Honor 400 | sonido
+smartphone | Realme 14 Pro | golpes
+
+# --- Smartwatches (única etiqueta de criterio: potentes; el resto de Tops se ordenan solos por regla) ---
+smartwatch | Apple Watch Series 11 | potentes
+smartwatch | Apple Watch SE 3 |
+smartwatch | Samsung Galaxy Watch8 | potentes
+smartwatch | Samsung Galaxy Watch8 Classic | potentes
+smartwatch | Amazfit Bip 6 |
+smartwatch | Amazfit Active 2 |
+smartwatch | Amazfit Balance 2 | potentes
+smartwatch | Xiaomi Redmi Watch 6 |
+smartwatch | Xiaomi Watch S4 | potentes
+smartwatch | Huawei Watch Fit 4 |
+smartwatch | Huawei Watch GT 6 | potentes
+smartwatch | Garmin Forerunner 165 |
+smartwatch | Garmin vívoactive 6 |
+smartwatch | Garmin Venu 4 | potentes
+smartwatch | Google Pixel Watch 4 | potentes
+smartwatch | Fitbit Charge 6 |
+
+# --- Tablets (etiquetas posibles: estudiar, niños, jugar) ---
+tablet | Samsung Galaxy Tab S10 FE | estudiar
+tablet | Samsung Galaxy Tab A9+ | niños
+tablet | Xiaomi Redmi Pad 2 | estudiar
+tablet | Xiaomi Pad 7 | jugar
+tablet | Lenovo Tab Plus | estudiar
+tablet | Huawei MatePad 11.5 | estudiar
+tablet | Honor Pad X9a | niños
+tablet | OnePlus Pad 3 | jugar, estudiar
+tablet | Apple iPad mini | estudiar
