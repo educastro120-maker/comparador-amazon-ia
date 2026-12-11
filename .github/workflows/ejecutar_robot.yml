@@ -16,8 +16,8 @@ on:
         description: "Descubrir productos nuevos con Tavily: prueba (no guarda nada), si, no"
         default: "si"
       enfoque:
-        description: "Qué productos descubrir: mixto (los que haya a la venta), novedades (lanzados hace menos de 9 meses) o antiguos (más de 12 meses y aún a la venta)"
-        default: "mixto"
+        description: "Qué productos descubrir: auto (cada categoría según data/categorias.json: completas = novedades, en construcción = mixto), mixto (los que haya a la venta), novedades (lanzados hace menos de 9 meses) o antiguos (más de 12 meses y aún a la venta)"
+        default: "auto"
       gama:
         description: "Opcional: buscar solo una gama de precio (economica, media o alta). Vacío = cualquiera"
         default: ""
@@ -36,6 +36,9 @@ on:
       videos:
         description: "Añadir vídeos de YouTube a los borradores: si, prueba (solo muestra), no"
         default: "si"
+      forzar_ventas:
+        description: "Escribe si para actualizar ahora el ranking de más vendidos (por defecto solo se actualiza una vez por semana)"
+        default: ""
       forzar_rankings:
         description: "Rankings a (re)generar como borrador: ids separados por coma, o 'todos'"
         default: ""
@@ -70,11 +73,12 @@ jobs:
       DESCUBRIR_MODELOS: ${{ github.event.inputs.modelos_concretos }}
       DESCUBRIR_NICHO: ${{ github.event.inputs.nicho }}
       DESCUBRIR_GAMA: ${{ github.event.inputs.gama }}
-      DESCUBRIR_ENFOQUE: ${{ github.event.inputs.enfoque || 'mixto' }}
+      DESCUBRIR_ENFOQUE: ${{ github.event.inputs.enfoque || 'auto' }}
       DESCUBRIR_MODO: ${{ github.event.inputs.descubrir || 'si' }}
       YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
       VIDEOS_MODO: ${{ github.event.inputs.videos || 'si' }}
       FORZAR_RANKINGS: ${{ github.event.inputs.forzar_rankings || '' }}
+      FORZAR_VENTAS: ${{ github.event.inputs.forzar_ventas || '' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -105,6 +109,11 @@ jobs:
         if: ${{ (github.event.inputs.videos || 'si') != 'no' }}
         continue-on-error: true
         run: python anadir_videos.py
+
+      - name: 3b) Ranking semanal de más vendidos (solo actúa una vez por semana y categoría)
+        if: ${{ (github.event.inputs.descubrir || 'si') != 'no' }}
+        continue-on-error: true
+        run: python ventas_semanales.py
 
       - name: 4) Generar páginas Top 10 en borrador
         continue-on-error: true
