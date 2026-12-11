@@ -70,9 +70,8 @@ MODELOS_POR_MARCA = int(os.environ.get("MODELOS_POR_MARCA", "6"))
 MAX_FALLOS_MARCA = 3
 # Qué productos buscar: "mixto" (los que haya a la venta, como hasta ahora), "novedades" (lanzados hace menos de MESES_NOVEDAD meses)
 # o "antiguos" (lanzados hace más de MESES_ANTIGUO meses y que aún se venden). Si la fuente no dice la fecha, no se descarta.
-ENFOQUE = os.environ.get("DESCUBRIR_ENFOQUE", "mixto").strip().lower()
-if ENFOQUE not in ("mixto", "novedades", "antiguos"):
-    ENFOQUE = "mixto"
+ENFOQUE_PEDIDO = os.environ.get("DESCUBRIR_ENFOQUE", "auto").strip().lower()   # auto = cada categoría usa su "enfoque" de data/categorias.json
+ENFOQUE = ENFOQUE_PEDIDO if ENFOQUE_PEDIDO in ("mixto", "novedades", "antiguos") else "mixto"
 MESES_NOVEDAD = int(os.environ.get("MESES_NOVEDAD", "9"))
 MESES_ANTIGUO = int(os.environ.get("MESES_ANTIGUO", "12"))
 # Gama de precio a buscar (opcional): economica | media | alta. Solo se aceptan productos cuyo precio aparezca en las fuentes y caiga en el tramo.
@@ -82,6 +81,7 @@ if GAMA not in ("economica", "media", "alta"):
 RANGOS_GAMA = {   # euros: (mínimo, máximo); los mismos tramos que tus etiquetas de precio
     "smartphone": {"economica": (0, 200), "media": (200, 500), "alta": (500, 10**9)},
     "smartwatch": {"economica": (0, 100), "media": (100, 300), "alta": (300, 10**9)},
+    "tablet": {"economica": (0, 200), "media": (200, 500), "alta": (500, 10**9)},
 }
 # Nicho a buscar (opcional): búsquedas temáticas para rellenar las páginas Top de un tema concreto.
 NICHO = os.environ.get("DESCUBRIR_NICHO", "").strip().lower()
@@ -102,6 +102,15 @@ NICHOS = {
         "compactos": ["mejores móviles compactos pequeños", "móviles pequeños pantalla 6,1 pulgadas", "móviles compactos gama alta una mano"],
         "mayores": ["mejores móviles para personas mayores", "móviles sencillos para mayores pantalla grande botón SOS", "móviles para mayores con teclas grandes y modo fácil"],
         "novedades": ["nuevos móviles lanzados este mes", "últimos móviles presentados novedades", "móviles recién lanzados disponibles en España"],
+    },
+    "tablet": {
+        "estudiar": ["mejores tablets para estudiar universidad apuntes", "tablets con lápiz para tomar notas y estudiar", "tablets para trabajar con teclado y multitarea"],
+        "dibujar": ["mejores tablets para dibujar con lápiz", "tablets para diseño digital pantalla OLED lápiz", "iPad Samsung Galaxy Tab S Huawei MatePad Pro dibujar"],
+        "ninos": ["mejores tablets para niños control parental", "tablets infantiles con funda resistente Amazon Fire Kids", "tablets baratas para niños"],
+        "jugar": ["mejores tablets para jugar gaming", "tablets potentes Snapdragon 8 Elite 120 Hz juegos", "tablets gaming RedMagic Lenovo Legion Tab"],
+        "sim": ["mejores tablets con 4G 5G SIM", "tablets con ranura SIM LTE precio", "tablets 5G eSIM para trabajar fuera de casa"],
+        "compactas": ["mejores tablets pequeñas 8 pulgadas", "tablets compactas iPad mini Galaxy Tab A9 Lenovo", "tablets de 8 pulgadas ligeras"],
+        "novedades": ["nuevas tablets lanzadas este mes", "últimas tablets presentadas novedades", "tablets recién lanzadas disponibles en España"],
     },
     "smartwatch": {
         "novedades": ["nuevos smartwatches lanzados este mes", "últimos relojes inteligentes presentados novedades", "smartwatches recién lanzados disponibles en España"],
@@ -450,6 +459,7 @@ def buscar_modelos_deseados(hoy, estado, cola, publicados, ids_conocidos):
 
 
 def main():
+    global ENFOQUE
     hoy = date.today()
     estado = cargar_json(RUTA_ESTADO, {})
     cola = cargar_json(RUTA_COLA, [])
@@ -464,6 +474,10 @@ def main():
             total_nuevos += buscar_modelos_deseados(hoy, estado, cola, publicados, ids_conocidos)
         for categoria in ([] if MODO_MODELOS else CATEGORIAS_ACTIVAS):
             cfg = categorias.info(categoria)   # si no está en el archivo: categoría genérica con búsquedas libres
+            if ENFOQUE_PEDIDO == "auto":   # categorías completas: solo novedades; categorías en construcción: todo lo que haya a la venta
+                e_cat = str(cfg.get("enfoque") or "mixto").lower()
+                ENFOQUE = e_cat if e_cat in ("mixto", "novedades", "antiguos") and not (GAMA or NICHO) else "mixto"
+                print(f"🧭 [{categoria}] Enfoque de búsqueda: {ENFOQUE}")
             pendientes_cat = sum(1 for c in cola if c.get("categoria") == categoria and c.get("estado", "pendiente") == "pendiente")
             minimo = int(cfg.get("cola_minima") or COLA_MINIMA)
             if not _pedidas and pendientes_cat >= minimo:   # automático: no se gastan créditos si ya hay suficiente cola
