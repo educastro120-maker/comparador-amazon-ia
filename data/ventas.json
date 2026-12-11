@@ -9,5 +9,17 @@
       "alcatel-tmax-10": 11,
       "xiaomi-xiaomi-17": 12
     }
+  },
+  "smartwatch": {
+    "actualizado": "2026-12-11",
+    "fuente": "Amazon.es Best Sellers",
+    "url": "https://www.amazon.es/-/en/gp/bestsellers/electronics/3457446031",
+    "fecha": "2026-12-11",
+    "posiciones": {
+      "xiaomi-redmi-watch-6-active": 1,
+      "apple-watch-se-3": 2,
+      "xiaomi-redmi-watch-6-lite": 10,
+      "amazfit-bip-6": 13
+    }
   }
 }

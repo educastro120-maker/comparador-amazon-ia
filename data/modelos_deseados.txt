@@ -7,53 +7,53 @@
 #   NO necesitan etiqueta: el robot los ordena con los datos de la ficha de todas las entradas.
 
 # --- Smartphones (etiquetas posibles: jugar, plegables, mayores, golpes, sonido) ---
-smartphone | Apple iPhone 17 | sonido
-smartphone | Apple iPhone 17 Pro | jugar
-smartphone | Apple iPhone 16e | mayores
-smartphone | Samsung Galaxy S26 | sonido
-smartphone | Samsung Galaxy S26+ | sonido
-smartphone | Samsung Galaxy A56 | mayores
-smartphone | Samsung Galaxy A36 | mayores
-smartphone | Samsung Galaxy A17 | mayores
-smartphone | Xiaomi Redmi Note 15 | mayores
-smartphone | Xiaomi Redmi Note 14 | mayores
-smartphone | Xiaomi Redmi 15C | mayores
-smartphone | POCO F8 Pro | jugar
-smartphone | POCO X7 Pro | jugar
-smartphone | Google Pixel 10a | mayores
-smartphone | Google Pixel 10 | sonido
-smartphone | Motorola Moto G86 | mayores
-smartphone | Motorola Edge 70 | sonido
-smartphone | OnePlus 15 | jugar
-smartphone | Nothing Phone (3a) | sonido
-smartphone | Honor 400 | sonido
-smartphone | Realme 14 Pro | golpes
+# hecho: smartphone | Apple iPhone 17 | sonido
+# hecho: smartphone | Apple iPhone 17 Pro | jugar
+# hecho: smartphone | Apple iPhone 16e | mayores
+# hecho: smartphone | Samsung Galaxy S26 | sonido
+# hecho: smartphone | Samsung Galaxy S26+ | sonido
+# no encontrado: smartphone | Samsung Galaxy A56 | mayores
+# no encontrado: smartphone | Samsung Galaxy A36 | mayores
+# no encontrado: smartphone | Samsung Galaxy A17 | mayores
+# hecho: smartphone | Xiaomi Redmi Note 15 | mayores
+# hecho: smartphone | Xiaomi Redmi Note 14 | mayores
+# hecho: smartphone | Xiaomi Redmi 15C | mayores
+# hecho: smartphone | POCO F8 Pro | jugar
+# hecho: smartphone | POCO X7 Pro | jugar
+# hecho: smartphone | Google Pixel 10a | mayores
+# hecho: smartphone | Google Pixel 10 | sonido
+# no encontrado: smartphone | Motorola Moto G86 | mayores
+# hecho: smartphone | Motorola Edge 70 | sonido
+# hecho: smartphone | OnePlus 15 | jugar
+# hecho: smartphone | Nothing Phone (3a) | sonido
+# hecho: smartphone | Honor 400 | sonido
+# no encontrado: smartphone | Realme 14 Pro | golpes
 
 # --- Smartwatches (única etiqueta de criterio: potentes; el resto de Tops se ordenan solos por regla) ---
-smartwatch | Apple Watch Series 11 | potentes
-smartwatch | Apple Watch SE 3 |
-smartwatch | Samsung Galaxy Watch8 | potentes
-smartwatch | Samsung Galaxy Watch8 Classic | potentes
-smartwatch | Amazfit Bip 6 |
-smartwatch | Amazfit Active 2 |
-smartwatch | Amazfit Balance 2 | potentes
-smartwatch | Xiaomi Redmi Watch 6 |
-smartwatch | Xiaomi Watch S4 | potentes
-smartwatch | Huawei Watch Fit 4 |
-smartwatch | Huawei Watch GT 6 | potentes
-smartwatch | Garmin Forerunner 165 |
-smartwatch | Garmin vívoactive 6 |
-smartwatch | Garmin Venu 4 | potentes
-smartwatch | Google Pixel Watch 4 | potentes
-smartwatch | Fitbit Charge 6 |
+# hecho: smartwatch | Apple Watch Series 11 | potentes
+# hecho: smartwatch | Apple Watch SE 3 |
+# hecho: smartwatch | Samsung Galaxy Watch8 | potentes
+# hecho: smartwatch | Samsung Galaxy Watch8 Classic | potentes
+# hecho: smartwatch | Amazfit Bip 6 |
+# hecho: smartwatch | Amazfit Active 2 |
+# hecho: smartwatch | Amazfit Balance 2 | potentes
+# hecho: smartwatch | Xiaomi Redmi Watch 6 |
+# hecho: smartwatch | Xiaomi Watch S4 | potentes
+# hecho: smartwatch | Huawei Watch Fit 4 |
+# hecho: smartwatch | Huawei Watch GT 6 | potentes
+# hecho: smartwatch | Garmin Forerunner 165 |
+# hecho: smartwatch | Garmin vívoactive 6 |
+# no encontrado: smartwatch | Garmin Venu 4 | potentes
+# hecho: smartwatch | Google Pixel Watch 4 | potentes
+# hecho: smartwatch | Fitbit Charge 6 |
 
 # --- Tablets (etiquetas posibles: estudiar, niños, jugar) ---
-tablet | Samsung Galaxy Tab S10 FE | estudiar
-tablet | Samsung Galaxy Tab A9+ | niños
-tablet | Xiaomi Redmi Pad 2 | estudiar
-tablet | Xiaomi Pad 7 | jugar
-tablet | Lenovo Tab Plus | estudiar
-tablet | Huawei MatePad 11.5 | estudiar
-tablet | Honor Pad X9a | niños
-tablet | OnePlus Pad 3 | jugar, estudiar
-tablet | Apple iPad mini | estudiar
+# hecho: tablet | Samsung Galaxy Tab S10 FE | estudiar
+# hecho: tablet | Samsung Galaxy Tab A9+ | niños
+# hecho: tablet | Xiaomi Redmi Pad 2 | estudiar
+# hecho: tablet | Xiaomi Pad 7 | jugar
+# hecho: tablet | Lenovo Tab Plus | estudiar
+# hecho: tablet | Huawei MatePad 11.5 | estudiar
+# hecho: tablet | Honor Pad X9a | niños
+# hecho: tablet | OnePlus Pad 3 | jugar, estudiar
+# hecho: tablet | Apple iPad mini | estudiar
