@@ -1,5 +1,5 @@
 {
-  "_ayuda": "Edita este archivo para activar/pausar categorías, cambiar prioridades o añadir nuevas. Mira categorias.py para ver los campos.",
+  "_ayuda": "Edita este archivo para activar/pausar categorías, cambiar prioridades o añadir nuevas. 'enfoque': novedades (solo lanzamientos recientes: para categorías ya completas) o mixto (todo lo que haya a la venta: para categorías en construcción). Mira categorias.py para ver los campos.",
   "smartphone": {
     "nombre": "Smartphones",
     "descripcion": "smartphones (móviles)",
@@ -26,7 +26,8 @@
       "ZTE nubia",
       "Tecno",
       "Infinix"
-    ]
+    ],
+    "enfoque": "novedades"
   },
   "smartwatch": {
     "nombre": "Smartwatches",
@@ -54,7 +55,8 @@
       "Fossil",
       "Casio",
       "Fitbit"
-    ]
+    ],
+    "enfoque": "novedades"
   },
   "monitor": {
     "nombre": "Monitores",
@@ -95,6 +97,44 @@
       "Panasonic",
       "Xiaomi",
       "Toshiba"
+    ]
+  },
+  "tablet": {
+    "nombre": "Tablets",
+    "descripcion": "tablets",
+    "activa": true,
+    "enfoque": "mixto",
+    "marcas_por_ejecucion": 2,
+    "cola_minima": 12,
+    "secciones": [
+      "pantalla",
+      "rendimiento",
+      "camaras",
+      "bateria",
+      "almacenamiento",
+      "conectividad",
+      "sonido",
+      "software"
+    ],
+    "marcas": [
+      "Apple iPad",
+      "Samsung Galaxy Tab",
+      "Xiaomi Pad",
+      "Redmi Pad",
+      "POCO Pad",
+      "Lenovo Tab",
+      "Huawei MatePad",
+      "OnePlus Pad",
+      "Honor Pad",
+      "realme Pad",
+      "OPPO Pad",
+      "Google Pixel Tablet",
+      "Amazon Fire",
+      "TCL Tab",
+      "Teclast",
+      "Blackview",
+      "Alldocube",
+      "Nokia"
     ]
   }
 }
