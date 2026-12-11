@@ -4302,7 +4302,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://androidpremium.es/mejores-moviles-honor-2026",
       "https://smmart.es/mejores-marcas-moviles-chinos/huawei/honor",
@@ -4312,7 +4312,8 @@
       "https://www.kimovil.com/es/donde-comprar-honor-600"
     ],
     "descubierto_el": "2026-12-11",
-    "verificar": true
+    "verificar": true,
+    "publicado_el": "2026-12-11"
   },
   {
     "marca": "Garmin",
@@ -4387,5 +4388,153 @@
     "descubierto_el": "2026-12-11",
     "verificar": true,
     "publicado_el": "2026-12-11"
+  },
+  {
+    "marca": "Huawei",
+    "modelo_corto": "Pura 80 Pro",
+    "busqueda": "Huawei Pura 80 Pro 512GB",
+    "titulo": "Huawei Pura 80 Pro Cámara principal de 50 MP con apertura variable",
+    "especificaciones": "El Huawei Pura 80 Pro cuenta con una cámara principal de 50 MP con apertura variable, teleobjetivo, certificación IP69, carga con cable de 100 W e inalámbrica de 80 W. Está diseñado para ofrecer una experiencia potente y de gran calidad fotográfica con un presupuesto más ajustado en comparación con el modelo Ultra. Su precio en España se sitúa oficialmente en 899,00€ y cuenta con opciones de salida de 1.099 € según los canales de distribución.",
+    "precio": "899.00€",
+    "fecha_lanzamiento": "",
+    "categoria": "smartphone",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "pendiente",
+    "fuentes": [
+      "https://www.movilesdualsim.com/tema/huawei-en-2026-harmonyos-7-moviles-sin-google-y-todo-su-ecosistema-explicado.232606",
+      "https://androidpremium.es/huawei-merece-la-pena-2026",
+      "https://www.xataka.com/seleccion/busca-mejores-moviles-huawei-2020-guia-compra-funcion-presupuesto-gustos-calidad-precio",
+      "https://www.chollometro.com/categorias/smartphones-huawei",
+      "https://smmart.es/mejores-marcas-moviles-chinos/huawei",
+      "https://tecnoia360.com/smartphones-de-2026-avances-tecnologicos-y-modelos-confirmados-que-llegaran-este-ano"
+    ],
+    "descubierto_el": "2026-12-11",
+    "verificar": true
+  },
+  {
+    "marca": "Apple",
+    "modelo_corto": "iPad 11 (A16)",
+    "busqueda": "Apple iPad 11 A16 Wi-Fi",
+    "titulo": "Apple iPad 11 (A16) Wi-Fi con pantalla Liquid Retina de 11 pulgadas y 128 GB",
+    "especificaciones": "El Apple iPad 11 cuenta con el chip A16 Bionic para ofrecer un rendimiento fluido en multitarea avanzada y edición de fotos y vídeo. Incorpora una pantalla Liquid Retina de 11 pulgadas con tecnología True Tone para ajustar los colores y evitar la fatiga visual. Su almacenamiento parte de 128 GB y llega hasta 512 GB. Dispone de conectividad Wi-Fi 6, conector USB-C, sensor Touch ID en el botón superior para desbloquear o hacer pagos con Apple Pay, y compatibilidad con Apple Pencil. La batería ofrece autonomía para una jornada completa de uso.",
+    "precio": "499.00€",
+    "fecha_lanzamiento": "2026-12",
+    "categoria": "tablet",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.backmarket.es/es-es/c/ipad/ipads-guide",
+      "https://www.iaexplore.com/html/es/blog/comparativas/mejores-tablets-calidad-precio-2026.html",
+      "https://www.yacal.es/xataka-que-ipad-comprar-2026-analisis-del-catalogo-de-tablets-de-apple-con-recomendaciones-en-funcion-del-uso-y-presupuesto",
+      "https://www.applesfera.com/seleccion/que-ipad-comprar-todas-tabletas-catalogo-apple-sus-prestaciones-consejos",
+      "https://andro4all.com/compras/mejores-tablets-baratas",
+      "https://tiendamovilspain.com/187-tablets-apple"
+    ],
+    "descubierto_el": "2026-12-11",
+    "verificar": true,
+    "publicado_el": "2026-12-11"
+  },
+  {
+    "marca": "Apple",
+    "modelo_corto": "iPad Air M4",
+    "busqueda": "Apple iPad Air M4 11 pulgadas",
+    "titulo": "Apple iPad Air M4 de 11 pulgadas con chip M4 y 12 GB de RAM",
+    "especificaciones": "El iPad Air M4 integra el chip M4 y cuenta con 12 GB de RAM. Está disponible en tamaños de 11 y 13 pulgadas, con un grosor de tan solo 6,1 milímetros y un peso de 464 gramos en su versión más pequeña. Su pantalla ofrece una excelente calidad visual. Es un dispositivo potente diseñado para estudiantes y profesionales que buscan un rendimiento elevado al nivel de un portátil.",
+    "precio": "799.00€",
+    "fecha_lanzamiento": "2026-12",
+    "categoria": "tablet",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.backmarket.es/es-es/c/ipad/ipads-guide",
+      "https://www.iaexplore.com/html/es/blog/comparativas/mejores-tablets-calidad-precio-2026.html",
+      "https://www.yacal.es/xataka-que-ipad-comprar-2026-analisis-del-catalogo-de-tablets-de-apple-con-recomendaciones-en-funcion-del-uso-y-presupuesto",
+      "https://www.applesfera.com/seleccion/que-ipad-comprar-todas-tabletas-catalogo-apple-sus-prestaciones-consejos",
+      "https://andro4all.com/compras/mejores-tablets-baratas",
+      "https://tiendamovilspain.com/187-tablets-apple"
+    ],
+    "descubierto_el": "2026-12-11",
+    "verificar": true,
+    "publicado_el": "2026-12-11"
+  },
+  {
+    "marca": "Samsung",
+    "modelo_corto": "Galaxy Tab S7",
+    "busqueda": "Samsung Galaxy Tab S7 128 GB WiFi",
+    "titulo": "Samsung Galaxy Tab S7 Tablet 11\" LTPS TFT 120 Hz Snapdragon 865+ 699€",
+    "especificaciones": "Tablet de alta gama fabricada por Samsung con pantalla de 11 pulgadas LTPS TFT con tasa de refresco de 120 Hz y resolución WQXGA de 2560 x 1600 píxeles. Incorpora un procesador Qualcomm Snapdragon 865+ de ocho núcleos, memoria RAM de 6 u 8 GB, y opciones de almacenamiento. Cuenta con cuatro altavoces en estéreo firmados por AKG, lector de huellas en un lateral, S-Pen con carga inalámbrica y batería de 8000 mAh con carga rápida de 45W. Sus dimensiones son 253,8 x 165,4 x 6,34 mm y un peso de 498 gramos.",
+    "precio": "699.00€",
+    "fecha_lanzamiento": "",
+    "categoria": "tablet",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.chollometro.com/categorias/tablets-samsung",
+      "https://andro4all.com/compras/mejores-tablets-baratas",
+      "https://es.wikipedia.org/wiki/Samsung_Galaxy_Tab_S12",
+      "https://www.xataka.com/tablets/samsung-galaxy-tab-s10-ultra-galaxy-tab-s10-caracteristicas-precio-ficha-tecnica",
+      "https://www.xatakamovil.com/samsung/samsung-galaxy-tab-s7-s7-llegan-a-espana-precio-disponibilidad-oficiales",
+      "https://elotrolado.net/noticias/tecnologia/samsung-galaxy-tab-s6-lite-precio-caracteristicas"
+    ],
+    "descubierto_el": "2026-12-11",
+    "verificar": true,
+    "publicado_el": "2026-12-11"
+  },
+  {
+    "marca": "Samsung",
+    "modelo_corto": "Galaxy Tab A11+",
+    "busqueda": "Samsung Galaxy Tab A11+ 128 GB",
+    "titulo": "Samsung Galaxy Tab A11+ Tablet 11\" TFT 6 GB RAM 128 GB 259€",
+    "especificaciones": "Tablet Samsung con dimensiones de 168,7 x 257,1 x 6,9 mm y un peso de 477 g. Equipada con pantalla de 11\" TFT WUXGA de 1920 x 1200 píxeles, procesador Octa-Core de 2.5GHz y 2GHz, 6 GB de RAM y 128 GB de almacenamiento ampliable hasta 2 TB. Dispone de cámara trasera de 8 MP, cámara frontal de 5 MP, batería de 7.040 mAh, conector jack de 3.5mm y Bluetooth 5.3.",
+    "precio": "259.00€",
+    "fecha_lanzamiento": "",
+    "categoria": "tablet",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.chollometro.com/categorias/tablets-samsung",
+      "https://andro4all.com/compras/mejores-tablets-baratas",
+      "https://es.wikipedia.org/wiki/Samsung_Galaxy_Tab_S12",
+      "https://www.xataka.com/tablets/samsung-galaxy-tab-s10-ultra-galaxy-tab-s10-caracteristicas-precio-ficha-tecnica",
+      "https://www.xatakamovil.com/samsung/samsung-galaxy-tab-s7-s7-llegan-a-espana-precio-disponibilidad-oficiales",
+      "https://elotrolado.net/noticias/tecnologia/samsung-galaxy-tab-s6-lite-precio-caracteristicas"
+    ],
+    "descubierto_el": "2026-12-11",
+    "verificar": true,
+    "publicado_el": "2026-12-11"
+  },
+  {
+    "marca": "Samsung",
+    "modelo_corto": "Galaxy Tab S10 Ultra",
+    "busqueda": "Samsung Galaxy Tab S10 Ultra",
+    "titulo": "Samsung Galaxy Tab S10 Ultra Tablet 14,6\" MediaTek Dimensity 9300+ 11200 mAh",
+    "especificaciones": "Tablet avanzada de Samsung con diagonal de pantalla de 14,6 pulgadas y procesador MediaTek Dimensity 9300+. Ofrece un rendimiento superior en CPU, GPU y NPU respecto a su predecesora. Incorpora una batería de 11.200 mAh con carga rápida hasta 45 W, dos sensores delanteros de 12 MP y 12 MP gran angular, además de Galaxy AI.",
+    "precio": "Consultar",
+    "fecha_lanzamiento": "",
+    "categoria": "tablet",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "pendiente",
+    "fuentes": [
+      "https://www.chollometro.com/categorias/tablets-samsung",
+      "https://andro4all.com/compras/mejores-tablets-baratas",
+      "https://es.wikipedia.org/wiki/Samsung_Galaxy_Tab_S12",
+      "https://www.xataka.com/tablets/samsung-galaxy-tab-s10-ultra-galaxy-tab-s10-caracteristicas-precio-ficha-tecnica",
+      "https://www.xatakamovil.com/samsung/samsung-galaxy-tab-s7-s7-llegan-a-espana-precio-disponibilidad-oficiales",
+      "https://elotrolado.net/noticias/tecnologia/samsung-galaxy-tab-s6-lite-precio-caracteristicas"
+    ],
+    "descubierto_el": "2026-12-11",
+    "verificar": true
   }
 ]
