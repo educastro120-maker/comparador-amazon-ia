@@ -107,29 +107,124 @@
     "nombre": "Top 10 smartphones con mejor cámara",
     "categoria": "smartphone",
     "tipo": "criterio",
-    "criterio": "Cámara principal y teleobjetivo destacados: sensor grande, estabilización óptica, zoom óptico o certificación/ajuste de marca fotográfica",
-    "pagina": "manual"
+    "criterio": "Orden: puntuación de HARDWARE fotográfico según la ficha de cada móvil: tamaño del sensor principal (25 %), zoom óptico (15 %), megapíxeles (10 %), apertura (10 %), estabilización óptica (10 %), vídeo máximo (10 %), ultra gran angular (8 %), teleobjetivo (7 %) y cámara frontal (5 %). Si un dato no consta en la ficha, cuenta como el peor del grupo. Mide equipamiento, no la calidad final de la foto, que también depende del procesado de imagen.",
+    "pagina": "auto",
+    "actualizar": true,
+    "regla": {
+      "universo": "categoria",
+      "ausentes": "peor",
+      "requiere": [
+        "mp"
+      ],
+      "pesos": {
+        "sensor": 0.25,
+        "mp": 0.1,
+        "apert": -0.1,
+        "ois": 0.1,
+        "zoom": 0.15,
+        "ultra": 0.08,
+        "tele": 0.07,
+        "frontal": 0.05,
+        "video": 0.1
+      },
+      "mostrar": [
+        "mp",
+        "sensor",
+        "zoom",
+        "video"
+      ]
+    },
+    "pagina_id": 1269,
+    "intro": "La cámara es el motivo de compra de muchos móviles. Hemos ordenado los que analizamos por el **hardware fotográfico** que declara cada ficha: sensor, zoom óptico, estabilización, ultra gran angular, teleobjetivo y vídeo."
   },
   {
     "nombre": "Top 10 Smartphones calidad-precio",
     "categoria": "smartphone",
     "tipo": "criterio",
-    "criterio": "Rendimiento y prestaciones muy por encima de lo habitual para su precio (gama media/alta a precio contenido)",
-    "pagina": "manual"
+    "criterio": "Orden: puntuación de prestaciones según la ficha (batería 15 %, cámara 12 %, tasa de refresco 10 %, brillo 10 %, carga 10 %, RAM 10 %, años de actualizaciones 10 %, almacenamiento 8 %, NFC, 5G y resistencia al agua 5 % cada una) dividida entre el precio elevado a 0,7, solo entre móviles con 9 o más en nuestra puntuación. Si un dato no consta en la ficha, cuenta como el peor del grupo. Los precios cambian a menudo.",
+    "pagina": "auto",
+    "actualizar": true,
+    "regla": {
+      "universo": "categoria",
+      "ausentes": "peor",
+      "min": {
+        "puntos": 9
+      },
+      "por_precio": 0.7,
+      "pesos": {
+        "mah": 0.15,
+        "hz": 0.1,
+        "nits": 0.1,
+        "carga": 0.1,
+        "ram": 0.1,
+        "alm": 0.08,
+        "mp": 0.12,
+        "upd": 0.1,
+        "nfc": 0.05,
+        "ip": 0.05,
+        "g5": 0.05
+      },
+      "mostrar": [
+        "mah",
+        "ram",
+        "precio"
+      ]
+    },
+    "intro": "Los móviles con mejor equilibrio entre potencia, batería, cámara y precio en España, según las guías de compra más recientes y los precios de las tiendas."
   },
   {
     "nombre": "Top 10 smartwatches calidad-precio",
     "categoria": "smartwatch",
     "tipo": "criterio",
-    "criterio": "Muchas prestaciones (GPS, pulsómetro, AMOLED) a precio contenido",
-    "pagina": "manual"
+    "criterio": "Orden: puntuación de prestaciones según la ficha (autonomía 20 %, AMOLED 15 %, GPS 15 %, modos deportivos 15 %, llamadas 10 %, NFC 8 %, brillo 7 %, SpO2 5 %, resistencia al agua 5 %) dividida entre el precio elevado a 0,7, solo entre relojes con 9 o más en nuestra puntuación. Si un dato no consta en la ficha, cuenta como el peor del grupo. Los precios cambian cada semana.",
+    "pagina": "auto",
+    "actualizar": true,
+    "regla": {
+      "universo": "categoria",
+      "ausentes": "peor",
+      "min": {
+        "puntos": 9
+      },
+      "por_precio": 0.7,
+      "pesos": {
+        "oled": 0.15,
+        "gps": 0.15,
+        "dias": 0.2,
+        "nfc": 0.08,
+        "llamadas": 0.1,
+        "spo2": 0.05,
+        "ip": 0.05,
+        "nits": 0.07,
+        "modos": 0.15
+      },
+      "mostrar": [
+        "dias",
+        "precio"
+      ]
+    },
+    "pagina_id": 590,
+    "intro": "Pantalla AMOLED, GPS y días de batería por menos de 200 €: estos son los diez smartwatches que mejor equilibran prestaciones y precio ahora mismo."
   },
   {
     "nombre": "Top 10 smartwatches con mejor batería",
     "categoria": "smartwatch",
     "tipo": "criterio",
-    "criterio": "Autonomía de 5 días o más en uso típico",
-    "pagina": "manual"
+    "criterio": "Orden: autonomía que declara el fabricante, de mayor a menor, entre todos los relojes analizados (uso normal si se indica; si no, modo reloj). Son cifras «hasta»: dependen del uso, del brillo y del GPS. No hemos medido la batería nosotros.",
+    "pagina": "auto",
+    "regla": {
+      "universo": "categoria",
+      "pesos": {
+        "dias": 1
+      },
+      "min": {
+        "dias": 5
+      },
+      "mostrar": [
+        "dias"
+      ]
+    },
+    "actualizar": true,
+    "pagina_id": 1042
   },
   {
     "nombre": "Top 10 Smartwatches más potentes y de gama alta",
@@ -144,31 +239,107 @@
     "nombre": "Top 10 Smartwatches para deportes",
     "categoria": "smartwatch",
     "tipo": "criterio",
-    "criterio": "Orientado al deporte: GPS multibanda, muchos modos deportivos, resistencia, métricas avanzadas de entrenamiento",
-    "pagina": "manual"
+    "criterio": "Orden: puntuación deportiva según la ficha: número de modos deportivos (20 %), GPS de doble banda (15 %), mapas (15 %), barómetro/altímetro (10 %), VO2 máx. (10 %), carga y recuperación de entrenamiento (10 %), natación (8 %), resistencia ATM (5 %), brújula (4 %) y autonomía (3 %). Si un dato no consta en la ficha, cuenta como el peor del grupo.",
+    "pagina": "auto",
+    "actualizar": true,
+    "regla": {
+      "universo": "categoria",
+      "ausentes": "peor",
+      "pesos": {
+        "modos": 0.2,
+        "doble_banda": 0.15,
+        "mapas": 0.15,
+        "barometro": 0.1,
+        "vo2": 0.1,
+        "entreno": 0.1,
+        "natacion": 0.08,
+        "atm": 0.05,
+        "brujula": 0.04,
+        "dias": 0.03
+      },
+      "mostrar": [
+        "modos",
+        "atm",
+        "dias"
+      ]
+    },
+    "pagina_id": 1265,
+    "intro": "No existe un reloj mejor para todo, pero sí relojes que ofrecen más para entrenar. Ordenamos los que analizamos por sus **prestaciones deportivas**: modos, GPS, mapas, métricas de entrenamiento y resistencia al agua."
   },
   {
     "nombre": "Top 10 smartwatches para mayores con detección de caídas",
     "categoria": "smartwatch",
     "tipo": "criterio",
-    "criterio": "Producto pensado expresamente para personas mayores (reloj o pulsera senior, localizador, SOS dedicado, pantalla y uso muy simples). No basta con tener detección de caídas",
-    "pagina": "manual"
+    "criterio": "Orden: puntuación de accesibilidad y seguridad según la ficha, entre relojes que mencionan detección de caídas: SOS o emergencias (20 %), detección de caídas (20 %), GPS para localizar (15 %), llamadas (10 %), autonomía (10 %), tamaño de pantalla (8 %), aviso de ritmo irregular (7 %), ECG (5 %) y oxígeno en sangre (5 %). Ningún reloj detecta todas las caídas ni sustituye a la teleasistencia ni a un profesional sanitario.",
+    "pagina": "auto",
+    "actualizar": true,
+    "regla": {
+      "universo": "categoria",
+      "ausentes": "peor",
+      "min": {
+        "caidas": 1
+      },
+      "pesos": {
+        "caidas": 0.2,
+        "sos": 0.2,
+        "gps": 0.15,
+        "llamadas": 0.1,
+        "dias": 0.1,
+        "pulg": 0.08,
+        "irregular": 0.07,
+        "ecg": 0.05,
+        "spo2": 0.05
+      },
+      "mostrar": [
+        "dias",
+        "pulg"
+      ]
+    },
+    "pagina_id": 1172,
+    "intro": "Elegir un reloj para una persona mayor depende sobre todo de su móvil y de si el reloj puede llamar por sí solo. Hemos ordenado diez opciones según lo que hacen ante una caída, con su compatibilidad con iPhone o Android."
   },
   {
     "nombre": "Top 10 Smartphones más vendidos en España",
     "categoria": "smartphone",
     "tipo": "manual",
-    "criterio": "",
-    "pagina": "manual"
+    "criterio": "Orden: puesto en el ranking de más vendidos que encontramos cada semana en internet (se indica la fuente y la fecha). Solo aparecen los modelos que tenemos analizados.",
+    "pagina": "auto",
+    "actualizar": true,
+    "regla": {
+      "universo": "categoria",
+      "min": {
+        "ventas": 1
+      },
+      "pesos": {
+        "ventas": 1
+      },
+      "mostrar": [
+        "precio"
+      ]
+    },
+    "intro": "Los móviles que más se compran en España, con su precio actual y por qué funcionan."
   },
   {
     "nombre": "Top 10 Smartphones con mejor batería",
     "categoria": "smartphone",
     "tipo": "criterio",
-    "criterio": "Batería de 5.000 mAh o más y autonomía destacada (aguanta día y medio o más de uso real); la carga rápida suma.",
+    "criterio": "Orden: capacidad de batería que declara el fabricante (mAh), de mayor a menor, entre todos los móviles que hemos analizado. La autonomía real depende del uso, de la pantalla y del software.",
     "pagina": "auto",
     "revisar_existentes": true,
-    "actualizar": true
+    "actualizar": true,
+    "regla": {
+      "universo": "categoria",
+      "pesos": {
+        "mah": 1
+      },
+      "min": {
+        "mah": 4500
+      },
+      "mostrar": [
+        "mah",
+        "carga"
+      ]
+    }
   },
   {
     "nombre": "Top 10 Smartphones para jugar",
@@ -183,19 +354,47 @@
     "nombre": "Top 10 Smartphones con mejor pantalla",
     "categoria": "smartphone",
     "tipo": "criterio",
-    "criterio": "Panel OLED/AMOLED de alto brillo y 120 Hz o más, con resolución alta y buena calidad de imagen.",
+    "criterio": "Orden: combinación de brillo máximo declarado (60 %) y tasa de refresco máxima (40 %), entre los móviles analizados con 120 Hz o más. Son cifras del fabricante, no mediciones propias.",
     "pagina": "auto",
     "revisar_existentes": true,
-    "actualizar": true
+    "actualizar": true,
+    "regla": {
+      "universo": "categoria",
+      "pesos": {
+        "nits": 0.6,
+        "hz": 0.4
+      },
+      "min": {
+        "hz": 120
+      },
+      "mostrar": [
+        "nits",
+        "hz",
+        "pulg"
+      ]
+    }
   },
   {
     "nombre": "Top 10 Smartphones compactos",
     "categoria": "smartphone",
     "tipo": "criterio",
-    "criterio": "Pantalla de 6,3 pulgadas o menos y tamaño y peso contenidos: se manejan con una mano.",
+    "criterio": "Orden: tamaño de pantalla de menor a mayor entre los móviles analizados de 6,3 pulgadas o menos. Los más pequeños van primero.",
     "pagina": "auto",
     "revisar_existentes": true,
-    "actualizar": true
+    "actualizar": true,
+    "regla": {
+      "universo": "categoria",
+      "pesos": {
+        "pulg": -1
+      },
+      "max": {
+        "pulg": 6.3
+      },
+      "mostrar": [
+        "pulg",
+        "peso"
+      ]
+    }
   },
   {
     "nombre": "Top 10 Smartphones plegables",
@@ -219,10 +418,23 @@
     "nombre": "Top 10 Smartphones con carga rápida",
     "categoria": "smartphone",
     "tipo": "criterio",
-    "criterio": "Carga rápida de 45 W o más con cargador compatible, con la potencia indicada en la ficha; la carga inalámbrica suma.",
+    "criterio": "Orden: potencia máxima de carga por cable que declara el fabricante (W), de mayor a menor, entre todos los móviles analizados. Algunos cargadores no vienen en la caja.",
     "pagina": "auto",
     "revisar_existentes": true,
-    "actualizar": true
+    "actualizar": true,
+    "regla": {
+      "universo": "categoria",
+      "pesos": {
+        "carga": 1
+      },
+      "min": {
+        "carga": 45
+      },
+      "mostrar": [
+        "carga",
+        "mah"
+      ]
+    }
   },
   {
     "nombre": "Top 10 Smartphones resistentes a golpes",
@@ -237,10 +449,22 @@
     "nombre": "Top 10 Smartphones resistentes al agua",
     "categoria": "smartphone",
     "tipo": "criterio",
-    "criterio": "Certificación de resistencia al agua IP67, IP68 o IP69 indicada en la ficha técnica.",
+    "criterio": "Orden: certificación IP declarada, de mayor a menor (IP69, IP68, IP67), entre los móviles analizados. En empate, gana el de mejor puntuación en nuestro análisis. IP indica resistencia al agua dulce, no al mar ni al agua con jabón.",
     "pagina": "auto",
     "revisar_existentes": true,
-    "actualizar": true
+    "actualizar": true,
+    "regla": {
+      "universo": "categoria",
+      "pesos": {
+        "ip": 1
+      },
+      "min": {
+        "ip": 67
+      },
+      "mostrar": [
+        "ip"
+      ]
+    }
   },
   {
     "nombre": "Top 10 Smartphones con mejor sonido",
@@ -250,5 +474,229 @@
     "pagina": "auto",
     "revisar_existentes": true,
     "actualizar": true
+  },
+  {
+    "categoria": "tablet",
+    "pagina": "auto",
+    "actualizar": true,
+    "nombre": "Top Tablets económicas (menos de 200€)",
+    "tipo": "precio",
+    "criterio": "",
+    "min": 0,
+    "max": 200
+  },
+  {
+    "categoria": "tablet",
+    "pagina": "auto",
+    "actualizar": true,
+    "nombre": "Top Tablets gama media (entre 200€ y 500€)",
+    "tipo": "precio",
+    "criterio": "",
+    "min": 200,
+    "max": 500
+  },
+  {
+    "categoria": "tablet",
+    "pagina": "auto",
+    "actualizar": true,
+    "nombre": "Top Tablets gama alta (más de 500€)",
+    "tipo": "precio",
+    "criterio": "",
+    "min": 500,
+    "max": ""
+  },
+  {
+    "categoria": "tablet",
+    "pagina": "auto",
+    "actualizar": true,
+    "nombre": "Top 10 Tablets con mejor batería",
+    "tipo": "criterio",
+    "criterio": "Orden: capacidad de batería declarada (mAh), de mayor a menor, entre todas las tablets analizadas. La autonomía real depende del uso y de la pantalla.",
+    "regla": {
+      "universo": "categoria",
+      "pesos": {
+        "mah": 1
+      },
+      "mostrar": [
+        "mah",
+        "pulg"
+      ]
+    }
+  },
+  {
+    "categoria": "tablet",
+    "pagina": "auto",
+    "actualizar": true,
+    "nombre": "Top 10 Tablets con mejor pantalla",
+    "tipo": "criterio",
+    "criterio": "Orden: combinación de brillo máximo declarado (50 %), tasa de refresco (30 %) y panel OLED/AMOLED (20 %) entre las tablets analizadas. Son cifras del fabricante, no mediciones propias.",
+    "regla": {
+      "universo": "categoria",
+      "pesos": {
+        "nits": 0.5,
+        "hz": 0.3,
+        "oled": 0.2
+      },
+      "mostrar": [
+        "nits",
+        "hz",
+        "pulg"
+      ]
+    }
+  },
+  {
+    "categoria": "tablet",
+    "pagina": "auto",
+    "actualizar": true,
+    "nombre": "Top 10 Tablets con lápiz para dibujar y tomar notas",
+    "tipo": "criterio",
+    "criterio": "Tablets analizadas con lápiz compatible (incluido o aparte), ordenadas por nuestra puntuación. Comprueba si el lápiz viene en la caja: no siempre es así.",
+    "regla": {
+      "universo": "categoria",
+      "pesos": {
+        "puntos": 1
+      },
+      "min": {
+        "lapiz": 1
+      },
+      "mostrar": [
+        "pulg",
+        "precio"
+      ]
+    }
+  },
+  {
+    "categoria": "tablet",
+    "pagina": "auto",
+    "actualizar": true,
+    "nombre": "Top 10 Tablets con 4G o 5G (SIM)",
+    "tipo": "criterio",
+    "criterio": "Tablets analizadas con conectividad móvil 4G o 5G (ranura SIM o eSIM), ordenadas por nuestra puntuación. Necesitas un plan de datos aparte.",
+    "regla": {
+      "universo": "categoria",
+      "pesos": {
+        "puntos": 1
+      },
+      "min": {
+        "sim": 1
+      },
+      "mostrar": [
+        "pulg",
+        "precio"
+      ]
+    }
+  },
+  {
+    "categoria": "tablet",
+    "pagina": "auto",
+    "actualizar": true,
+    "nombre": "Top 10 Tablets compactas",
+    "tipo": "criterio",
+    "criterio": "Orden: tamaño de pantalla de menor a mayor entre las tablets analizadas de 9 pulgadas o menos. Las más pequeñas van primero.",
+    "regla": {
+      "universo": "categoria",
+      "pesos": {
+        "pulg": -1
+      },
+      "max": {
+        "pulg": 9
+      },
+      "mostrar": [
+        "pulg",
+        "peso"
+      ]
+    }
+  },
+  {
+    "categoria": "tablet",
+    "pagina": "auto",
+    "actualizar": true,
+    "nombre": "Top 10 Tablets para estudiar y trabajar",
+    "tipo": "criterio",
+    "criterio": "Pantalla de 10 pulgadas o más, rendimiento fluido para multitarea, buena batería y soporte para teclado o lápiz o modo escritorio"
+  },
+  {
+    "categoria": "tablet",
+    "pagina": "auto",
+    "actualizar": true,
+    "nombre": "Top 10 Tablets para niños",
+    "tipo": "criterio",
+    "criterio": "Pensada para niños: funda reforzada o resistente, control parental, contenido infantil o precio contenido para un uso intensivo y golpes"
+  },
+  {
+    "categoria": "tablet",
+    "pagina": "auto",
+    "actualizar": true,
+    "nombre": "Top 10 Tablets para jugar",
+    "tipo": "criterio",
+    "criterio": "Procesador de gama alta, pantalla de 90 Hz o más y RAM suficiente (8 GB o más) para videojuegos exigentes"
+  },
+  {
+    "categoria": "tablet",
+    "pagina": "auto",
+    "actualizar": true,
+    "nombre": "Top novedades en Tablets",
+    "tipo": "manual",
+    "criterio": "Las últimas tablets lanzadas al mercado, de más nueva a más antigua, sea cual sea su precio o gama.",
+    "minimo": 1,
+    "maximo": 20,
+    "orden": "recientes",
+    "novedad_meses": 3,
+    "intro": "Descubre las **novedades en tablets** más recientes: las últimas **tablets lanzadas** al mercado, de cualquier precio y gama. Compara sus características, consulta el **precio actualizado en Amazon** y lee nuestro análisis de cada modelo."
+  },
+  {
+    "nombre": "Top 10 mejores smartwatches multideporte premium",
+    "categoria": "smartwatch",
+    "tipo": "criterio",
+    "pagina": "auto",
+    "actualizar": true,
+    "regla": {
+      "universo": "categoria",
+      "ausentes": "peor",
+      "min": {
+        "precio": 200
+      },
+      "pesos": {
+        "modos": 0.2,
+        "doble_banda": 0.15,
+        "mapas": 0.15,
+        "barometro": 0.1,
+        "vo2": 0.1,
+        "entreno": 0.1,
+        "natacion": 0.08,
+        "atm": 0.05,
+        "brujula": 0.04,
+        "dias": 0.03,
+        "gps": 0.05
+      },
+      "mostrar": [
+        "modos",
+        "precio"
+      ]
+    },
+    "criterio": "Orden: la misma puntuación deportiva del Top de deportes, solo entre relojes de 200 € o más. Si un dato no consta en la ficha, cuenta como el peor del grupo.",
+    "pagina_id": 743,
+    "intro": "Los **smartwatches multideporte de gama alta** con más prestaciones deportivas de los que hemos analizado: modos, GPS, mapas y métricas de entrenamiento."
+  },
+  {
+    "nombre": "Top 10 Smartwatches más vendidos en España",
+    "categoria": "smartwatch",
+    "tipo": "manual",
+    "pagina": "auto",
+    "actualizar": true,
+    "regla": {
+      "universo": "categoria",
+      "min": {
+        "ventas": 1
+      },
+      "pesos": {
+        "ventas": 1
+      },
+      "mostrar": [
+        "precio"
+      ]
+    },
+    "criterio": "Orden: puesto en el ranking de más vendidos que encontramos cada semana en internet (se indica la fuente y la fecha). Solo aparecen los modelos que tenemos analizados.",
+    "pagina_id": 312
   }
 ]
