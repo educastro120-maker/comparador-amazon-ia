@@ -778,7 +778,9 @@ def procesar_y_publicar(producto):
             ("🌐 Conectividad", s.get('conectividad', []))
         ]
     elif categoria_str != 'smartwatch':   # categoría genérica: las secciones las decide la ficha
-        spec_rows = [(f"🔹 {str(k).replace('_', ' ').capitalize()}", v) for k, v in (s.items() if isinstance(s, dict) else []) if v][:8]
+        ICONOS = {"pantalla": "📺", "rendimiento": "⚡", "camaras": "📸", "camara": "📸", "bateria": "🔋", "almacenamiento": "💾", "conectividad": "🌐",
+                  "sonido": "🔊", "audio": "🔊", "software": "🧩", "construccion": "🛡️", "diseno": "🛡️", "accesorios": "✏️", "sensores": "💓"}
+        spec_rows = [(f"{ICONOS.get(str(k).lower(), '🔹')} {str(k).replace('_', ' ').capitalize()}", v) for k, v in (s.items() if isinstance(s, dict) else []) if v][:8]
         if not spec_rows:
             print(f"❌ ABORTANDO PUBLICACIÓN de '{producto['modelo_corto']}': la ficha no trae secciones de especificaciones.")
             return False
