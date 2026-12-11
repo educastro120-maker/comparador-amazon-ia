@@ -15,6 +15,7 @@ import requests
 
 import generar_rankings as gr
 import etiquetado
+import fichas
 
 PUBLICAR = os.environ.get("PUBLICAR_AL_COMPLETAR", "si").strip().lower() != "no"
 MINIMO = int(os.environ.get("TOP_N", "10"))
@@ -59,9 +60,10 @@ def fila_de_post(p, reg, medios=None):
         puntos = float(puntos or 0)
     except (TypeError, ValueError):
         puntos = 0
-    return {"nombre": nombre, "precio": gr.precio_es(precio), "amazon": amazon, "imagen": imagen_entrada or (reg or {}).get("imagen") or gr.imagen_de_biblioteca(nombre),
+    return {"id": p.get("id"), "nombre": nombre, "precio": gr.precio_es(precio), "amazon": amazon, "imagen": imagen_entrada or (reg or {}).get("imagen") or gr.imagen_de_biblioteca(nombre),
             "resumen": gr.recortar_frase((reg or {}).get("resumen", "") or gr.resumen_de_contenido(c), 150), "analisis": p.get("link", ""), "puntos": puntos,
-            "status": p.get("status", ""), "fecha": p.get("date", ""), "motivo": (reg or {}).get("badge", "")}
+            "status": p.get("status", ""), "fecha": p.get("date", ""), "motivo": (reg or {}).get("badge", ""),
+            "m": fichas.extraer(c, (reg or {}).get("precio", ""))}
 
 
 def fecha_efectiva(p, reg):
@@ -97,6 +99,7 @@ def main():
         if r.status_code == 200:
             medios.update({m["id"]: m.get("source_url", "") for m in r.json()})
     registro = gr.cargar_json(gr.RUTA_PUBLICADOS, {})
+    ventas = gr.cargar_json(os.path.join(os.environ.get("CARPETA_DATOS", "data"), "ventas.json"), {})   # lo escribe ventas_semanales.py
     por_post = {r["post_id"]: r for r in registro.values() if isinstance(r, dict) and r.get("post_id")}
     id_tag = {html.unescape(t["name"]).strip().lower(): t["id"] for t in tags}
     por_slug = {p["slug"]: p for p in paginas}
@@ -129,6 +132,9 @@ def main():
                 fila = fila_de_post(p, reg, medios)
                 fila["fecha"] = f
                 filas.append(fila)
+        elif (e.get("regla") or {}).get("universo") == "categoria":   # compiten todas las entradas de la categoría, lleven o no la etiqueta
+            filas = [fila_de_post(p, por_post[p["id"]], medios) for p in posts
+                     if p["id"] in por_post and (por_post[p["id"]].get("categoria") or "").lower() == (e.get("categoria") or "").lower()]
         else:
             filas = [fila_de_post(p, por_post.get(p["id"]), medios) for p in posts if tid in p.get("tags", [])]
         titulo = e.get("titulo_pagina") or nombre
@@ -162,7 +168,26 @@ def main():
             rehacer_diseno = True   # publicada con un diseño anterior: se rehace con el actual, sin despublicarla
             print(f"🎨 {titulo}: publicada con un diseño anterior o con la introducción provisional; se rehace.")
 
-        if e.get("orden") == "recientes":   # más nuevas primero (por fecha de la entrada)
+        regla = e.get("regla")
+        nota_fuente = ""
+        if regla and "ventas" in (regla.get("pesos") or {}):   # más vendidos: puesto en el ranking de la semana (fuente y fecha visibles en la página)
+            v = ventas.get((e.get("categoria") or "").lower(), {})
+            for f in filas:
+                reg_f = por_post.get(f.get("id")) or {}
+                pos = (v.get("posiciones") or {}).get(gr.slugify(f"{reg_f.get('marca', '')} {reg_f.get('modelo', '')}"))
+                if pos:
+                    f["m"]["ventas"] = float(max(1, 26 - int(pos)))
+            if v:
+                nota_fuente = f" Fuente del ranking de ventas: {v.get('fuente', '')}{' (' + v['fecha'] + ')' if v.get('fecha') else ''}; consultado el {v.get('actualizado', '')}."
+        if regla:   # orden OBJETIVO por cifras de la ficha (data/etiquetas.json → "regla"), sin IA
+            orden = fichas.ordenar([(i, f["m"]) for i, f in enumerate(filas)], regla)
+            filas = [filas[i] for i, _ in orden]
+            for f in filas:
+                f["motivo"] = fichas.rotular(f["m"], regla.get("mostrar")) or f["motivo"]
+            if not filas:
+                print(f"— {nombre}: ninguna entrada publicada tiene todas las cifras que pide la regla ({', '.join((regla.get('pesos') or {}))}).")
+                continue
+        elif e.get("orden") == "recientes":   # más nuevas primero (por fecha de la entrada)
             filas.sort(key=lambda f: f["fecha"], reverse=True)
         else:
             filas.sort(key=lambda f: (-f["puntos"], f["nombre"]))
@@ -175,7 +200,7 @@ def main():
         publicadas = sum(1 for f in top if f["status"] == "publish")
         completa = len(top) >= minimo and publicadas >= minimo
         rk = {"slug": slug, "titulo": titulo, "categoria": e.get("categoria", ""), "intro": e.get("intro") or f"Estos son los productos de nuestra selección «{nombre}». Los analizamos uno a uno y te dejamos el enlace a Amazon.",
-              "criterio": e.get("criterio") or "Selección según las características y el precio de cada producto.",
+              "criterio": (e.get("criterio") or "Selección según las características y el precio de cada producto.") + nota_fuente,
               "datos_de": gr.datetime.now().strftime("%d/%m/%Y")}
         contenido = MARCA.format(slug) + gr.construir_html(rk, top)
         estado = "publish" if (rehacer_diseno or (completa and PUBLICAR)) else "draft"
