@@ -316,9 +316,7 @@ def obtener_o_crear_etiqueta(nombre):
                 if html.unescape(t.get("name", "")).strip().lower() == nombre.strip().lower():
                     etiqueta_id = t["id"]
                     break
-        if etiqueta_id is None and etiquetado.activo():
-            print(f"   ⚠️ La etiqueta «{nombre}» NO existe en WordPress y el robot no crea etiquetas. Créala tú con ese nombre exacto.")
-        elif etiqueta_id is None:
+        if etiqueta_id is None:   # los nombres vienen de tu lista (etiquetas.json) o de rankings.json: es seguro crearla
             res = requests.post(endpoint, json={"name": nombre}, auth=(WP_USER, WP_APP_PASSWORD), timeout=15)
             if res.status_code == 201:
                 etiqueta_id = res.json()["id"]
