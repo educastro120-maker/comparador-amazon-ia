@@ -1,0 +1,124 @@
+"""
+RANKING SEMANAL DE MÁS VENDIDOS (con fuente y fecha)
+====================================================
+Una vez por semana y categoría: busca en internet (Tavily) listas de «más vendidos» en España, le pide a Gemini que SOLO copie
+el orden que aparece en el texto (nunca de memoria) y guarda en data/ventas.json en qué puesto está cada uno de TUS productos,
+junto con la fuente y la fecha. Las páginas «más vendidos» (regla con "ventas") se ordenan con ese archivo y enseñan la fuente.
+Gasto: 2 créditos de Tavily y 1 llamada a Gemini por categoría y semana. Si no se encuentra un ranking fiable, no cambia nada.
+Variables: VENTAS_CATEGORIAS (por defecto: las de data/categorias.json), FORZAR_VENTAS=si (ignora el plazo de 6 días).
+"""
+import os, re, sys
+from datetime import date, timedelta
+
+import descubrir_catalogo as dc
+from google.genai import types
+
+RUTA_VENTAS = os.path.join(dc.CARPETA_DATOS, "ventas.json")
+FORZAR = os.environ.get("FORZAR_VENTAS", "").strip().lower() == "si"
+VARIANTES = {"pro", "plus", "ultra", "max", "mini", "xl", "fe", "lite", "se", "fold", "flip", "air", "neo", "gt", "turbo", "prime", "active", "classic", "ultimate", "smart"}
+
+
+def tokens(t):
+    return [x for x in dc.slugify(t).split("-") if x]
+
+
+def emparejar(nombre, registro, categoria):
+    """Producto tuyo (clave del registro) que corresponde al nombre del ranking: todas sus palabras aparecen y el nombre
+    del ranking no añade variantes (Pro, XL, Ultra...). Gana el más específico."""
+    tn = set(tokens(nombre))
+    mejor, largo = None, 0
+    for clave, r in registro.items():
+        if not isinstance(r, dict) or not r.get("post_id") or str(r.get("categoria", "")).lower() != categoria:
+            continue
+        tr = tokens(f"{r.get('marca', '')} {r.get('modelo', '')}")
+        if not tr or not all(x in tn for x in tr):
+            continue
+        extra = [x for x in tn if x not in tr]
+        if any(x in VARIANTES for x in extra):
+            continue
+        if len(tr) > largo:
+            mejor, largo = clave, len(tr)
+    return mejor
+
+
+def pedir_ranking(descripcion, contexto):
+    hoy = date.today().strftime("%d/%m/%Y")
+    prompt = f"""Hoy es {hoy}. Tienes TEXTO ENCONTRADO EN INTERNET sobre los {descripcion} MÁS VENDIDOS en España (Amazon.es u otras fuentes).
+Usa EXCLUSIVAMENTE ese texto; no uses nada de memoria. Copia el orden de ventas que aparezca. Si el texto no contiene una lista ordenada de más
+vendidos (por ventas, no por «mejores» ni «recomendados»), devuelve la lista vacía.
+
+Responde ÚNICAMENTE con JSON: {{"fuente": "nombre de la fuente principal", "url": "...", "fecha": "AAAA-MM-DD o vacío si no consta",
+"ranking": [{{"pos": 1, "nombre": "Marca Modelo"}}]}}   (máximo 25 puestos, sin marcas genéricas, ordenados del más vendido al menos).
+
+TEXTO ENCONTRADO:
+{contexto}"""
+    for modelo in dc.MODELOS:
+        try:
+            print(f"   🤖 Leyendo el ranking con {modelo}...")
+            r = dc.client.models.generate_content(model=modelo, contents=prompt,
+                                                  config=types.GenerateContentConfig(response_mime_type="application/json", temperature=0.0, max_output_tokens=4096))
+            d = dc.json_desde_texto(r.text)
+            return d if isinstance(d, dict) else None
+        except Exception as e:
+            print(f"   ⚠️ Fallo con {modelo}: {type(e).__name__} -> {str(e)[:160]}")
+    return None
+
+
+def main():
+    ventas = dc.cargar_json(RUTA_VENTAS, {})
+    registro = dc.cargar_json(dc.RUTA_PUBLICADOS, {})
+    estado = dc.cargar_json(dc.RUTA_ESTADO, {})
+    hoy = date.today()
+    pedidas = [c.strip().lower() for c in os.environ.get("VENTAS_CATEGORIAS", "").split(",") if c.strip()]
+    cats = pedidas or [k for k, v in dc.categorias.cargar().items() if v.get("activa", True)]
+    for cat in cats:
+        cfg = dc.categorias.info(cat)
+        previo = ventas.get(cat, {})
+        try:
+            ultima = date.fromisoformat(previo.get("actualizado", "2000-01-01"))
+        except ValueError:
+            ultima = date(2000, 1, 1)
+        if not FORZAR and hoy - ultima < timedelta(days=6):
+            print(f"⏭️ [{cat}] ranking de ventas actualizado el {ultima:%d/%m/%Y}: no toca todavía.")
+            continue
+        if sum(1 for r in registro.values() if isinstance(r, dict) and str(r.get("categoria", "")).lower() == cat and r.get("post_id")) < 3:
+            print(f"⏭️ [{cat}] todavía hay muy pocas entradas.")
+            continue
+        d = cfg["descripcion"]
+        print(f"\n📈 [{cat}] Buscando el ranking de más vendidos de {d}...")
+        textos = []
+        try:
+            for q in (f"{d} más vendidos Amazon.es ranking {hoy.strftime('%B %Y')}", f"los {d} más vendidos en España {hoy.year} lista"):
+                res = dc.buscar_tavily(q, estado)
+                if res:
+                    textos.append(dc.construir_contexto(res))
+        except dc.SinCupo as e:
+            print(f"🛑 {e}")
+            break
+        dc.guardar_json(dc.RUTA_ESTADO, estado)
+        if not textos:
+            print(f"   ⚠️ [{cat}] sin resultados: se mantiene el ranking anterior.")
+            continue
+        r = pedir_ranking(d, "\n\n".join(textos)[:dc.MAX_CONTEXTO * 2])
+        lista = (r or {}).get("ranking") or []
+        pos = {}
+        for it in lista:
+            try:
+                n, nombre = int(it.get("pos")), str(it.get("nombre", ""))
+            except (TypeError, ValueError):
+                continue
+            clave = emparejar(nombre, registro, cat)
+            if clave and clave not in pos:
+                pos[clave] = n
+        print(f"   📋 Ranking leído: {len(lista)} puestos; coinciden con tus entradas: {len(pos)}.")
+        if len(pos) < 3:
+            print(f"   ⚠️ [{cat}] muy pocas coincidencias con tus productos: se mantiene el ranking anterior.")
+            continue
+        ventas[cat] = {"actualizado": hoy.isoformat(), "fuente": (r or {}).get("fuente", "") or "listas de más vendidos", "url": (r or {}).get("url", ""),
+                       "fecha": (r or {}).get("fecha", ""), "posiciones": pos}
+        dc.guardar_json(RUTA_VENTAS, ventas)
+        print(f"   ✅ [{cat}] guardado ({ventas[cat]['fuente']}).")
+
+
+if __name__ == "__main__":
+    main()
