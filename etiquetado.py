@@ -72,7 +72,8 @@ def por_precio(categoria, precio):
 def por_criterio(categoria, ficha_texto, llamar_ia, solo=None):
     """La IA elige entre las etiquetas 'criterio' de la categoría. llamar_ia(prompt) -> dict o None."""
     opciones = [e for e in cargar() if e.get("tipo") == "criterio" and e.get("categoria", "").lower() == categoria.lower()
-                and (solo is None or e["nombre"] in solo)]
+                and (solo is None or e["nombre"] in solo)
+                and (e.get("regla") or {}).get("universo") != "categoria"]   # los Top por regla compiten todos: no hace falta etiquetar
     if not opciones or not llamar_ia:
         return []
     lista = "\n".join(f'- "{e["nombre"]}": {e.get("criterio", "")}' for e in opciones)
