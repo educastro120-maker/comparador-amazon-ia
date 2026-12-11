@@ -14,5 +14,13 @@
     "intro": "**{analisis} móviles analizados** y **{tops} rankings** sin rodeos. Cámara, batería, rendimiento y precio frente a frente para que encuentres el **mejor smartphone para ti**, tanto si buscas un gama alta como una ganga por menos de 200 €.",
     "orden": "puntuacion",
     "visibles": 15
+  },
+  {
+    "categoria": "tablet",
+    "titulo": "Tablets: los mejores Top y todos los análisis",
+    "slug": "tablets-top-y-analisis",
+    "intro": "**{analisis} tablets analizadas** y **{tops} rankings** sin rodeos. Pantalla, batería, rendimiento y precio frente a frente para que encuentres la **mejor tablet para ti**, tanto si buscas una para estudiar o dibujar como una opción económica para casa.",
+    "orden": "puntuacion",
+    "visibles": 15
   }
 ]
