@@ -5242,7 +5242,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://www.mundoxiaomi.com/tablets/aqui-estan-redmi-pad-2-redmi-pad-2-4g-nuevas-tablets-gama-media-xiaomi-este-precio-fecha-caracteristicas",
       "https://www.chollometro.com/categorias/xiaomi-redmi-pad",
@@ -5252,6 +5252,7 @@
       "https://www.kimovil.com/es/donde-comprar-xiaomi-redmi-pad-2-pro"
     ],
     "descubierto_el": "2026-12-12",
-    "verificar": true
+    "verificar": true,
+    "publicado_el": "2026-12-12"
   }
 ]

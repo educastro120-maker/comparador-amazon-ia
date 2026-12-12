@@ -6573,7 +6573,13 @@
     "badge": "EXCELENCIA FOTOGRÁFICA Y RENDIMIENTO PREMIUM",
     "puntuacion": 9.4,
     "fecha": "2026-12-11",
-    "fecha_lanzamiento": ""
+    "fecha_lanzamiento": "",
+    "video_id": "mhofPE0zafk",
+    "video_titulo": "Huawei Pura 80 Pro 📱 Un TELEFONAZO que tienes que tener en cuenta en 2025 | Review",
+    "video_canal": "GrupoReviews",
+    "video_fecha": "2026-12-12",
+    "video_estado": "auto",
+    "video_posicion": "final"
   },
   "apple-iphone-16e": {
     "categoria": "smartphone",
@@ -6591,7 +6597,13 @@
     "badge": "LA NUEVA ERA DE APPLE",
     "puntuacion": 9.4,
     "fecha": "2026-12-11",
-    "fecha_lanzamiento": "2025-02"
+    "fecha_lanzamiento": "2025-02",
+    "video_id": "u_C4LLILZyE",
+    "video_titulo": "¿Para QUIÉN es Esto? | iPhone 16e Review",
+    "video_canal": "Domingo Gomes",
+    "video_fecha": "2026-12-12",
+    "video_estado": "auto",
+    "video_posicion": "final"
   },
   "xiaomi-poco-x7-pro": {
     "categoria": "smartphone",
@@ -6609,7 +6621,13 @@
     "badge": "BEST SELLER EN GAMA MEDIA-ALTA",
     "puntuacion": 9.4,
     "fecha": "2026-12-11",
-    "fecha_lanzamiento": "2025-01"
+    "fecha_lanzamiento": "2025-01",
+    "video_id": "IYiFiwT7b4g",
+    "video_titulo": "SÍ o NO? - Review Tras 30 Días de uso - POCO X7 Pro",
+    "video_canal": "XalTech",
+    "video_fecha": "2026-12-12",
+    "video_estado": "auto",
+    "video_posicion": "final"
   },
   "motorola-edge-70": {
     "categoria": "smartphone",
@@ -7083,6 +7101,30 @@
     "video_id": "TyVnKhRAyrM",
     "video_titulo": "TABLET ANDROID BARATA!! Redmi Pad 2 REVIEW",
     "video_canal": "Topes de Gama",
+    "video_fecha": "2026-12-12",
+    "video_estado": "auto",
+    "video_posicion": "final"
+  },
+  "xiaomi-redmi-pad-2-pro": {
+    "categoria": "tablet",
+    "marca": "Xiaomi",
+    "modelo": "Redmi Pad 2 Pro",
+    "titulo": "Xiaomi Redmi Pad 2 Pro - Tablet de 12.1\" 2.5K 120 Hz (Snapdragon 7s Gen 4, 12000 mAh)",
+    "url_post": "https://topcomparador.es/?p=2958",
+    "post_id": 2958,
+    "link_afiliado": "https://www.amazon.es/s?k=Xiaomi+Redmi+Pad+2+Pro&tag=topcomparad00-21",
+    "tiene_link_corto": false,
+    "precio": "260.00€",
+    "imagen": "",
+    "tiene_imagen": false,
+    "resumen": "La Xiaomi Redmi Pad 2 Pro se posiciona como una de las opciones más atractivas y equilibradas en el mercado actual de tablets multimedia y de productividad. Equipada con una imponente pantalla LCD de 12,1 pulgadas con resolución 2,5K y una fluida tasa de refresco de 120 Hz, garantiza una experiencia visual sobresaliente. En su interior, el eficiente procesador Qualcomm Snapdragon 7s Gen 4 junto co",
+    "badge": "MEJOR TABLET CALIDAD PRECIO",
+    "puntuacion": 9.1,
+    "fecha": "2026-12-12",
+    "fecha_lanzamiento": "",
+    "video_id": "CjkyuBHubbc",
+    "video_titulo": "Redmi Pad 2 vs Redmi Pad 2 Pro, ¿Cuál COMPRAR?",
+    "video_canal": "dBeta",
     "video_fecha": "2026-12-12",
     "video_estado": "auto",
     "video_posicion": "final"
