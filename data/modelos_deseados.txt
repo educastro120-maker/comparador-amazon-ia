@@ -1,11 +1,11 @@
 # Formato: categoria | Marca Modelo | etiquetas
-tablet | Apple iPad mini (2026, OLED) | compactas
-tablet | Apple iPad mini (A17 Pro) | compactas
-tablet | Lenovo Legion Tab Gen 5 | compactas
-tablet | REDMAGIC Astra 2 | compactas
-tablet | Xiaomi Pad Mini | compactas
-tablet | Samsung Galaxy Tab A11 | compactas
-tablet | Samsung Galaxy Tab Active5 | compactas
-tablet | Lenovo Idea Tab 8 | compactas
-tablet | Xiaomi Redmi Pad SE 8.7 | compactas
-tablet | BOOX Palma Pro 2 | compactas
+# hecho: tablet | Apple iPad mini (2026, OLED) | compactas
+# no encontrado: tablet | Apple iPad mini (A17 Pro) | compactas
+# hecho: tablet | Lenovo Legion Tab Gen 5 | compactas
+# hecho: tablet | REDMAGIC Astra 2 | compactas
+# hecho: tablet | Xiaomi Pad Mini | compactas
+# hecho: tablet | Samsung Galaxy Tab A11 | compactas
+# hecho: tablet | Samsung Galaxy Tab Active5 | compactas
+# hecho: tablet | Lenovo Idea Tab 8 | compactas
+# hecho: tablet | Xiaomi Redmi Pad SE 8.7 | compactas
+# hecho: tablet | BOOX Palma Pro 2 | compactas
