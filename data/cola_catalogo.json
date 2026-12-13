@@ -5466,7 +5466,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://www.netz-trends.de/es/ipad-mini-oled-desde-749-e-en-espana-70-e-mas-que-antes-a-la-venta-el-6-de-noviembre",
       "https://www.xataka.com/tablet/apple-ipad-mini-caracteristicas-precio-ficha-tecnica",
@@ -5477,7 +5477,8 @@
     ],
     "descubierto_el": "2026-12-13",
     "verificar": true,
-    "etiquetas_pedidas": "compactas"
+    "etiquetas_pedidas": "compactas",
+    "publicado_el": "2026-12-13"
   },
   {
     "marca": "Lenovo",
@@ -5491,7 +5492,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://www.notebookcheck.org/Lenovo-Legion-Tab-Gen-5.1251666.0.html",
       "https://www.notebookcheck.net/Lenovo-Legion-Tab-Gen-5.1251665.0.html",
@@ -5502,7 +5503,8 @@
     ],
     "descubierto_el": "2026-12-13",
     "verificar": true,
-    "etiquetas_pedidas": "compactas"
+    "etiquetas_pedidas": "compactas",
+    "publicado_el": "2026-12-13"
   },
   {
     "marca": "REDMAGIC",
@@ -5516,7 +5518,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://elchapuzasinformatico.com/2026/07/redmagic-astra-2-review",
       "https://eu.redmagic.gg/es/products/redmagic-astra-2-gaming-tablet",
@@ -5527,7 +5529,8 @@
     ],
     "descubierto_el": "2026-12-13",
     "verificar": true,
-    "etiquetas_pedidas": "compactas"
+    "etiquetas_pedidas": "compactas",
+    "publicado_el": "2026-12-13"
   },
   {
     "marca": "Xiaomi",
@@ -5541,7 +5544,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://www.idealo.es/precios/208234403/xiaomi-pad-mini.html",
       "https://es.aliexpress.com/s/wiki-ssr/article/xiaomi-pad-mini-2025-precios",
@@ -5552,7 +5555,8 @@
     ],
     "descubierto_el": "2026-12-13",
     "verificar": true,
-    "etiquetas_pedidas": "compactas"
+    "etiquetas_pedidas": "compactas",
+    "publicado_el": "2026-12-13"
   },
   {
     "marca": "Samsung",
@@ -5566,7 +5570,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://www.samsung.com/es/business/tablets/galaxy-tab-active/galaxy-tab-active5-sm-x300nzgaeeb",
       "https://es.kalvo.com/samsung-galaxy-tab-active5-93517.html",
@@ -5577,7 +5581,8 @@
     ],
     "descubierto_el": "2026-12-13",
     "verificar": true,
-    "etiquetas_pedidas": "compactas"
+    "etiquetas_pedidas": "compactas",
+    "publicado_el": "2026-12-13"
   },
   {
     "marca": "Lenovo",
@@ -5653,5 +5658,101 @@
     "descubierto_el": "2026-12-13",
     "verificar": true,
     "etiquetas_pedidas": "compactas"
+  },
+  {
+    "marca": "Huawei",
+    "modelo_corto": "MatePad 11.5 S 2026",
+    "busqueda": "Huawei MatePad 11.5 S 2026",
+    "titulo": "Huawei MatePad 11.5 S 2026 Tablet 11,5\" PaperMatte 144 Hz, 12 GB RAM, 256 GB, 8800 mAh",
+    "especificaciones": "Tablet con pantalla LCD PaperMatte de 11,5 pulgadas, resolución de 2.800 x 1.840 píxeles, tasa de refresco de hasta 144 Hz y 500 nits de brillo. Equipada con procesador Kirin T92C Hexa-core, 12 GB de memoria RAM y 256 GB de almacenamiento. Incluye batería de 8.800 mAh con carga rápida de 40 W. Dispone de cámara trasera de 13 MP (f/1.8) y frontal de 8 MP (f/2.0). Sistema operativo HarmonyOS 4.3 basado en Android 12. Conectividad WiFi 6, Bluetooth 5.2 y USB-C. Dimensiones de 261 x 177,3 x 6,1 mm y peso de 515 gramos. Cuenta con cuatro altavoces y dos micrófonos.",
+    "precio": "349.00€",
+    "fecha_lanzamiento": "2026-02",
+    "categoria": "tablet",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "pendiente",
+    "fuentes": [
+      "https://www.xataka.com/analisis/huawei-matepad-11-5-s-2026-analisis-caracteristicas-precio-especificaciones/amp",
+      "https://www.mediamarkt.es/es/brand/huawei/tablets/matepad",
+      "https://www.youtube.com/watch?v=Ypr1-QUvxK8",
+      "https://www.notebookcheck.org/Huawei-MatePad-11-5-S-2026-con-pantalla-PaperMatte-ultratransparente-ya-disponible-a-precio-de-venta-anticipada.1205320.0.html",
+      "https://www.xatakamovil.com/huawei/huawei-matepad-11-5-caracteristicas-precio-ficha-tecnica",
+      "https://consumer.huawei.com/es/tablets/matepad-12-x-2025/specs"
+    ],
+    "descubierto_el": "2026-12-13",
+    "verificar": true
+  },
+  {
+    "marca": "Huawei",
+    "modelo_corto": "MatePad 12 X",
+    "busqueda": "Huawei MatePad 12 X",
+    "titulo": "Huawei MatePad 12 X 12\" PaperMatte, 12 GB RAM, 256 GB, 1000 nits",
+    "especificaciones": "Tablet con pantalla PaperMatte IPS de 12 pulgadas, resolución de 2800 x 1840 píxeles (288 PPI) y brillo máximo de 1.000 nits. Procesador Kirin T92B Octa-core, 12 GB de RAM y 256 GB de almacenamiento. Cámara trasera de 50 MP (f/1.8). Sistema operativo HarmonyOS 4.3. Incluye 6 altavoces, 2 micrófonos y teclado magnético inteligente con tecnología NearLink.",
+    "precio": "436.00€",
+    "fecha_lanzamiento": "2025-01",
+    "categoria": "tablet",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "pendiente",
+    "fuentes": [
+      "https://www.xataka.com/analisis/huawei-matepad-11-5-s-2026-analisis-caracteristicas-precio-especificaciones/amp",
+      "https://www.mediamarkt.es/es/brand/huawei/tablets/matepad",
+      "https://www.youtube.com/watch?v=Ypr1-QUvxK8",
+      "https://www.notebookcheck.org/Huawei-MatePad-11-5-S-2026-con-pantalla-PaperMatte-ultratransparente-ya-disponible-a-precio-de-venta-anticipada.1205320.0.html",
+      "https://www.xatakamovil.com/huawei/huawei-matepad-11-5-caracteristicas-precio-ficha-tecnica",
+      "https://consumer.huawei.com/es/tablets/matepad-12-x-2025/specs"
+    ],
+    "descubierto_el": "2026-12-13",
+    "verificar": true
+  },
+  {
+    "marca": "Huawei",
+    "modelo_corto": "MatePad 11.5",
+    "busqueda": "Huawei MatePad 11.5",
+    "titulo": "Huawei MatePad 11.5\" IPS 120 Hz, 6 GB RAM, 128 GB, Snapdragon 7 Gen 1",
+    "especificaciones": "Tablet con panel IPS de 11,5 pulgadas, resolución 2200 x 1440 píxeles (229 ppi) y tasa de refresco de 120 Hz. Procesador Qualcomm Snapdragon 7 Gen 1 con GPU Adreno 644. Memoria RAM de 6 GB u 8 GB y almacenamiento de 128 GB. Batería de 7.700 mAh con carga rápida de 20 W. Cámara trasera de 13 MP (f/1.8) y frontal de 8 MP (f/2.2). Conectividad WiFi 6, Bluetooth 5.2, GPS y USB tipo C. Incluye cuatro altavoces.",
+    "precio": "299.00€",
+    "fecha_lanzamiento": "",
+    "categoria": "tablet",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.xataka.com/analisis/huawei-matepad-11-5-s-2026-analisis-caracteristicas-precio-especificaciones/amp",
+      "https://www.mediamarkt.es/es/brand/huawei/tablets/matepad",
+      "https://www.youtube.com/watch?v=Ypr1-QUvxK8",
+      "https://www.notebookcheck.org/Huawei-MatePad-11-5-S-2026-con-pantalla-PaperMatte-ultratransparente-ya-disponible-a-precio-de-venta-anticipada.1205320.0.html",
+      "https://www.xatakamovil.com/huawei/huawei-matepad-11-5-caracteristicas-precio-ficha-tecnica",
+      "https://consumer.huawei.com/es/tablets/matepad-12-x-2025/specs"
+    ],
+    "descubierto_el": "2026-12-13",
+    "verificar": true
+  },
+  {
+    "marca": "OnePlus",
+    "modelo_corto": "Pad Go 2",
+    "busqueda": "OnePlus Pad Go 2",
+    "titulo": "OnePlus Pad Go 2 Tablet 12,1\" 2,8K LCD 120 Hz MediaTek Dimensity 7300-Ultra 8 GB RAM 128 GB",
+    "especificaciones": "La tablet OnePlus Pad Go 2 cuenta con una pantalla LCD de 12,1 pulgadas con resolución 2,8K, tasa de refresco de 120 Hz, brillo máximo de 900 nits y formato 7:5. En su interior integra el procesador MediaTek Dimensity 7300-Ultra acompañado de 8 GB de RAM LPDDR5X y opciones de almacenamiento UFS 3.1 de 128 o 256 GB. Funciona con Android 16 bajo OxygenOS 16. Incorpora una batería de 10.050 mAh con carga de 33W. Dispone de cámara trasera de 8 MP y cámara frontal de 8 MP. Su diseño ofrece unas dimensiones de 266 x 192 x 6,83 mm y un peso de 597 g para la versión wifi o 599 g para la versión 5G. Cuenta además con cuatro altavoces estéreo y conectividad Wi-Fi 6.",
+    "precio": "395.00€",
+    "fecha_lanzamiento": "",
+    "categoria": "tablet",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "pendiente",
+    "fuentes": [
+      "https://andro4all.com/compras/mejores-tablets-baratas",
+      "https://www.xatakamovil.com/guias-de-compra/mejor-tablet-calidad-precio?render=menu",
+      "https://www.chollometro.com/categorias/oneplus-pad-comentados",
+      "https://www.chollometro.com/categorias/oneplus-pad",
+      "https://www.xataka.com/seleccion/mejores-tablets-2026-cual-comprar-siete-modelos-recomendados/amp",
+      "https://www.androidsis.com/oneplus-pad-3-especificaciones-y-precio"
+    ],
+    "descubierto_el": "2026-12-13",
+    "verificar": true
   }
 ]
