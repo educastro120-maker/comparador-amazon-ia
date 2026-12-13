@@ -7,7 +7,7 @@
   },
   "tavily": {
     "mes": "2026-12",
-    "creditos": 446
+    "creditos": 452
   },
   "smartwatch": {
     "indice": 26,
@@ -62,5 +62,11 @@
     "fallos": 0,
     "vueltas": 0,
     "ultima_ejecucion": "2026-12-12"
+  },
+  "tablets": {
+    "indice": 1,
+    "fallos": 0,
+    "vueltas": 0,
+    "ultima_ejecucion": "2026-12-13"
   }
 }

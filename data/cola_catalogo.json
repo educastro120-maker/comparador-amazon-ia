@@ -5403,5 +5403,55 @@
     "descubierto_el": "2026-12-12",
     "verificar": true,
     "publicado_el": "2026-12-12"
+  },
+  {
+    "marca": "Teclast",
+    "modelo_corto": "T65",
+    "busqueda": "Teclast T65",
+    "titulo": "Teclast T65 Tablet con pantalla IPS de 13,4 pulgadas FHD+ a 120 Hz procesador de 8 núcleos y gran batería de 8000 mAh",
+    "especificaciones": "Dispositivo con pantalla IPS de 13,4\" FHD+ con resolución de 1920 x 1200 píxeles y frecuencia de actualización a 120 Hz. Funciona con un procesador Unisoc T7280 de 8 núcleos a 2,2 GHz. Cuenta con 20 GB de memoria RAM (8 GB físicos más 12 GB virtuales) y 128 GB de almacenamiento interno ampliable hasta 4 TB mediante tarjeta microSD. Viene con Android 16, conectividad doble SIM 4G y WiFi 5G, cámara trasera de 13 MP, cámara frontal de 5 MP y una batería de 8000 mAh con carga rápida a través de puerto USB-C.",
+    "precio": "Consultar",
+    "fecha_lanzamiento": "",
+    "categoria": "tablets",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.pccomponentes.com/blog/mejores-tablets-calidad-precio",
+      "https://repararordenadores.com/mejores-tablets-2026",
+      "https://www.sequra.com/es/blog-post/mejores-tablets-calidad-precio-para-trabajar-estudiar",
+      "https://www.elindependiente.com/de-tiendas/2026/01/09/mejor-tablet-calidad-precio",
+      "https://www.ielectro.es/blog/tablets-con-mejor-calidad-precio",
+      "https://www.abc.es/favorito/electronica/tablets/tablets-mejor-calidadprecio-2026-xiaomi-samsung-apple-20260528100314-nt.html"
+    ],
+    "descubierto_el": "2026-12-13",
+    "verificar": true,
+    "publicado_el": "2026-12-13"
+  },
+  {
+    "marca": "Doogee",
+    "modelo_corto": "T30 Pro",
+    "busqueda": "Doogee T30 Pro",
+    "titulo": "Doogee T30 Pro Tablet con pantalla IPS 2.5K de 11 pulgadas procesador Helio G99 y sonido Hi-Res",
+    "especificaciones": "Tablet equipada con una pantalla IPS 2.5K de 11\" con resolución de 2560 x 1600 píxeles y certificación TÜV. Integra 15 GB de RAM (8 GB más 7 GB virtuales) y 256 GB de almacenamiento ampliable hasta 2 TB con tarjeta microSD. Incorpora un procesador Helio G99 a 2,2 GHz y sistema operativo Android 14. Su batería alcanza los 8580 mAh e incluye carga rápida de 33 W. Dispone de altavoces Hi-Res en número de 4 unidades, soporte Widevine L1, cámara trasera de 20 MP y cámara frontal de 8 MP.",
+    "precio": "Consultar",
+    "fecha_lanzamiento": "",
+    "categoria": "tablets",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.pccomponentes.com/blog/mejores-tablets-calidad-precio",
+      "https://repararordenadores.com/mejores-tablets-2026",
+      "https://www.sequra.com/es/blog-post/mejores-tablets-calidad-precio-para-trabajar-estudiar",
+      "https://www.elindependiente.com/de-tiendas/2026/01/09/mejor-tablet-calidad-precio",
+      "https://www.ielectro.es/blog/tablets-con-mejor-calidad-precio",
+      "https://www.abc.es/favorito/electronica/tablets/tablets-mejor-calidadprecio-2026-xiaomi-samsung-apple-20260528100314-nt.html"
+    ],
+    "descubierto_el": "2026-12-13",
+    "verificar": true,
+    "publicado_el": "2026-12-13"
   }
 ]
