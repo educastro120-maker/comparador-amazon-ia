@@ -5760,5 +5760,29 @@
     "descubierto_el": "2026-12-13",
     "verificar": true,
     "publicado_el": "2026-12-14"
+  },
+  {
+    "marca": "TECLAST",
+    "modelo_corto": "P50T",
+    "busqueda": "TECLAST P50T",
+    "titulo": "TECLAST P50T Tablet 11 Pulgadas 90Hz Android 16",
+    "especificaciones": "Tablet de 11 pulgadas con pantalla de 90Hz, procesador de 2GHz Octa-Core T7250 Gemini AI, 32GB de memoria y 128GB de almacenamiento ampliable hasta 6TB. Cuenta con una batería de 8000mAh, conectividad 5G WiFi 6 y Bluetooth 5.2. Dispone de cámaras de 13MP y 5MP, certificación Widevine L1, GPS y OTG. Incluye lápiz y cargador.",
+    "precio": "109.99€",
+    "fecha_lanzamiento": "",
+    "categoria": "tablets",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "pendiente",
+    "fuentes": [
+      "https://www.amazon.es/mejor-tablet-2026/s?k=mejor+tablet+2026",
+      "https://m8d.io/mejores-tablets-calidad-precio-2026",
+      "https://www.amazon.es/mejor-tablet-barata-2026/s?k=mejor+tablet+barata+2026",
+      "https://tuproducto-blog.vercel.app/blog/tablet-barata-2026-menos-200-euros",
+      "https://www.euribor.com.es/2026/12/12/mejores-tablets-calidad-precio",
+      "https://componentesordenador.com/mejores-tablets-menos-200-euros"
+    ],
+    "descubierto_el": "2026-12-14",
+    "verificar": true
   }
 ]
