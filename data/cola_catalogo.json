@@ -5596,7 +5596,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://www.lenovo.com/es/es/d/tablet-8-pulgadas",
       "https://regalogar.es/tablets/29099-lenovo-tablet-idea-tab-8256-11-pen-198157040083.html",
@@ -5607,7 +5607,8 @@
     ],
     "descubierto_el": "2026-12-13",
     "verificar": true,
-    "etiquetas_pedidas": "compactas"
+    "etiquetas_pedidas": "compactas",
+    "publicado_el": "2026-12-14"
   },
   {
     "marca": "Xiaomi",
@@ -5621,7 +5622,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://comprasmartphone.com/tablets/xiaomi-redmi-pad-se-8-7",
       "https://www.xataka.com/tablets/xiaomi-redmi-pad-se-8-7-caracteristicas-precio-ficha-tecnica",
@@ -5632,7 +5633,8 @@
     ],
     "descubierto_el": "2026-12-13",
     "verificar": true,
-    "etiquetas_pedidas": "compactas"
+    "etiquetas_pedidas": "compactas",
+    "publicado_el": "2026-12-14"
   },
   {
     "marca": "BOOX",
@@ -5646,7 +5648,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://www.todoereaders.com/boox-palma-2-pro-especificaciones-tecnicas-al-detalle.html",
       "https://pt.todoereaders.com/Especifica%C3%A7%C3%B5es-t%C3%A9cnicas-detalhadas-do-Boox-Palma-2-Pro.html",
@@ -5657,7 +5659,8 @@
     ],
     "descubierto_el": "2026-12-13",
     "verificar": true,
-    "etiquetas_pedidas": "compactas"
+    "etiquetas_pedidas": "compactas",
+    "publicado_el": "2026-12-14"
   },
   {
     "marca": "Huawei",
@@ -5671,7 +5674,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://www.xataka.com/analisis/huawei-matepad-11-5-s-2026-analisis-caracteristicas-precio-especificaciones/amp",
       "https://www.mediamarkt.es/es/brand/huawei/tablets/matepad",
@@ -5681,7 +5684,8 @@
       "https://consumer.huawei.com/es/tablets/matepad-12-x-2025/specs"
     ],
     "descubierto_el": "2026-12-13",
-    "verificar": true
+    "verificar": true,
+    "publicado_el": "2026-12-14"
   },
   {
     "marca": "Huawei",
@@ -5695,7 +5699,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://www.xataka.com/analisis/huawei-matepad-11-5-s-2026-analisis-caracteristicas-precio-especificaciones/amp",
       "https://www.mediamarkt.es/es/brand/huawei/tablets/matepad",
@@ -5705,7 +5709,8 @@
       "https://consumer.huawei.com/es/tablets/matepad-12-x-2025/specs"
     ],
     "descubierto_el": "2026-12-13",
-    "verificar": true
+    "verificar": true,
+    "publicado_el": "2026-12-14"
   },
   {
     "marca": "Huawei",
