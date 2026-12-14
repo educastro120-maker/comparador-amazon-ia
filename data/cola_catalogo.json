@@ -5748,7 +5748,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://andro4all.com/compras/mejores-tablets-baratas",
       "https://www.xatakamovil.com/guias-de-compra/mejor-tablet-calidad-precio?render=menu",
@@ -5758,6 +5758,7 @@
       "https://www.androidsis.com/oneplus-pad-3-especificaciones-y-precio"
     ],
     "descubierto_el": "2026-12-13",
-    "verificar": true
+    "verificar": true,
+    "publicado_el": "2026-12-14"
   }
 ]
