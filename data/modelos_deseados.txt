@@ -1,4 +1,13 @@
 # Formato: categoria | Marca Modelo | etiquetas
 tablet | Realme Pad 2 | compactas
 tablet | Realme Pad 3 | compactas
-
+tablet | Apple iPad Pro 13" (M5, Wi-Fi + Cellular) | sim
+tablet | Samsung Galaxy Tab S12 Ultra 5G | sim
+tablet | Apple iPad Air 11" (M4, Wi-Fi + Cellular) | sim
+tablet | Samsung Galaxy Tab S11 5G | sim
+tablet | Apple iPad mini (2026, OLED, Wi-Fi + Cellular) | sim
+tablet | Samsung Galaxy Tab S10 FE 5G | sim
+tablet | Xiaomi Redmi Pad 2 Pro 5G | sim
+tablet | OnePlus Pad Go 2 5G | sim
+tablet | Samsung Galaxy Tab A11+ 5G | sim
+tablet | Lenovo ThinkTab X11 5G | sim
