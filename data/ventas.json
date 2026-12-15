@@ -21,5 +21,19 @@
       "xiaomi-redmi-watch-6-lite": 10,
       "amazfit-bip-6": 13
     }
+  },
+  "tablet": {
+    "actualizado": "2026-12-15",
+    "fuente": "Euribor.com.es",
+    "url": "https://www.euribor.com.es/2026/12/12/mejores-tablets-calidad-precio",
+    "fecha": "2026-12-12",
+    "posiciones": {
+      "xiaomi-redmi-pad-2": 1,
+      "xiaomi-pad-7": 3,
+      "samsung-galaxy-tab-s10-fe": 4,
+      "lenovo-idea-tab": 5,
+      "samsung-galaxy-tab-a11": 6,
+      "oneplus-pad-3": 7
+    }
   }
 }

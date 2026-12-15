@@ -1,5 +1,5 @@
 # Formato: categoria | Marca Modelo | etiquetas
-tablet | Samsung Galaxy Tab A9 | compactas
-tablet | Lenovo Tab One | compactas
-tablet | ALLDOCUBE iPlay 60 Mini Turbo | compactas
-tablet | Lenovo Tab M9 | compactas
+# hecho: tablet | Samsung Galaxy Tab A9 | compactas
+# hecho: tablet | Lenovo Tab One | compactas
+# hecho: tablet | ALLDOCUBE iPlay 60 Mini Turbo | compactas
+# hecho: tablet | Lenovo Tab M9 | compactas

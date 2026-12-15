@@ -5835,5 +5835,83 @@
     "descubierto_el": "2026-12-15",
     "verificar": true,
     "publicado_el": "2026-12-15"
+  },
+  {
+    "marca": "Lenovo",
+    "modelo_corto": "Tab One",
+    "busqueda": "Lenovo Tab One",
+    "titulo": "Lenovo Tab One Tablet 8.7\" HD, 4 GB RAM, 64 GB / 128 GB, Android 14, Batería 5100 mAh",
+    "especificaciones": "La tableta Lenovo Tab One cuenta con una pantalla TFT IPS de 8,7 pulgadas con una resolución de 1340 x 800 píxeles, una tasa de refresco de 60 Hz y un brillo máximo de 480 nits. En su interior integra un procesador MediaTek Helio G85 de ocho núcleos acompañado de 4 GB de memoria RAM y opciones de almacenamiento interno de 64 GB o 128 GB, ampliable mediante tarjeta microSD hasta 1 TB. Incorpora una batería de 5100 mAh, cámara trasera de 8 MP y cámara frontal de 2 MP. Su diseño compacto tiene un grosor de 8,5 mm y un peso de 320 g. Ofrece conectividad Wi-Fi, Bluetooth 5.3, GPS, toma de auriculares de 3,5 mm y variante opcional con LTE y Nano-SIM. Funciona con el sistema operativo Android 14.",
+    "precio": "90.00€",
+    "fecha_lanzamiento": "2025-03",
+    "categoria": "tablet",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.notebookcheck.org/Lenovo-Tab-One.1169841.0.html",
+      "https://phonesdata.com/es/smartphones/lenovo/tab-one-5465512",
+      "https://www.solotodo.cl/products/277169-lenovo-tab-one-zaf10104cl",
+      "https://yrityksille.elisa.fi/lenovo-tab-one",
+      "https://tusmart.es/producto/tablets/204-523-lenovo-tab-one.html",
+      "https://www.gsmarena.com/lenovo_tab_one-14073.php"
+    ],
+    "descubierto_el": "2026-12-15",
+    "verificar": true,
+    "etiquetas_pedidas": "compactas",
+    "publicado_el": "2026-12-15"
+  },
+  {
+    "marca": "ALLDOCUBE",
+    "modelo_corto": "iPlay 60 Mini Turbo",
+    "busqueda": "ALLDOCUBE iPlay 60 Mini Turbo",
+    "titulo": "ALLDOCUBE iPlay 60 Mini Turbo Tablet 8,4\" Snapdragon 6 Gen 1 8GB RAM 128GB ROM Android 14",
+    "especificaciones": "Tablet compacta equipada con una pantalla IPS de 8,4 pulgadas y una resolución de 1.920 x 1.200 píxeles. Funciona con el procesador Snapdragon 6 Gen 1 de ocho núcleos, acompañado de 8 GB de RAM y 128 GB de almacenamiento interno UFS 3.1, ampliable hasta 1 TB mediante tarjeta microSD. Cuenta con una batería de 5.500 mAh con compatibilidad para carga rápida de 18W. En el apartado multimedia incluye una cámara trasera de 13 megapíxeles, una cámara frontal de 5 megapíxeles y altavoces estéreo duales. Su diseño presenta unas dimensiones de 202,7 x 126 x 7,9 mm y un peso de 323 g. Opera con Android 14 e integra conectividad Wi-Fi de doble banda y Bluetooth 5.0.",
+    "precio": "139.99€",
+    "fecha_lanzamiento": "2024-10",
+    "categoria": "tablet",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.blackview.es/producto/tablet-premium-gaming-alldocube-iplay-60-mini-turbo",
+      "https://www.youtube.com/watch?v=B7mppLVX7N8",
+      "https://fukafuka295.jp/alldocube-iplay60-mini-turbo-android-tablet-review",
+      "https://blog.banggood.com/fr/comparaison-alldocube-iplay-69390-html",
+      "https://garumax.com/alldocube-iplay-60-mini-turbo-review",
+      "https://www.parkablogs.com/content/review-iplay-60-mini-turbo-2024"
+    ],
+    "descubierto_el": "2026-12-15",
+    "verificar": true,
+    "etiquetas_pedidas": "compactas",
+    "publicado_el": "2026-12-15"
+  },
+  {
+    "marca": "Lenovo",
+    "modelo_corto": "Tab M9",
+    "busqueda": "Lenovo Tab M9 32GB 3GB",
+    "titulo": "Lenovo Tab M9 Tablet 9\" HD IPS, Procesador MediaTek Helio G80, 3GB RAM, 32GB Almacenamiento, Android 12, Gris Ártico",
+    "especificaciones": "La tablet Lenovo Tab M9 incorpora una pantalla IPS de 9 pulgadas con una resolución de 1340 x 800 píxeles, un brillo máximo de 400 nits y tratamiento antihuellas. En su interior integra el procesador MediaTek Helio G80 de ocho núcleos, compuesto por dos núcleos a 2,0 GHz y seis núcleos a 1,8 GHz, junto con la GPU ARM Mali-G52 MC2. Cuenta con 3 GB de memoria RAM LPDDR4X y 32 GB de almacenamiento interno de tipo eMMC 5.1, ampliable mediante tarjeta microSD hasta 128 GB en formato FAT32 o hasta 2 TB en exFAT. Funciona con el sistema operativo Android 12. En el apartado fotográfico dispone de una cámara trasera de 8 megapíxeles y una cámara frontal de 2 megapíxeles. La batería tiene una capacidad de 5100 mAh con soporte de carga de 10W, ofreciendo hasta 12 horas de navegación web y 13 horas de reproducción de vídeo. La conectividad incluye Wi-Fi ac, Bluetooth 5.1, USB-C 2.0, minijack de 3,5 mm y ranura para tarjetas. Además, incorpora altavoces estéreo duales optimizados con Dolby Atmos, sensor de luz ambiental y acelerómetro. Sus dimensiones son de 215,43 x 136,76 x 7,99 mm y su peso es de aproximadamente 344 gramos.",
+    "precio": "168.99€",
+    "fecha_lanzamiento": "2023-03",
+    "categoria": "tablet",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.xatakandroid.com/tablets-android/lenovo-tab-m9-caracteristicas-precio-ficha-tecnica",
+      "https://www.elespanol.com/elandroidelibre/otros-dispositivos/tablets/20221221/nueva-lenovo-tab-m9-caracteristicas-amazon-fire/727677235_0.html",
+      "https://www.idealo.es/precios/202284590/lenovo-tab-m9.html",
+      "https://www.kalvo.com/es/lenovo-tab-m9-42765.html",
+      "https://m8d.io/tablets/lenovo-tab-m11",
+      "https://www.pccomponentes.com/lenovo-tab-m9-9-3-32gb-wifi-gris-artico"
+    ],
+    "descubierto_el": "2026-12-15",
+    "verificar": true,
+    "etiquetas_pedidas": "compactas",
+    "publicado_el": "2026-12-15"
   }
 ]
