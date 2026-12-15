@@ -5773,7 +5773,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://www.amazon.es/mejor-tablet-2026/s?k=mejor+tablet+2026",
       "https://m8d.io/mejores-tablets-calidad-precio-2026",
@@ -5783,6 +5783,57 @@
       "https://componentesordenador.com/mejores-tablets-menos-200-euros"
     ],
     "descubierto_el": "2026-12-14",
-    "verificar": true
+    "verificar": true,
+    "publicado_el": "2026-12-15"
+  },
+  {
+    "marca": "Suunto",
+    "modelo_corto": "Race 3S",
+    "busqueda": "Suunto Race 3S titanio",
+    "titulo": "Suunto Race 3S - Reloj GPS de titanio con pantalla AMOLED y mapas offline",
+    "especificaciones": "El Suunto Race 3S cuenta con una caja de 46 x 46 x 11,4 mm con bisel y tapa trasera de titanio, cristal de zafiro y un peso de 56 g con correa. Su pantalla AMOLED de 1,32 pulgadas ofrece una resolución de 466 x 466 píxeles y hasta 2.000 nits de brillo. Dispone de resistencia al agua de 5 ATM, almacenamiento de 64 GB y conectividad GPS de doble banda (L1 y L5). Ofrece una autonomía de hasta 38 horas de GPS de doble banda, 45 horas en modo Endurance y 12 días de uso diario. Incorpora el asistente Suunto AI Coach, mapas offline gratuitos y más de 120 modos deportivos.",
+    "precio": "499.00€",
+    "fecha_lanzamiento": "2026-10",
+    "categoria": "smartwatch",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.fororunners.es/tecnologia/suunto-race-3s-precio-caracteristicas",
+      "https://www.gpssports.es/mejores-relojes-suunto",
+      "https://maroyjoyeros.com/categoria/relojes-suunto",
+      "https://www.idealo.es/lista/118699136/relojes-deportivos-suunto.html",
+      "https://manolo-running-coach.com/suunto-o-garmin-que-marca-y-reloj-elegir",
+      "https://www.esquire.com/es/tecnologia/g61170090/mejores-relojes-suunto"
+    ],
+    "descubierto_el": "2026-12-15",
+    "verificar": true,
+    "publicado_el": "2026-12-15"
+  },
+  {
+    "marca": "realme",
+    "modelo_corto": "Pad",
+    "busqueda": "realme Pad",
+    "titulo": "realme Pad - Tablet 10.4 pulgadas WUXGA+, 4GB RAM, 64GB ROM, Procesador Helio G80",
+    "especificaciones": "Tablet con pantalla LCD de 10,4 pulgadas y resolución de 2000 x 1200 píxeles. Incorpora un procesador MediaTek Helio G80 de ocho núcleos junto con configuraciones de memoria RAM de 3 GB, 4 GB o 6 GB y almacenamiento interno de 32 GB, 64 GB o 128 GB, ampliable mediante tarjeta microSD de hasta 1 TB. Dispone de cámaras trasera y frontal de 8 megapíxeles cada una. Cuenta con una batería de 7100 mAh compatible con carga rápida de 18 W y función de carga inversa. Funciona con el sistema operativo Android 11 bajo la capa realme UI for Pad. En el apartado de conectividad ofrece WiFi 5, Bluetooth 5.0 y versión con 4G. Su diseño presenta un cuerpo metálico de aluminio con un grosor de 6,9 mm y un peso de 440 gramos, complementado por cuatro altavoces estéreo con sonido Dolby Atmos y certificación Hi-Res Audio.",
+    "precio": "199.00€",
+    "fecha_lanzamiento": "",
+    "categoria": "tablet",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.elindependiente.com/de-tiendas/2026/01/09/mejor-tablet-calidad-precio",
+      "https://www.xataka.com/analisis/realme-pad-analisis-caracteristicas-precio-especificaciones",
+      "https://www.realme.com/es/realme-pad/specs",
+      "https://www.kimovil.com/es/donde-comprar-realme-pad-2",
+      "https://www.xataka.com/tablets/realme-pad-caracteristicas-precio-ficha-tecnica",
+      "https://phonesdata.com/es/smartphones/realme/pad-3-5465609"
+    ],
+    "descubierto_el": "2026-12-15",
+    "verificar": true,
+    "publicado_el": "2026-12-15"
   }
 ]
