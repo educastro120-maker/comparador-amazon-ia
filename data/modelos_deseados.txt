@@ -1,4 +1,6 @@
 # Formato: categoria | Marca Modelo | etiquetas
-# no encontrado: tablet | Apple iPad mini (A17 Pro) | compactas
-# hecho: tablet | Samsung Galaxy Tab A11 | compactas
-# hecho: tablet | Lenovo Idea Tab 8 | compactas
+tablet | Samsung Galaxy Tab A9 | compactas
+tablet | Lenovo Tab One | compactas
+tablet | ALLDOCUBE iPlay 60 Mini Turbo | compactas
+tablet | Lenovo Tab M9 | compactas
+tablet | DOOGEE T20 Mini Pro | compactas
