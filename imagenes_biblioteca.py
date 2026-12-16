@@ -20,6 +20,11 @@ def slugify(t):
     return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
 
 
+ALIAS_MARCA = {"xiaomi": {"redmi", "poco", "mi"}, "redmi": {"xiaomi"}, "poco": {"xiaomi"}, "apple": {"iphone", "ipad", "macbook"},
+               "google": {"pixel"}, "samsung": {"galaxy"}, "huawei": {"matepad", "mate"}, "honor": {"magic"}, "lenovo": {"legion", "thinktab"},
+               "amazon": {"fire"}, "tcl": {"nxtpaper"}, "oneplus": {"oplus"}}
+
+
 def elegir(medios, marca, modelo):
     """medios: lista de dicts de la API (slug, title, source_url, id). Devuelve el mejor o None."""
     pal_modelo = [p for p in slugify(modelo).split("-") if p]
@@ -31,6 +36,12 @@ def elegir(medios, marca, modelo):
         slug = slugify(med.get("slug", ""))
         texto = set(slug.split("-")) | set(slugify((med.get("title") or {}).get("rendered", "")).split("-"))
         if not all(p in texto for p in pal_modelo):
+            continue
+        # la MARCA también debe aparecer (o ir ya dentro del modelo): «Realme-Pad-2» no vale para «OPPO Pad 2»
+        permitidos = set(pal_marca)
+        for pm in pal_marca:
+            permitidos |= ALIAS_MARCA.get(pm, set())
+        if pal_marca and not (set(pal_modelo) & permitidos) and not (texto & permitidos):
             continue
         tokens = [t for t in slug.split("-") if t and not t.isdigit() or t in pal_modelo]
         extra = len([t for t in tokens if t not in pal_modelo and t not in pal_marca])
