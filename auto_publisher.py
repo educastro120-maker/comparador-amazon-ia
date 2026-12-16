@@ -946,6 +946,9 @@ def procesar_y_publicar(producto):
     except requests.exceptions.Timeout:
         print(f"❌ Error de tiempo de espera (Timeout) al conectar con WordPress para {producto['titulo']}.")
         return False
+    except requests.exceptions.ConnectionError as e:
+        print(f"❌ No se puede conectar con WordPress (red): {str(e)[:200]}")
+        return "red"   # no es culpa del producto: no cuenta como fallo suyo y se detiene la ejecución
     except Exception as e:
         print(f"❌ Error crítico de red al publicar en WordPress: {e}")
         return False
@@ -1227,6 +1230,9 @@ def main():
                 guardar_json(RUTA_COLA, cola)
         elif resultado == "saltado":
             intentos -= 1   # no ha gastado IA: no cuenta para el límite
+        elif resultado == "red":
+            print("🛑 WordPress no responde desde GitHub. Se detiene la ejecución sin gastar más IA; los productos siguen en la cola y no se marcan como fallidos.")
+            break
         else:
             fallidos.append(item["modelo_corto"])
             fallos[pid] = fallos.get(pid, 0) + 1
