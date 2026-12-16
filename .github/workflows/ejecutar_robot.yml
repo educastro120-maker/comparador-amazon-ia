@@ -36,6 +36,9 @@ on:
       videos:
         description: "Añadir vídeos de YouTube a los borradores: si, prueba (solo muestra), no"
         default: "si"
+      diagnostico:
+        description: "Escribe la categoría (ej. tablet) para SOLO listar qué detecta el robot en las fichas de esa categoría (no crea ni cambia nada)"
+        default: ""
       forzar_ventas:
         description: "Escribe si para actualizar ahora el ranking de más vendidos (por defecto solo se actualiza una vez por semana)"
         default: ""
@@ -98,6 +101,13 @@ jobs:
         id: publicar
         continue-on-error: true
         run: python auto_publisher.py
+
+      - name: 2a) Diagnóstico de fichas (solo si lo pides; no cambia nada)
+        if: ${{ github.event.inputs.diagnostico != '' }}
+        continue-on-error: true
+        env:
+          DIAG_CATEGORIA: ${{ github.event.inputs.diagnostico }}
+        run: python diagnostico_fichas.py
 
       - name: 2b) Poner imagen (destacada y dentro de la entrada) a las que no la tengan, desde la biblioteca de medios
         continue-on-error: true
