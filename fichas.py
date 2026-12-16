@@ -60,9 +60,12 @@ def _sim(t):
     ficha = re.split(r"Lo Mejor|Pros\b", t, maxsplit=1)[0]
     si = re.compile(r"\b(4G|5G|LTE)\b|nano.?SIM|dual.?SIM|ranura(?: para)? (?:tarjeta )?SIM|\beSIM\b|\bSIM\b", re.I)
     no = re.compile(r"(solo|sólo|únicamente)\s+Wi-?Fi|Wi-?Fi\s+(only|solo)|(sin|no (?:incluye|tiene|dispone|admite|soporta)|ausencia de)\s+(?:conectividad m[oó]vil|4G|5G|LTE|SIM|eSIM|ranura)|(4G|5G|LTE|SIM|eSIM)\s*:\s*(no\b|sin\b|n/a|ausen)|conectividad m[oó]vil\s*:\s*(no\b|sin\b|n/a|ninguna)", re.I)
+    opc = re.compile(r"opci[oó]n(es)?\b|opcional|variante|versi[oó]n(es)?\b|disponible(s)? en|seg[uú]n (el )?modelo|Wi-?Fi\s*(o|/)\s*(4G|5G|LTE|cellular)", re.I)
     hay = False
     for l in ficha.split("\n"):
         if si.search(l) and not no.search(l):
+            if opc.search(l):
+                continue   # «existe una versión con 4G»: esta entrada no es la de red móvil, no cuenta
             hay = True
         elif no.search(l) and re.search(r"conect|red|SIM|4G|5G|LTE|wi-?fi", l, re.I):
             return 0.0
