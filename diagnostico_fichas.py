@@ -41,6 +41,9 @@ def main():
             print(f"\n• {reg_p.get('marca', '')} {reg_p.get('modelo', '')} (entrada {p['id']}, {p['status']})")
             print(f"   SIM/4G/5G detectado: {'SÍ' if m.get('sim') else 'no'} | lápiz: {'sí' if m.get('lapiz') else 'no'} | pulg: {m.get('pulg', '?')} | mAh: {m.get('mah', '?')} | puntos: {m.get('puntos', '?')}")
             print(f"   Etiquetas: {', '.join(tags.get(i, str(i)) for i in p.get('tags', [])) or '(ninguna)'}")
+            if not m.get("pulg"):
+                pan = [l.strip()[:140] for l in t.split("\n") if re.search(r"pulgadas|\"|Tama[ñn]o|Pantalla", l, re.I)][:3]
+                con += ["(sin pulgadas) " + x for x in pan]
             for l in con:
                 print(f"   ficha → {l}")
         if len(r.json()) < 100:
