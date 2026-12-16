@@ -6056,7 +6056,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://www.mi.com/es/product/redmi-pad-2-pro-5g/specs",
       "https://www.notebookcheck.org/Xiaomi-Redmi-Pad-2-Pro.1178926.0.html",
@@ -6067,7 +6067,8 @@
     ],
     "descubierto_el": "2026-12-15",
     "verificar": true,
-    "etiquetas_pedidas": "sim"
+    "etiquetas_pedidas": "sim",
+    "publicado_el": "2026-12-16"
   },
   {
     "marca": "Samsung",
@@ -6081,7 +6082,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://www.samsung.com/es/tablets/galaxy-tab-a/galaxy-tab-a11-plus-silver-256gb-sm-x236bzspeub",
       "https://comprasmart.io/tablets/samsung-galaxy-tab-a11-plus",
@@ -6092,7 +6093,8 @@
     ],
     "descubierto_el": "2026-12-15",
     "verificar": true,
-    "etiquetas_pedidas": "sim"
+    "etiquetas_pedidas": "sim",
+    "publicado_el": "2026-12-16"
   },
   {
     "marca": "Lenovo",
@@ -6106,7 +6108,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://www.notebookcheck-cn.com/ThinkTab-X11.1321942.0.html",
       "https://psrefstuff.lenovo.com/syspool/Sys/PDF/datasheet/ThinkTab%20X11%20Datasheet_EN.pdf",
@@ -6117,6 +6119,153 @@
     ],
     "descubierto_el": "2026-12-15",
     "verificar": true,
-    "etiquetas_pedidas": "sim"
+    "etiquetas_pedidas": "sim",
+    "publicado_el": "2026-12-16"
+  },
+  {
+    "marca": "POCO",
+    "modelo_corto": "M8 Pro 5G",
+    "busqueda": "POCO M8 Pro 5G",
+    "titulo": "POCO M8 Pro 5G Smartphone de gama media con batería de 6500 mAh, carga rápida de 100W y pantalla AMOLED",
+    "especificaciones": "El POCO M8 Pro 5G es un teléfono inteligente diseñado para la gama media que destaca por su gran autonomía y rendimiento equilibrado. Integra una batería de 6.500 mAh con sistema de carga rápida de 100W. Incorpora una pantalla AMOLED de 6,83 pulgadas con una tasa de refresco de 120 Hz. En su interior cuenta con un procesador Snapdragon 7s Gen 4 y dispone de una cámara principal de 50 MP con OIS. Cuenta con certificación IP69K y se comercializa en España por 279,99 euros.",
+    "precio": "279.99€",
+    "fecha_lanzamiento": "",
+    "categoria": "smartphone",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.movilzona.es/reportajes/listas/moviles-poco",
+      "https://www.larazon.es/compras/hay-7-moviles-poco-2026-que-estan-colando-todas-quinielas-razon-muy-simple-3v3r_2026050169f070fe6a56d80bba74fb0c.html",
+      "https://www.abc.es/favorito/electronica/moviles-smartphones/poco-trae-espana-nuevos-pro-pro-max-20260318063000-nt_amp.html",
+      "https://computerhoy.20minutos.es/moviles/guia-compra-xiaomi-2026-los-moviles-redmi-poco-recomendados-por-menos-200-300-euros_7016087_0.html",
+      "https://www.movilzona.es/noticias/lanzamientos",
+      "https://itel.mx/blog/los-mejores-moviles-poco-en-2026-guia-completa-para-elegir-el-ideal"
+    ],
+    "descubierto_el": "2026-12-16",
+    "verificar": true,
+    "publicado_el": "2026-12-16"
+  },
+  {
+    "marca": "Polar",
+    "modelo_corto": "Grit X2 Pro Titan",
+    "busqueda": "Polar Grit X2 Pro Titan",
+    "titulo": "Polar Grit X2 Pro Titan Reloj Outdoor AMOLED Pantalla Zafiro GPS",
+    "especificaciones": "El Polar Grit X2 Pro Titan está equipado con una pantalla AMOLED de 1,39 pulgadas protegida por cristal de zafiro resistente a arañazos y ofrece 1050 nits de brillo. Su sistema Polar Elixir controla la frecuencia cardíaca óptica, el electrocardiograma de muñeca, la saturación de oxígeno en sangre y la temperatura nocturna de la piel. Integra más de 150 modos deportivos con perfiles de elevación, VAM y velocidad 3D. Su batería alcanza los 10 días en modo reloj, 140 horas en modo eco y 43 horas en modo de alto rendimiento con GPS continuo.",
+    "precio": "Consultar",
+    "fecha_lanzamiento": "",
+    "categoria": "smartwatch",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.movilzona.es/reportajes/listas/relojes-polar",
+      "https://www.youtube.com/watch?v=2sVE6unZONg",
+      "https://www.chollodeportes.com/polar-pacer-pro",
+      "https://www.polar.com/es/all-watches",
+      "https://www.polar.com/es/productos",
+      "https://www.polar.com/es"
+    ],
+    "descubierto_el": "2026-12-16",
+    "verificar": true
+  },
+  {
+    "marca": "OPPO",
+    "modelo_corto": "Pad mini",
+    "busqueda": "OPPO Pad mini",
+    "titulo": "OPPO Pad mini Tablet OLED 8.8 pulgadas",
+    "especificaciones": "La OPPO Pad mini cuenta con una pantalla Oled de 8.8 pulgadas con una resolución de 2520 x 1680 px y una densidad de 344 ppp, con una relación de aspecto 3:2 y superficie útil del 89 %. Incorpora altavoces estéreo con tecnología Dolby Atmos y una batería de 8000mAh con carga rápida de 67.0W. En conectividad ofrece Bluetooth 5.4 y WiFi 6 (802.11ax). Su estructura combina cristal y aluminio, con unas dimensiones de 194.4 mm por 132.4 mm por 5.4 mm y un peso de 279 g.",
+    "precio": "666.00€",
+    "fecha_lanzamiento": "2026-05",
+    "categoria": "tablet",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.xataka.com/tablets/oppo-pad-caracteristicas-precio-ficha-tecnica",
+      "https://www.kimovil.com/es/donde-comprar-oppo-pad-mini",
+      "https://www.idealo.es/precios/202089248/oppo-pad-air.html",
+      "https://www.chollometro.com/categorias/tablets-android",
+      "https://www.elgrupoinformatico.com/tablets/mejores-tablets-calidad-precio",
+      "https://www.accio.com/business/oppo-tablet-price-list"
+    ],
+    "descubierto_el": "2026-12-16",
+    "verificar": true,
+    "publicado_el": "2026-12-16"
+  },
+  {
+    "marca": "OPPO",
+    "modelo_corto": "Pad Air",
+    "busqueda": "OPPO Pad Air",
+    "titulo": "OPPO Pad Air 10.3 pulgadas 4 GB RAM 64 GB Gris",
+    "especificaciones": "El modelo Oppo Pad Air dispone de una pantalla IPS LCD de 10.36 pulgadas, con resolución de 2000 x 1200 píxeles, brillo máximo de 350 nits y 60 Hz de tasa de refresco. Integra un procesador Qualcomm Snapdragon 680 de ocho núcleos junto a 4 GB de memoria RAM LPDDR4x y almacenamiento interno de 64 o 128 GB UFS 2.2 ampliable con microSD. Cuenta con cámara frontal de 5 MP y trasera de 8 MP. Incluye una batería de 7.100 mAh con autonomía de 15 h, cuatro altavoces con Dolby Atmos, conectividad WiFi de doble banda y Bluetooth 5.1, con un peso de 440 g y un precio oficial de 299€.",
+    "precio": "193.22€",
+    "fecha_lanzamiento": "",
+    "categoria": "tablet",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "pendiente",
+    "fuentes": [
+      "https://www.xataka.com/tablets/oppo-pad-caracteristicas-precio-ficha-tecnica",
+      "https://www.kimovil.com/es/donde-comprar-oppo-pad-mini",
+      "https://www.idealo.es/precios/202089248/oppo-pad-air.html",
+      "https://www.chollometro.com/categorias/tablets-android",
+      "https://www.elgrupoinformatico.com/tablets/mejores-tablets-calidad-precio",
+      "https://www.accio.com/business/oppo-tablet-price-list"
+    ],
+    "descubierto_el": "2026-12-16",
+    "verificar": true
+  },
+  {
+    "marca": "OPPO",
+    "modelo_corto": "Pad 2",
+    "busqueda": "OPPO Pad 2",
+    "titulo": "OPPO Pad 2 Tablet WiFi 11.6 pulgadas 8 GB 256 GB 9510mAh",
+    "especificaciones": "La Oppo Pad 2 equipa una pantalla LCD IPS de 11.61 pulgadas con resolución de 2800 x 2000 px, 144 Hz y 500 nits de brillo. En su interior integra el procesador MediaTek Dimensity 9000, 8 GB de memoria RAM LPDDR4X y 256 GB de almacenamiento UFS 3.1. Dispone de cámara trasera de 13 Mpíxeles y frontal de 8 Mpíxeles. Cuenta con cuatro altavoces con Dolby Atmos, doble micrófono con cancelación de ruido, Wi-Fi 6, Bluetooth 5.3 y una batería de 9510 mAh con carga a 67 W. Sus dimensiones son 258 x 189 x 6,54 mm y pesa 552 g.",
+    "precio": "599.00€",
+    "fecha_lanzamiento": "",
+    "categoria": "tablet",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "pendiente",
+    "fuentes": [
+      "https://www.xataka.com/tablets/oppo-pad-caracteristicas-precio-ficha-tecnica",
+      "https://www.kimovil.com/es/donde-comprar-oppo-pad-mini",
+      "https://www.idealo.es/precios/202089248/oppo-pad-air.html",
+      "https://www.chollometro.com/categorias/tablets-android",
+      "https://www.elgrupoinformatico.com/tablets/mejores-tablets-calidad-precio",
+      "https://www.accio.com/business/oppo-tablet-price-list"
+    ],
+    "descubierto_el": "2026-12-16",
+    "verificar": true
+  },
+  {
+    "marca": "Google",
+    "modelo_corto": "Pixel Tablet",
+    "busqueda": "Google Pixel Tablet",
+    "titulo": "Google Pixel Tablet de 11\" LCD con procesador Tensor G2, 8 GB de RAM y 128 GB de almacenamiento",
+    "especificaciones": "La Google Pixel Tablet cuenta con una pantalla LCD de 11 pulgadas con resolución de 2.560 x 1.600 píxeles y una relación de aspecto de 16:10. Incorpora el procesador Google Tensor G2 junto con 8 GB de memoria RAM y opciones de almacenamiento de 128 GB y 256 GB. En el apartado fotográfico incluye una cámara trasera de 8 MP y una cámara frontal de 8 MP. Su batería ofrece hasta 12 horas de reproducción de vídeo en streaming, complementada con un sistema de carga mediante USB-C. Dispone de conectividad WiFi 6 y Bluetooth 5.0, además de integrar cuatro altavoces estéreo y un triple micrófono. Funciona con el sistema operativo Android.",
+    "precio": "499.00€",
+    "fecha_lanzamiento": "2023-06",
+    "categoria": "tablet",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "pendiente",
+    "fuentes": [
+      "https://www.idealo.es/precios/202756788/google-pixel-tablet.html",
+      "https://www.idealo.es/precios/204281095/google-pixel-tablet-256gb-hazel.html",
+      "https://www.xataka.com/tablets/google-pixel-tablet-caracteristicas-precio-ficha-tecnica",
+      "https://en.wikipedia.org/wiki/Pixel_Tablet",
+      "https://www.xataka.com/analisis/google-pixel-tablet-analisis-caracteristicas-precio-especificaciones",
+      "https://global.techradar.com/es-es/news/google-pixel-tablet-todo-lo-que-sabemos-hasta-ahora"
+    ],
+    "descubierto_el": "2026-12-16",
+    "verificar": true
   }
 ]
