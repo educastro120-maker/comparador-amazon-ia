@@ -6208,7 +6208,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://www.xataka.com/tablets/oppo-pad-caracteristicas-precio-ficha-tecnica",
       "https://www.kimovil.com/es/donde-comprar-oppo-pad-mini",
@@ -6218,7 +6218,8 @@
       "https://www.accio.com/business/oppo-tablet-price-list"
     ],
     "descubierto_el": "2026-12-16",
-    "verificar": true
+    "verificar": true,
+    "publicado_el": "2026-12-16"
   },
   {
     "marca": "OPPO",
@@ -6232,7 +6233,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://www.xataka.com/tablets/oppo-pad-caracteristicas-precio-ficha-tecnica",
       "https://www.kimovil.com/es/donde-comprar-oppo-pad-mini",
@@ -6242,7 +6243,8 @@
       "https://www.accio.com/business/oppo-tablet-price-list"
     ],
     "descubierto_el": "2026-12-16",
-    "verificar": true
+    "verificar": true,
+    "publicado_el": "2026-12-16"
   },
   {
     "marca": "Google",
@@ -6328,7 +6330,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://www.ielectro.es/blog/tablets-con-mejor-calidad-precio",
       "https://www.kimovil.com/es/donde-comprar-tcl-tab-10l-gen4",
@@ -6338,7 +6340,8 @@
       "https://www.prnewswire.com/news-releases/tcl-presenta-la-serie-tab-a1-en-ifa-2026-con-dos-tamanos-de-pantalla-y-dos-experiencias-de-visualizacion-302869307.html"
     ],
     "descubierto_el": "2026-12-16",
-    "verificar": true
+    "verificar": true,
+    "publicado_el": "2026-12-16"
   },
   {
     "marca": "TCL",
@@ -6352,7 +6355,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://www.ielectro.es/blog/tablets-con-mejor-calidad-precio",
       "https://www.kimovil.com/es/donde-comprar-tcl-tab-10l-gen4",
@@ -6362,6 +6365,32 @@
       "https://www.prnewswire.com/news-releases/tcl-presenta-la-serie-tab-a1-en-ifa-2026-con-dos-tamanos-de-pantalla-y-dos-experiencias-de-visualizacion-302869307.html"
     ],
     "descubierto_el": "2026-12-16",
-    "verificar": true
+    "verificar": true,
+    "publicado_el": "2026-12-16"
+  },
+  {
+    "marca": "Teclast",
+    "modelo_corto": "P85",
+    "busqueda": "Teclast P85",
+    "titulo": "Teclast P85 Tablet 8 pulgadas, 32GB, Android",
+    "especificaciones": "Dispositivo compacto de 8 pulgadas con resolución de 1.280 x 800 píxeles. Funciona con un procesador Quad Core de 1,5 GHz, 2 GB de RAM y 32 GB de almacenamiento ampliable hasta 128 GB mediante tarjeta externa. Posee una batería de 4.000 mAh con autonomía de hasta 8 horas de vídeo. Incluye cámara trasera de 2 Mpx y delantera de 0,3 Mpx. Dimensiones de 20,9 x 12,5 x 0,95 cm y peso de 700 g.",
+    "precio": "Consultar",
+    "fecha_lanzamiento": "",
+    "categoria": "tablet",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.kimovil.com/es/donde-comprar-teclast-p50",
+      "https://www.idealo.es/lista/118724659/tablets-espana.html",
+      "https://m.joybuy.de/blog/teclast-tablet-test/DVyxf9Xi",
+      "https://comprarunatablet.net/tablets-chinas",
+      "https://www.ebay.co.uk/b/bn_25843515",
+      "https://m.joybuy.de/blog/teclast-tablet-buying-guide-2026/DW3y1TgZ"
+    ],
+    "descubierto_el": "2026-12-16",
+    "verificar": true,
+    "publicado_el": "2026-12-16"
   }
 ]
