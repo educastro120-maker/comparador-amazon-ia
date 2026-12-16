@@ -66,6 +66,32 @@ def fila_de_post(p, reg, medios=None):
             "m": fichas.extraer(c, (reg or {}).get("precio", ""))}
 
 
+
+def sincronizar_etiqueta(tid, ids_top, posts, categoria, por_post, nombre):
+    """Top «por regla»: la etiqueta debe coincidir con lo que enseña la página. La pone a las entradas que aparecen en el Top
+    y la quita a las demás entradas de esa categoría (solo de esta etiqueta; las demás no se tocan)."""
+    cambios = 0
+    for p in posts:
+        reg = por_post.get(p["id"])
+        if not reg or (reg.get("categoria") or "").lower() != (categoria or "").lower():
+            continue
+        tags = list(p.get("tags", []))
+        debe, tiene = p["id"] in ids_top, tid in tags
+        if debe == tiene:
+            continue
+        if not debe and p.get("status") != "publish":
+            continue   # un borrador que no está en la lista (la página viva solo cuenta publicadas): no se toca
+        nuevas = sorted(set(tags) | {tid}) if debe else [t for t in tags if t != tid]
+        try:
+            r = requests.post(f"{WP}/wp-json/wp/v2/posts/{p['id']}", json={"tags": nuevas}, auth=AUTH, timeout=60)
+            if r.status_code == 200:
+                p["tags"] = nuevas
+                cambios += 1
+        except requests.RequestException:
+            pass
+    if cambios:
+        print(f"   🏷️ «{nombre}»: etiqueta sincronizada con la página ({cambios} entradas cambiadas).")
+
 def fecha_efectiva(p, reg):
     """Fecha para decidir si algo es novedad: la de lanzamiento (AAAA-MM) si se conoce; si no, la de la entrada."""
     fl = ((reg or {}).get("fecha_lanzamiento") or "").strip()
@@ -197,6 +223,11 @@ def main():
         for n, f in enumerate(top, 1):
             f["n"] = n
             f["amazon"] = f["amazon"] or f"https://www.amazon.es/s?k={requests.utils.quote(f['nombre'])}&tag={gr.AMAZON_TAG}"
+        if (regla or {}).get("universo") == "categoria" and not meses_nov:
+            # Si la regla define un CRITERIO (mín./máx.: 4G/5G, lápiz, compactas, batería...), la llevan TODAS las que lo cumplen;
+            # si solo ordena (cámara, calidad-precio, deporte...), la llevan las que salen en la página.
+            criterio = bool((regla or {}).get("min") or (regla or {}).get("max"))
+            sincronizar_etiqueta(tid, [f.get("id") for f in (filas if criterio else top)], posts, e.get("categoria", ""), por_post, nombre)
         publicadas = sum(1 for f in top if f["status"] == "publish")
         completa = len(top) >= minimo and publicadas >= minimo
         rk = {"slug": slug, "titulo": titulo, "categoria": e.get("categoria", ""), "intro": e.get("intro") or f"Estos son los productos de nuestra selección «{nombre}». Los analizamos uno a uno y te dejamos el enlace a Amazon.",
