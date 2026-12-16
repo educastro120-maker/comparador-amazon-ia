@@ -6283,7 +6283,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://www.xatakandroid.com/gadgets-android/esperado-google-se-olvida-espana-google-pixel-watch-fin-oficial",
       "https://www.runnea.com/smartwatch/google/pixel-watch-5/1067418",
@@ -6293,7 +6293,8 @@
       "https://www.teknofilo.com/google-pixel-watch-4"
     ],
     "descubierto_el": "2026-12-16",
-    "verificar": true
+    "verificar": true,
+    "publicado_el": "2026-12-16"
   },
   {
     "marca": "TCL",
@@ -6307,7 +6308,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://www.ielectro.es/blog/tablets-con-mejor-calidad-precio",
       "https://www.kimovil.com/es/donde-comprar-tcl-tab-10l-gen4",
@@ -6317,7 +6318,8 @@
       "https://www.prnewswire.com/news-releases/tcl-presenta-la-serie-tab-a1-en-ifa-2026-con-dos-tamanos-de-pantalla-y-dos-experiencias-de-visualizacion-302869307.html"
     ],
     "descubierto_el": "2026-12-16",
-    "verificar": true
+    "verificar": true,
+    "publicado_el": "2026-12-16"
   },
   {
     "marca": "TCL",
