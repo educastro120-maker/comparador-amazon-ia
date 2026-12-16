@@ -51,7 +51,7 @@ MIN_VISUALIZACIONES = int(os.environ.get("VIDEO_MIN_VISUALIZACIONES", "1000"))
 MIN_MINUTOS, MAX_MINUTOS = 3, 30
 REINTENTO_DIAS = 30
 PALABRAS_VARIANTE = {"pro", "plus", "ultra", "max", "lite", "classic", "fe", "mini", "se", "air", "neo", "turbo", "edge", "fold", "flip", "gt", "active"}
-PALABRAS_BUENAS = ("análisis", "analisis", "review", "reseña", "opinión", "opinion", "a fondo", "prueba", "test", "comparativa", " vs ")
+PALABRAS_BUENAS = ("análisis", "analisis", "review", "reseña", "opinión", "opinion", "a fondo", "prueba", "test")
 PALABRAS_MALAS = ("#shorts", "shorts", "unboxing", "reacción", "reaccion", "rumor", "filtración", "filtracion", "leak")
 
 
@@ -100,11 +100,24 @@ def _esencial(tokens):
     return ess or tokens
 
 
+MARCAS_CONOCIDAS = {"samsung", "xiaomi", "honor", "huawei", "oppo", "realme", "lenovo", "apple", "google", "oneplus", "motorola", "nothing", "tcl",
+                    "teclast", "blackview", "amazon", "alldocube", "vivo", "asus", "sony", "nokia", "hmd", "zte", "garmin", "amazfit", "fitbit",
+                    "withings", "redmagic", "boox", "poco", "redmi", "ulefone", "doogee", "cubot", "oukitel", "mibro", "polar", "suunto", "coros"}
+ALIAS_MARCA = {"xiaomi": {"redmi", "poco"}, "redmi": {"xiaomi"}, "poco": {"xiaomi"}, "apple": {"iphone", "ipad"}}
+
+
 def titulo_coincide(marca, modelo, titulo_video):
     t = _tokens(titulo_video)
-    # el nombre del modelo puede aparecer sin la marca en el título (por ejemplo "Galaxy A57 review")
+    mc = _tokens(marca)
+    propias = set(mc)
+    for m in mc:
+        propias |= ALIAS_MARCA.get(m, set())
+    # el nombre del modelo puede aparecer sin la marca en el título (por ejemplo "Galaxy A57 review"),
+    # pero si el título nombra OTRA marca («HONOR Magic Pad 2» para «OPPO Pad 2») no vale
     for conjunto in (_esencial(_tokens(f"{marca} {modelo}")), _esencial(_tokens(modelo))):
         if conjunto and conjunto <= t and not ((t - conjunto) & PALABRAS_VARIANTE):
+            if (t & MARCAS_CONOCIDAS) - propias:
+                continue
             return True
     return False
 
@@ -174,12 +187,17 @@ def elegir_video(marca, modelo):
         tl = titulo.lower()
         if any(p in tl for p in PALABRAS_MALAS):
             continue
+        idioma = str(sn.get("defaultAudioLanguage") or sn.get("defaultLanguage") or "").lower()
+        if idioma and not idioma.startswith("es"):
+            continue   # vídeos declarados en otro idioma (por ejemplo inglés)
         vistas = int(st.get("viewCount", 0) or 0)
         if vistas < MIN_VISUALIZACIONES:
             continue
         puntos = math.log10(vistas + 1)
         if any(p in f" {tl} " for p in PALABRAS_BUENAS):
             puntos += 1.0
+        if re.search(r"\b(vs|versus|contra)\b", tl):
+            puntos -= 1.0   # se prefiere un análisis del producto solo antes que una comparativa con otro
         try:
             publicado = datetime.fromisoformat(sn.get("publishedAt", "").replace("Z", "+00:00"))
             meses = (ahora - publicado).days / 30
