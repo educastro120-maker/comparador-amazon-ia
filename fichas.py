@@ -54,6 +54,20 @@ def _neg(l):
     return bool(re.search(r":\s*(no\b|sin\b|ausen|n/a)", l, re.I))
 
 
+
+def _sim(t):
+    """1 si la tablet/móvil admite red móvil (4G, 5G, LTE, ranura SIM o eSIM) según su ficha o su título; 0 si es solo Wi-Fi."""
+    ficha = re.split(r"Lo Mejor|Pros\b", t, maxsplit=1)[0]
+    si = re.compile(r"\b(4G|5G|LTE)\b|nano.?SIM|dual.?SIM|ranura(?: para)? (?:tarjeta )?SIM|\beSIM\b|\bSIM\b", re.I)
+    no = re.compile(r"(solo|sólo|únicamente)\s+Wi-?Fi|Wi-?Fi\s+(only|solo)|(sin|no (?:incluye|tiene|dispone|admite|soporta)|ausencia de)\s+(?:conectividad m[oó]vil|4G|5G|LTE|SIM|eSIM|ranura)|(4G|5G|LTE|SIM|eSIM)\s*:\s*(no\b|sin\b|n/a|ausen)|conectividad m[oó]vil\s*:\s*(no\b|sin\b|n/a|ninguna)", re.I)
+    hay = False
+    for l in ficha.split("\n"):
+        if si.search(l) and not no.search(l):
+            hay = True
+        elif no.search(l) and re.search(r"conect|red|SIM|4G|5G|LTE|wi-?fi", l, re.I):
+            return 0.0
+    return 1.0 if hay else 0.0
+
 def _tiene(t, patron):
     l = _linea(t, patron)
     return bool(l) and not _neg(l)
@@ -136,7 +150,7 @@ def extraer(contenido, precio_reg=None):
     pan = _linea(t, r"^\s*(Panel|Tipo de pantalla)\s*:")
     m["oled"] = 1.0 if re.search(r"OLED", pan, re.I) else 0.0
     m["lapiz"] = 1.0 if re.search(r"l[aá]piz|stylus|S Pen|Pencil", t, re.I) and not re.search(r"l[aá]piz[^\n]*:\s*(no\b|sin\b|no compatible)", t, re.I) else 0.0
-    m["sim"] = 1.0 if re.search(r"\b(4G|5G|LTE)\b|nano.?SIM|ranura SIM|eSIM", _linea(t, r"Redes|SIM|M[oó]vil|Celular|Conectividad m[oó]vil"), re.I) and not _neg(_linea(t, r"Redes|SIM|Conectividad m[oó]vil")) else 0.0
+    m["sim"] = _sim(t)
     # ---- cámara del móvil ----
     cam = _linea(t, r"Sensor principal|C[aá]mara principal")
     g = re.search(r"1\s*/\s*(\d+(?:[.,]\d+)?)\s*(?:\"|pulgadas?|'')", cam, re.I)
