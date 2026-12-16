@@ -94,29 +94,47 @@ jobs:
 
       - name: 1) Descubrir productos nuevos (Tavily + Gemini, gratis)
         if: ${{ (github.event.inputs.descubrir || 'si') != 'no' }}
+        timeout-minutes: 15
         continue-on-error: true
         run: python descubrir_catalogo.py
 
+      - name: 1b) Comprobar que tu web responde desde GitHub (si no, se saltan los pasos que la necesitan)
+        id: web
+        timeout-minutes: 3
+        run: |
+          for i in 1 2 3 4; do
+            code=$(curl -s -o /dev/null -m 15 -w "%{http_code}" "${WP_URL}/wp-json/" || true)
+            echo "Intento $i: respuesta HTTP $code"
+            if [ "$code" = "200" ]; then echo "ok=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+            sleep 20
+          done
+          echo "ok=false" >> "$GITHUB_OUTPUT"
+          echo "⚠️ Tu web no responde desde GitHub (puede ser un bloqueo temporal del alojamiento o de la red de GitHub). Se salta la parte que necesita WordPress."
+
       - name: 2) Publicar entradas (categoría y etiquetas automáticas)
         id: publicar
+        if: steps.web.outputs.ok == 'true'
+        timeout-minutes: 20
         continue-on-error: true
         run: python auto_publisher.py
 
       - name: 2a) Diagnóstico de fichas (solo si lo pides; no cambia nada)
-        if: ${{ github.event.inputs.diagnostico != '' }}
+        if: ${{ steps.web.outputs.ok == 'true' && (github.event.inputs.diagnostico != '') }}
         continue-on-error: true
         env:
           DIAG_CATEGORIA: ${{ github.event.inputs.diagnostico }}
         run: python diagnostico_fichas.py
 
       - name: 2b) Poner imagen (destacada y dentro de la entrada) a las que no la tengan, desde la biblioteca de medios
+        if: steps.web.outputs.ok == 'true'
+        timeout-minutes: 10
         continue-on-error: true
         env:
           MODO: si
         run: python poner_imagenes.py
 
       - name: 3) Añadir vídeos de YouTube a los borradores
-        if: ${{ (github.event.inputs.videos || 'si') != 'no' }}
+        if: ${{ steps.web.outputs.ok == 'true' && ((github.event.inputs.videos || 'si') != 'no') }}
         continue-on-error: true
         run: python anadir_videos.py
 
@@ -126,14 +144,20 @@ jobs:
         run: python ventas_semanales.py
 
       - name: 4) Generar páginas Top 10 en borrador
+        if: steps.web.outputs.ok == 'true'
+        timeout-minutes: 10
         continue-on-error: true
         run: python generar_rankings.py
 
       - name: 5) Páginas Top 10 por etiqueta (borrador; se publican al llegar a 10)
+        if: steps.web.outputs.ok == 'true'
+        timeout-minutes: 10
         continue-on-error: true
         run: python generar_paginas_etiqueta.py
 
       - name: 6) Páginas de categoría (Top agrupados + todos los análisis)
+        if: steps.web.outputs.ok == 'true'
+        timeout-minutes: 10
         continue-on-error: true
         run: python generar_paginas_categoria.py
 
@@ -146,6 +170,12 @@ jobs:
           git diff --cached --quiet || git commit -m "Robot: actualizar memoria (data/)"
           git pull --rebase || true
           git push || true
+
+      - name: Avisar si la web no respondía
+        if: steps.web.outputs.ok == 'false'
+        run: |
+          echo "La web no respondió desde GitHub: vuelve a lanzar el robot más tarde. Si se repite, revisa el cortafuegos de Hostinger."
+          exit 1
 
       - name: Marcar fallo si falló la publicación
         if: steps.publicar.outcome == 'failure'
