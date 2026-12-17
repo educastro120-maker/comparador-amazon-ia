@@ -11,3 +11,13 @@
 # hecho: tablet | OnePlus Pad Go 2 5G | sim
 # hecho: tablet | Samsung Galaxy Tab A11+ 5G | sim
 # hecho: tablet | Lenovo ThinkTab X11 5G | sim
+# --- más vendidos detectados el 17/12/2026 ---
+smartphone | POCO C81 Pro 4+ |
+smartphone | REDMI Note 17 6+ |
+smartphone | REDMI Note 15 Pro+ |
+smartphone | iPhone 14 |
+smartphone | REDMI Note 17 Pro |
+smartphone | REDMI Note 17 Pro MAX |
+smartphone | Funker C200 |
+# --- más vendidos detectados el 17/12/2026 ---
+tablet | Apple iPad 11 Inch |

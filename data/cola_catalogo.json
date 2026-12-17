@@ -6543,5 +6543,55 @@
     "descubierto_el": "2026-12-16",
     "verificar": true,
     "publicado_el": "2026-12-16"
+  },
+  {
+    "marca": "Samsung",
+    "modelo_corto": "Galaxy Tab S11",
+    "busqueda": "Samsung Galaxy Tab S11",
+    "titulo": "Samsung Galaxy Tab S11 con pantalla Dynamic AMOLED 2X y procesador de 3 nm",
+    "especificaciones": "Tablet de gama alta con pantalla Dynamic AMOLED 2X de 11 pulgadas, resolución 2560 x 1600 píxeles, 120 Hz y brillo de hasta 1600 nits. Equipada con procesador MediaTek Dimensity 9400+ de 3 nm, 12 GB de RAM LPDDR5X y almacenamiento de 512 GB ampliable hasta 2 TB. Incluye batería de 8400 mAh, S Pen sin batería, Samsung Knox y funciones de IA.",
+    "precio": "Consultar",
+    "fecha_lanzamiento": "",
+    "categoria": "tablet",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.chollometro.com/categorias/tablets-samsung",
+      "https://pasqualepillitteri.it/es/news/19733/samsung-galaxy-tab-s12-precio-fecha",
+      "https://www.laecuaciondigital.com/dispositivos/tablets",
+      "https://www.kimovil.com/es/donde-comprar-samsung-galaxy-tab-s9",
+      "https://www.powerplanetonline.com/es/blog/mejores-tablets-samsung-2026-guia-compra",
+      "https://topesdegama.com/ofertas/aliexpress/samsung-galaxy-tab-a11-plus-271026"
+    ],
+    "descubierto_el": "2026-12-17",
+    "verificar": true,
+    "publicado_el": "2026-12-17"
+  },
+  {
+    "marca": "Samsung",
+    "modelo_corto": "Galaxy Tab S9",
+    "busqueda": "Samsung Galaxy Tab S9",
+    "titulo": "Samsung Galaxy Tab S9 con pantalla HDR10+ y procesador Snapdragon 8 Gen2",
+    "especificaciones": "Tablet con pantalla de 1750 cd/m2 de brillo, contraste 3000000:1 y soporte HDR10+. Procesador Qualcomm Snapdragon 8 Gen2 de 4nm, 8 GB de RAM LPDDR5X y opciones de 128GB, 256GB o 512GB de almacenamiento. Cámara trasera de 13,0 MP y frontal de 12,0 MP. Batería de 8400mAh con carga rápida de 45,0W. Conectividad Wi-Fi 6, Bluetooth 5.3 y 5G.",
+    "precio": "579.00€",
+    "fecha_lanzamiento": "",
+    "categoria": "tablet",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.chollometro.com/categorias/tablets-samsung",
+      "https://pasqualepillitteri.it/es/news/19733/samsung-galaxy-tab-s12-precio-fecha",
+      "https://www.laecuaciondigital.com/dispositivos/tablets",
+      "https://www.kimovil.com/es/donde-comprar-samsung-galaxy-tab-s9",
+      "https://www.powerplanetonline.com/es/blog/mejores-tablets-samsung-2026-guia-compra",
+      "https://topesdegama.com/ofertas/aliexpress/samsung-galaxy-tab-a11-plus-271026"
+    ],
+    "descubierto_el": "2026-12-17",
+    "verificar": true,
+    "publicado_el": "2026-12-17"
   }
 ]
