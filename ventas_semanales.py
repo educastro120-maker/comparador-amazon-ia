@@ -41,6 +41,32 @@ def emparejar(nombre, registro, categoria):
     return mejor
 
 
+
+def anadir_deseados(cat, nombres):
+    """Los más vendidos que NO tienes aún se apuntan en data/modelos_deseados.txt: el robot los irá creando (3 por ejecución),
+    y así el Top de «más vendidos» se va completando solo."""
+    ruta = os.path.join(dc.CARPETA_DATOS, "modelos_deseados.txt")
+    try:
+        actual = open(ruta, encoding="utf-8").read()
+    except OSError:
+        actual = ""
+    conocido = " ".join(dc.slugify(l) for l in actual.splitlines())
+    nuevas = []
+    for n in nombres:
+        n = re.sub(r"\s+", " ", n).strip()
+        n = re.sub(r"\b\d+\s?(GB|TB)\b|\(.*?\)|\b[45]G\b|\bLTE\b|\bWi-?Fi\b", "", n, flags=re.I)   # sin memoria, red ni paréntesis
+        n = re.sub(r"\s+", " ", n).strip()
+        if len(n.split()) < 2 or dc.slugify(n) in conocido or len(nuevas) >= 8:
+            continue
+        nuevas.append(n)
+        conocido += " " + dc.slugify(n)
+    if nuevas:
+        with open(ruta, "a", encoding="utf-8") as fh:
+            if actual and not actual.endswith("\n"):
+                fh.write("\n")
+            fh.write(f"# --- más vendidos detectados el {date.today():%d/%m/%Y} ---\n" + "".join(f"{cat} | {n} |\n" for n in nuevas))
+        print(f"   ➕ {len(nuevas)} modelos del ranking que aún no tienes se han apuntado en modelos_deseados.txt.")
+
 def pedir_ranking(descripcion, contexto):
     hoy = date.today().strftime("%d/%m/%Y")
     prompt = f"""Hoy es {hoy}. Tienes TEXTO ENCONTRADO EN INTERNET sobre los {descripcion} MÁS VENDIDOS en España (Amazon.es u otras fuentes).
@@ -88,7 +114,8 @@ def main():
         print(f"\n📈 [{cat}] Buscando el ranking de más vendidos de {d}...")
         textos = []
         try:
-            for q in (f"{d} más vendidos Amazon.es ranking {hoy.strftime('%B %Y')}", f"los {d} más vendidos en España {hoy.year} lista"):
+            for q in (f"{d} más vendidos Amazon.es ranking {hoy.strftime('%B %Y')}", f"los {d} más vendidos en España {hoy.year} lista",
+                      f"top ventas {d} España {hoy.year} Amazon más vendido", f"{d} best sellers Amazon España semana"):
                 res = dc.buscar_tavily(q, estado)
                 if res:
                     textos.append(dc.construir_contexto(res))
@@ -99,7 +126,7 @@ def main():
         if not textos:
             print(f"   ⚠️ [{cat}] sin resultados: se mantiene el ranking anterior.")
             continue
-        r = pedir_ranking(d, "\n\n".join(textos)[:dc.MAX_CONTEXTO * 2])
+        r = pedir_ranking(d, "\n\n".join(textos)[:dc.MAX_CONTEXTO * 3])
         lista = (r or {}).get("ranking") or []
         pos = {}
         for it in lista:
@@ -111,6 +138,7 @@ def main():
             if clave and clave not in pos:
                 pos[clave] = n
         print(f"   📋 Ranking leído: {len(lista)} puestos; coinciden con tus entradas: {len(pos)}.")
+        anadir_deseados(cat, [str(it.get("nombre", "")) for it in lista if emparejar(str(it.get("nombre", "")), registro, cat) is None])
         if len(pos) < 3:
             print(f"   ⚠️ [{cat}] muy pocas coincidencias con tus productos: se mantiene el ranking anterior.")
             continue
