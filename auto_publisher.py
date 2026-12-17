@@ -504,6 +504,25 @@ def llamar_gemini_con_respaldo(prompt):
     return None
 
 
+
+def estimar_precio_para_etiqueta(producto, ficha):
+    """Si el catálogo no trae precio, pregunta a la IA el precio habitual en España para saber si es económico, de gama media o alta.
+    El valor NO se publica ni se guarda: solo decide la etiqueta de precio. Si la IA no está segura, no se pone etiqueta."""
+    if os.environ.get("PRECIO_ESTIMADO", "si").strip().lower() in ("no", "0", "false"):
+        return producto["precio"]
+    try:
+        d = llamar_gemini_con_respaldo(
+            f"Indica el precio de venta habitual en España, en euros, de {producto['marca']} {producto['modelo_corto']} (versión base) "
+            f"según estos datos: {ficha[:1500]}. Responde SOLO con JSON: {{\"precio_eur\": numero o null}}. "
+            "Si no estás seguro, pon null; no inventes.")
+        v = etiquetado.a_numero((d or {}).get("precio_eur")) if isinstance(d, dict) else None
+        if v and 20 <= v <= 5000:
+            print(f"   💶 Sin precio en el catálogo: se estima ~{v:g} € solo para elegir la etiqueta de gama (no se publica).")
+            return f"{v:g} €"
+    except Exception as err:
+        print(f"   ⚠️ No se pudo estimar el precio: {err}")
+    return producto["precio"]
+
 def formatear_item_negrita(texto):
     """Si un item tiene formato 'Etiqueta: Valor', pone la etiqueta en negrita automáticamente."""
     if ":" in texto:
@@ -880,7 +899,10 @@ def procesar_y_publicar(producto):
     if etiquetado.activo():   # + etiquetas por precio y por criterio (solo de tu lista)
         ficha = f"{producto['marca']} {producto['modelo_corto']} ({producto['titulo']}). Precio: {producto['precio']}. " + json.dumps(
             {k: v for k, v in datos_ia.items() if k in ("resumen_ejecutivo", "specs", "pros", "contras", "badge")}, ensure_ascii=False)
-        nombres = etiquetado.nombres_para(categoria_str, producto["precio"], ficha, llamar_gemini_con_respaldo)
+        precio_etq = producto["precio"]
+        if not etiquetado.a_numero(precio_etq):   # «Consultar»: sin precio no habría etiqueta de gama. Se estima SOLO para elegir la etiqueta (no se publica)
+            precio_etq = estimar_precio_para_etiqueta(producto, ficha)
+        nombres = etiquetado.nombres_para(categoria_str, precio_etq, ficha, llamar_gemini_con_respaldo)
         for n in etiquetado.por_palabras(categoria_str, producto.get("etiquetas_pedidas", "")):   # las que TÚ pediste para este modelo
             if n not in nombres:
                 nombres.append(n)
