@@ -1196,6 +1196,7 @@ def main():
         print(f"🏷️ Entradas ya publicadas etiquetadas en esta ejecución: {sincronizadas}")
 
     # Reparto entre categorías: más huecos para la que menos entradas tiene
+    pendientes.sort(key=lambda x: 0 if x[1].get("prioridad") else 1)   # primero los modelos pedidos (más vendidos / tu lista); el orden de la cola se mantiene dentro de cada grupo
     pendientes = repartir_por_necesidad(pendientes, MAX_NUEVOS_POR_EJECUCION)
 
     # Los productos que ya han fallado van al final, y los que han fallado demasiadas veces se apartan
