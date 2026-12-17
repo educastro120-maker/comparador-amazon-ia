@@ -444,7 +444,7 @@ def buscar_modelos_deseados(hoy, estado, cola, publicados, ids_conocidos, limite
                     break
                 entrada.update({"categoria": categoria, "link_afiliado": "", "asin": "", "imagen": "", "estado": "pendiente",
                                 "fuentes": fuentes, "descubierto_el": hoy.isoformat(), "verificar": True,
-                                "etiquetas_pedidas": etiquetas_pedidas})
+                                "etiquetas_pedidas": etiquetas_pedidas, "prioridad": True})
                 cola.append(entrada)
                 ids_conocidos.add(pid)
                 nuevos += 1
