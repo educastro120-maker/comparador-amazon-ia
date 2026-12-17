@@ -42,6 +42,11 @@ def emparejar(nombre, registro, categoria):
 
 
 
+MARCAS_FIABLES = {"samsung", "apple", "iphone", "ipad", "xiaomi", "redmi", "poco", "honor", "huawei", "oppo", "realme", "motorola", "google", "pixel", "oneplus",
+                  "nothing", "vivo", "tcl", "lenovo", "asus", "sony", "nokia", "hmd", "zte", "amazfit", "garmin", "fitbit", "withings", "blackview", "ulefone",
+                  "doogee", "cubot", "oukitel", "teclast", "alldocube", "boox", "redmagic", "amazon", "polar", "suunto", "coros", "mibro", "ticwatch", "fossil"}
+
+
 def anadir_deseados(cat, nombres):
     """Los más vendidos que NO tienes aún se apuntan en data/modelos_deseados.txt: el robot los irá creando (3 por ejecución),
     y así el Top de «más vendidos» se va completando solo."""
@@ -56,8 +61,12 @@ def anadir_deseados(cat, nombres):
         n = re.sub(r"\s+", " ", n).strip()
         n = re.sub(r"\b\d+\s?(GB|TB)\b|\(.*?\)|\b[45]G\b|\bLTE\b|\bWi-?Fi\b", "", n, flags=re.I)   # sin memoria, red ni paréntesis
         n = re.sub(r"\s+", " ", n).strip()
+        n = re.sub(r"\b\d+\s?\+(?=\s|$)|\b(Inch|Pulgadas)\b", "", n, flags=re.I)   # «4+128», «11 Inch»: configuraciones, no el nombre del modelo
+        n = re.sub(r"\s+", " ", n).strip()
         if len(n.split()) < 2 or dc.slugify(n) in conocido or len(nuevas) >= 8:
             continue
+        if n.split()[0].lower() not in MARCAS_FIABLES:
+            continue   # marcas desconocidas o genéricas: no se crean entradas
         nuevas.append(n)
         conocido += " " + dc.slugify(n)
     if nuevas:
