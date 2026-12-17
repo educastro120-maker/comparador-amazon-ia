@@ -101,10 +101,23 @@ def extraer(contenido, precio_reg=None):
     if g:
         m["puntos"] = _num(g.group(1))
     # pantalla
-    l = _linea(t, r"^\s*Tama[ñn]o\s*:")
-    g = re.search(r"(\d+(?:[.,]\d+)?)\s*(?:pulgadas|\")", l, re.I)
-    if g:
-        m["pulg"] = _num(g.group(1))
+    pulg = None
+    pat = r"(?<![\d/.,])(\d{1,2}(?:[.,]\d{1,2})?)\s*(?:pulgadas?|pulg\b|inch(?:es)?|[\"″”'']{1,2}|-inch)"
+    for et in (r"^\s*Tama[ñn]o(?: de (?:la )?pantalla)?\s*:", r"^\s*(?:Diagonal|Pantalla|Display|Panel)[^:\n]{0,30}:", r"Tama[ñn]o|Diagonal|Pantalla"):
+        for l in t.split("\n"):
+            if re.search(et, l, re.I):
+                g = re.search(pat, l, re.I)
+                if g and 3 <= (_num(g.group(1)) or 0) <= 20:
+                    pulg = _num(g.group(1))
+                    break
+        if pulg:
+            break
+    if not pulg:   # último recurso: el título o el primer texto («Tablet de 11 pulgadas»)
+        g = re.search(pat, full[:600], re.I)
+        if g and 3 <= (_num(g.group(1)) or 0) <= 20:
+            pulg = _num(g.group(1))
+    if pulg:
+        m["pulg"] = pulg
     hz = re.findall(r"(\d+)\s*Hz", _linea(t, r"refresco|\bHz\b"), re.I)
     if hz:
         m["hz"] = float(max(int(x) for x in hz))
