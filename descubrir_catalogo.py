@@ -368,6 +368,7 @@ def validar(p, hoy, contexto, categoria=None):
 
 
 MODO_MODELOS = os.environ.get("DESCUBRIR_MODELOS", "").strip().lower() in ("si", "sí", "1", "true")
+MAX_DESEADOS_AUTO = int(os.environ.get("DESCUBRIR_DESEADOS_AUTO", "3") or 0)   # en el modo automático también se atienden hasta N líneas de modelos_deseados.txt
 RUTA_DESEADOS = os.path.join(CARPETA_DATOS, "modelos_deseados.txt")   # TÚ: modelos concretos que quieres (ver abajo)
 
 
@@ -375,7 +376,7 @@ def _norm(t):
     return re.sub(r"[^a-z0-9]+", " ", unicodedata.normalize("NFKD", str(t).lower()).encode("ascii", "ignore").decode()).strip()
 
 
-def buscar_modelos_deseados(hoy, estado, cola, publicados, ids_conocidos):
+def buscar_modelos_deseados(hoy, estado, cola, publicados, ids_conocidos, limite=None):
     """
     data/modelos_deseados.txt: un modelo por línea con el formato  categoria | Marca Modelo | etiquetas (opcional)   (ej.: smartphone | Samsung Galaxy Z Fold7 | plegables, mejor pantalla).
     Las líneas que empiezan por # se ignoran. El robot busca cada modelo, lo añade a la cola y marca la línea (# hecho / # no encontrado).
@@ -389,10 +390,14 @@ def buscar_modelos_deseados(hoy, estado, cola, publicados, ids_conocidos):
     ENFOQUE_ANT, GAMA_ANT = ENFOQUE, GAMA
     ENFOQUE, GAMA = "mixto", ""   # buscando un modelo concreto no se filtra por fecha ni precio
     nuevos = 0
+    procesadas = 0
     try:
         for i, linea in enumerate(lineas):
             if not linea.strip() or linea.strip().startswith("#") or "|" not in linea:
                 continue
+            if limite is not None and procesadas >= limite:
+                break   # modo automático: solo unas pocas líneas por ejecución para no gastar créditos
+            procesadas += 1
             partes = [x.strip() for x in linea.split("|")]
             categoria, modelo = partes[0], partes[1] if len(partes) > 1 else ""
             etiquetas_pedidas = partes[2] if len(partes) > 2 else ""   # opcional: etiquetas que debe llevar sí o sí (ej.: sonido, cámara)
@@ -564,6 +569,8 @@ def main():
                 if st["indice"] % len(marcas) == 0:
                     st["vueltas"] += 1
                 st["ultima_ejecucion"] = hoy.isoformat()
+        if not MODO_MODELOS and MAX_DESEADOS_AUTO > 0:   # además, unos pocos modelos concretos de tu lista (data/modelos_deseados.txt)
+            total_nuevos += buscar_modelos_deseados(hoy, estado, cola, publicados, ids_conocidos, limite=MAX_DESEADOS_AUTO)
     except SinCupo as err:
         print(f"🛑 Se detiene el descubrimiento: {err}. Se reintentará en la próxima ejecución.")
     finally:
