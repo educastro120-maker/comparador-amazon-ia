@@ -6593,5 +6593,83 @@
     "descubierto_el": "2026-12-17",
     "verificar": true,
     "publicado_el": "2026-12-17"
+  },
+  {
+    "marca": "Xiaomi",
+    "modelo_corto": "POCO Pad C1",
+    "busqueda": "Xiaomi POCO Pad C1",
+    "titulo": "Xiaomi POCO Pad C1, pantalla 9.7 pulgadas 2K 120 Hz, 6GB RAM y 128GB",
+    "especificaciones": "Tablet con pantalla IPS LCD de 9.7 pulgadas, resolución 2K de 2048x1280 píxeles y tasa de refresco de 120 Hz. Equipada con el procesador Snapdragon 6s 4G Gen 2 de 6nm. Cuenta con una configuración de 6GB de memoria RAM y 128GB de almacenamiento interno, ampliable mediante tarjeta hasta 2 TB. Incluye batería de capacidad no especificada.",
+    "precio": "Consultar",
+    "fecha_lanzamiento": "",
+    "categoria": "tablet",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://demoviles.store/tablet-xiaomi",
+      "https://www.chollometro.com/categorias/xiaomi-pad-6",
+      "https://www.iaexplore.com/html/es/blog/comparativas/mejores-tablets-calidad-precio-2026.html",
+      "https://www.iaexplore.com/html/pt/blog/comparativos/melhores-tablets-qualidade-preco-2026.html",
+      "https://www.larazon.es/tecnologia-consumo/xiaomi/las-xiaomi-pad-8-y-xiaomi-pad-8-pro-son-oficiales-caracteristicas-y-precio-de-las-nuevas-tablets-de-gama-alta-de-xiaomi_2026022869a1943c1817b41eb6669086.html",
+      "https://www.powerplanetonline.com/es/blog/mejores-tablets-xiaomi-menos-300-euros"
+    ],
+    "descubierto_el": "2026-12-17",
+    "verificar": true,
+    "publicado_el": "2026-12-17"
+  },
+  {
+    "marca": "POCO",
+    "modelo_corto": "C81 Pro",
+    "busqueda": "POCO C81 Pro 4GB",
+    "titulo": "POCO C81 Pro 4G Pantalla 6,9\" 120 Hz Batería 6000 mAh",
+    "especificaciones": "El POCO C81 Pro cuenta con una pantalla LCD IPS de 6,9 pulgadas con resolución HD+ de 1600 x 720 píxeles y una tasa de refresco de hasta 120 Hz. El brillo alcanza un máximo de 800 nits. En su interior integra un procesador Unisoc T7250 de ocho núcleos fabricado a 12 nm, acompañado de 4 GB de memoria RAM y opciones de almacenamiento de 64 GB, 128 GB o 256 GB. En el apartado fotográfico incluye una cámara trasera principal de 13 MP y un sensor frontal de 8 MP. Su batería tiene una capacidad de 6000 mAh y admite carga rápida de 15 W. Dispone de conectividad 4G, Bluetooth 5.2, Wi-Fi 5, NFC y lector de huellas lateral. Sus dimensiones son 171,56 x 79,47 x 8,15 mm y su peso es de 208 g.",
+    "precio": "145.00€",
+    "fecha_lanzamiento": "2026-12",
+    "categoria": "smartphone",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.kimovil.com/es/donde-comprar-poco-c81-pro-4gb-256gb",
+      "https://androidphoria.com/moviles/poco-c81-pro-caracteristicas-precios",
+      "https://www.youtube.com/watch?v=W73jWn2YmB0",
+      "https://www.smart-gsm.com/moviles/xiaomi-poco-c81-pro",
+      "https://www.mi.com/es/product/poco-c81-pro/specs",
+      "https://www.mi.com/es/product/poco-c81-pro"
+    ],
+    "descubierto_el": "2026-12-17",
+    "verificar": true,
+    "etiquetas_pedidas": "",
+    "prioridad": true
+  },
+  {
+    "marca": "Apple",
+    "modelo_corto": "iPhone 14",
+    "busqueda": "Apple iPhone 14 128GB",
+    "titulo": "Apple iPhone 14, Pantalla Super Retina XDR 6,1 pulgadas, Chip A15 Bionic",
+    "especificaciones": "Smartphone con pantalla OLED de 6,1 pulgadas y resolución de 2.532 x 1.170 píxeles (460 ppp). Equipado con procesador Apple A15 Bionic, 6 GB de RAM y opciones de almacenamiento de 128 GB, 256 GB o 512 GB. Sistema de cámara trasera dual de 12 MP (f/1.5) y 12 MP (f/2.4), más cámara frontal de 12 MP (f/1.9). Batería de 3.279 mAh con carga rápida de 18W y carga inalámbrica MagSafe de 15W. Incluye conectividad 5G, Bluetooth 5.3, NFC, WiFi 6 y resistencia IP68. Dimensiones de 146,7 x 71,5 x 7,8 mm y peso de 172 g. Sistema operativo iOS 16.",
+    "precio": "1009.00€",
+    "fecha_lanzamiento": "2022-09",
+    "categoria": "smartphone",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.eleconomista.es/tecnologia/noticias/11935907/09/22/Estos-son-los-precios-de-todos-los-modelos-de-iPhone-14-en-Espana-.html",
+      "https://www.xatakamovil.com/apple/apple-iphone-14-caracteristicas-precio-ficha-tecnica",
+      "https://www.xataka.com/moviles/apple-iphone-14-caracteristicas-precio-ficha-tecnica",
+      "https://www.kimovil.com/es/donde-comprar-apple-iphone-14",
+      "https://www.kimovil.com/es/donde-comprar-apple-iphone-14-a2649",
+      "https://www.rastreator.com/telefonia/guias/iphone-14"
+    ],
+    "descubierto_el": "2026-12-17",
+    "verificar": true,
+    "etiquetas_pedidas": "",
+    "prioridad": true,
+    "publicado_el": "2026-12-17"
   }
 ]

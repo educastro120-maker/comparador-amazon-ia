@@ -11,15 +11,15 @@
     }
   },
   "smartwatch": {
-    "actualizado": "2026-12-11",
-    "fuente": "Amazon.es Best Sellers",
+    "actualizado": "2026-12-17",
+    "fuente": "Amazon.es Best Sellers: The most popular items in Smartwatches",
     "url": "https://www.amazon.es/-/en/gp/bestsellers/electronics/3457446031",
-    "fecha": "2026-12-11",
+    "fecha": "",
     "posiciones": {
-      "xiaomi-redmi-watch-6-active": 1,
-      "apple-watch-se-3": 2,
-      "xiaomi-redmi-watch-6-lite": 10,
-      "amazfit-bip-6": 13
+      "apple-watch-se-3": 5,
+      "garmin-vivoactive-6": 7,
+      "amazfit-active-max": 8,
+      "amazfit-active-2": 10
     }
   },
   "tablet": {
