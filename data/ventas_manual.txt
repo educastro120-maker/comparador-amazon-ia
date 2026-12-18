@@ -1,0 +1,8 @@
+# Ranking de más vendidos escrito a mano (Amazon.es). Una línea por modelo, del MÁS al MENOS vendido:
+#   categoria | Marca Modelo
+# Si hay líneas de una categoría, el robot usa esto en lugar de buscar en internet.
+# Para aplicarlo ya: Run workflow con forzar_ventas = si. Se guarda en data/ventas_manual.txt
+# Ejemplo:
+# smartwatch | Xiaomi Redmi Watch 5 Active
+# smartwatch | Amazfit Bip 6
+# tablet | Samsung Galaxy Tab A9+
