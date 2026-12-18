@@ -125,7 +125,7 @@ def main():
         try:
             for q in (f"{d} más vendidos Amazon.es ranking {hoy.strftime('%B %Y')}", f"los {d} más vendidos en España {hoy.year} lista",
                       f"top ventas {d} España {hoy.year} Amazon más vendido", f"{d} best sellers Amazon España semana"):
-                res = dc.buscar_tavily(q, estado)
+                res = dc.buscar_tavily(q, estado, reciente="month")
                 if res:
                     textos.append(dc.construir_contexto(res))
         except dc.SinCupo as e:
@@ -137,6 +137,13 @@ def main():
             continue
         r = pedir_ranking(d, "\n\n".join(textos)[:dc.MAX_CONTEXTO * 3])
         lista = (r or {}).get("ranking") or []
+        try:   # solo rankings RECIENTES (último mes y medio): un ranking histórico no sirve
+            f_r = date.fromisoformat(str((r or {}).get("fecha", ""))[:10])
+            if (hoy - f_r).days > 45:
+                print(f"   ⚠️ [{cat}] el ranking encontrado es del {f_r:%d/%m/%Y} (demasiado antiguo): se descarta.")
+                lista = []
+        except ValueError:
+            pass
         pos = {}
         for it in lista:
             try:
