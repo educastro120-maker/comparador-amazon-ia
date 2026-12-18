@@ -7,50 +7,35 @@
 # smartwatch | Amazfit Bip 6
 # tablet | Samsung Galaxy Tab A9+
 
-smartwatch | Xiaomi Redmi Watch 6
-smartwatch | Huawei Band 10
-smartwatch | Samsung Galaxy Fit3
-smartwatch | Apple Watch SE 3
-smartwatch | Xiaomi Smart Band 10
-smartwatch | Samsung Galaxy Watch8
-smartwatch | Amazfit Active 2
-smartwatch | Amazfit Bip 6
-smartwatch | Huawei Band 11
-smartwatch | Huawei Watch Fit 4
 smartwatch | Xiaomi Redmi Watch 6 Active
 smartwatch | Xiaomi Redmi Watch 6 Lite
+smartwatch | Apple Watch SE 3
+smartwatch | Amazfit Active 2 Premium
+smartwatch | Garmin Vívoactive 6
+smartwatch | Garmin Vívoactive 5
+smartwatch | Amazfit Active MAX
+smartwatch | Amazfit Bip MAX
+smartwatch | Xiaomi Redmi Watch 6
 smartwatch | Amazfit Active 3 Premium
-smartwatch | Huawei Watch GT 6 Pro
-smartwatch | Garmin Forerunner 265
 
-smartphone | iPhone 17
-smartphone | iPhone 17 Pro Max
-smartphone | Samsung Galaxy A17
-smartphone | iPhone 17 Pro
 smartphone | POCO C81 Pro
 smartphone | Xiaomi Redmi Note 17
 smartphone | Google Pixel 10a
-smartphone | Xiaomi Redmi Note 15 Pro+ 5G
-smartphone | Xiaomi Redmi Note 17 Pro 5G
-smartphone | Samsung Galaxy A57
-smartphone | Samsung Galaxy A56 5G
-smartphone | Xiaomi Redmi Note 15 Pro 5G
-smartphone | Samsung Galaxy A37
-smartphone | Samsung Galaxy A27
+smartphone | Xiaomi Redmi 17
+smartphone | POCO C95 Pro
+smartphone | Xiaomi Redmi Note 15 Pro+
+smartphone | Apple iPhone 18 Pro
 smartphone | POCO X8 Pro
+smartphone | Xiaomi Redmi Note 17 Pro
+smartphone | Samsung Galaxy A18 LTE
 
+tablet | Apple iPad 11" (Chip A16)
 tablet | Samsung Galaxy Tab A11+
-tablet | Apple iPad 11 (A16)
+tablet | Lenovo Tab 10.1"
+tablet | TECLAST P50T
+tablet | Apple iPad Air 11" (M4)
 tablet | Xiaomi Redmi Pad 2
-tablet | Lenovo Tab 10.1
-tablet | Xiaomi Redmi Pad 2 Pro
-tablet | Lenovo Idea Tab
-tablet | Apple iPad Air 11 (M4)
-tablet | Honor Pad 10
-tablet | Samsung Galaxy Tab S10 Lite
-tablet | Samsung Galaxy Tab S10 FE
-tablet | Xiaomi Pad 8
-tablet | Huawei MatePad 12 X
-tablet | Lenovo Idea Tab Pro
-tablet | OnePlus Pad 3
-tablet | Samsung Galaxy Tab S11 Ultra
+tablet | Lenovo Idea Tab 11"
+tablet | Amazon Alexa Tablet 8
+tablet | Amazon Kids Tablet 11
+tablet | TECLAST T65
