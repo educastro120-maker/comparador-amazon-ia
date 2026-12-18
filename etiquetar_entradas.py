@@ -94,7 +94,11 @@ def main():
         contenido = (p.get("content") or {}).get("raw", "")
         titulo = html.unescape((p.get("title") or {}).get("raw", ""))
         precio = etiquetado.precio_de_contenido(contenido, por_post.get(p["id"], {}).get("precio", ""))
-        nombres = etiquetado.nombres_para(cat, precio, f"{titulo}. {texto_limpio(contenido)}", ap.llamar_gemini_con_respaldo)
+        ficha_txt = f"{titulo}. {texto_limpio(contenido)}"
+        if not etiquetado.a_numero(precio):   # sin precio legible: estimación solo para elegir la gama (no se publica)
+            r_ = por_post.get(p["id"], {})
+            precio = ap.estimar_precio_para_etiqueta({"marca": r_.get("marca", ""), "modelo_corto": r_.get("modelo", titulo), "precio": precio}, ficha_txt) or precio
+        nombres = etiquetado.nombres_para(cat, precio, ficha_txt, ap.llamar_gemini_con_respaldo)
         ids = [id_tag[n.strip().lower()] for n in nombres if n.strip().lower() in id_tag]
         print(f"📄 {titulo[:70]} (entrada {p['id']}) | precio leído: {precio.strip() or 'NO ENCONTRADO'} → {', '.join(nombres) or '(ninguna)'}")
         hechas += 1
