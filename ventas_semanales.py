@@ -7,7 +7,8 @@ junto con la fuente y la fecha. Las páginas «más vendidos» (regla con "venta
 Gasto: 2 créditos de Tavily y 1 llamada a Gemini por categoría y semana. Si no se encuentra un ranking fiable, no cambia nada.
 Variables: VENTAS_CATEGORIAS (por defecto: las de data/categorias.json), FORZAR_VENTAS=si (ignora el plazo de 6 días).
 """
-import os, re, sys
+import os
+import re, sys
 from datetime import date, timedelta
 
 import descubrir_catalogo as dc
@@ -76,6 +77,27 @@ def anadir_deseados(cat, nombres):
             fh.write(f"# --- más vendidos detectados el {date.today():%d/%m/%Y} ---\n" + "".join(f"{cat} | {n} |\n" for n in nuevas))
         print(f"   ➕ {len(nuevas)} modelos del ranking que aún no tienes se han apuntado en modelos_deseados.txt.")
 
+DOMINIOS_ES = ["amazon.es", "pccomponentes.com", "mediamarkt.es", "elcorteingles.es", "fnac.es", "idealo.es", "xataka.com", "xatakamovil.com",
+               "andro4all.com", "adslzone.net", "androidayuda.com", "movilzona.es", "hardzone.es", "geeknetic.es", "kimovil.com", "elespanol.com",
+               "20minutos.es", "elpais.com", "as.com", "computerhoy.com", "muycomputer.com", "tecnologia.elpais.com", "profesionalreview.com",
+               "smartwatches.es", "tabletzona.es", "mundomovil.es", "reviews.com.es"]
+RUTA_MANUAL = os.path.join(os.path.dirname(dc.RUTA_PUBLICADOS), "ventas_manual.txt")
+
+
+def leer_manual(cat):
+    """data/ventas_manual.txt: líneas «categoria | Marca Modelo» en orden de más a menos vendido. Si hay líneas de esta categoría, mandan sobre la búsqueda."""
+    if not os.path.exists(RUTA_MANUAL):
+        return []
+    out = []
+    for linea in open(RUTA_MANUAL, encoding="utf-8"):
+        if linea.strip().startswith("#") or "|" not in linea:
+            continue
+        c, n = [x.strip() for x in linea.split("|")[:2]]
+        if c.lower() == cat and n:
+            out.append(n)
+    return out
+
+
 def pedir_ranking(descripcion, contexto):
     hoy = date.today().strftime("%d/%m/%Y")
     prompt = f"""Hoy es {hoy}. Tienes TEXTO ENCONTRADO EN INTERNET sobre los {descripcion} MÁS VENDIDOS en España (Amazon.es u otras fuentes).
@@ -120,13 +142,29 @@ def main():
             print(f"⏭️ [{cat}] todavía hay muy pocas entradas.")
             continue
         d = cfg["descripcion"]
+        manual = leer_manual(cat)
+        if manual:
+            print(f"\n📈 [{cat}] Usando tu ranking manual (data/ventas_manual.txt): {len(manual)} puestos.")
+            pos = {}
+            for i, nombre in enumerate(manual, 1):
+                clave = emparejar(nombre, registro, cat)
+                if clave and clave not in pos:
+                    pos[clave] = i
+            print(f"   📋 coinciden con tus entradas: {len(pos)}.")
+            anadir_deseados(cat, [n for n in manual if emparejar(n, registro, cat) is None])
+            if pos:
+                ventas[cat] = {"actualizado": hoy.isoformat(), "fuente": "Amazon.es (ranking manual)", "url": "", "fecha": hoy.isoformat(), "posiciones": pos}
+                dc.guardar_json(RUTA_VENTAS, ventas)
+                print(f"   ✅ [{cat}] guardado.")
+            continue
         print(f"\n📈 [{cat}] Buscando el ranking de más vendidos de {d}...")
         textos = []
         try:
             for q in (f"{d} más vendidos Amazon.es ranking {hoy.strftime('%B %Y')}", f"los {d} más vendidos en España {hoy.year} lista",
                       f"top ventas {d} España {hoy.year} Amazon más vendido", f"{d} best sellers Amazon España semana"):
-                res = dc.buscar_tavily(q, estado, reciente="month")
+                res = dc.buscar_tavily(q, estado, reciente="month", dominios=DOMINIOS_ES)
                 if res:
+                    print(f"   🌐 {len(res)} resultados: " + ", ".join(sorted({re.sub(r'^https?://(www\.)?', '', r.get('url', '')).split('/')[0] for r in res})))
                     textos.append(dc.construir_contexto(res))
         except dc.SinCupo as e:
             print(f"🛑 {e}")
