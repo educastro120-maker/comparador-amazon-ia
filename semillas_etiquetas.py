@@ -55,7 +55,7 @@ def pedir_modelos(descripcion, tema_txt, contexto):
     hoy = date.today().strftime("%d/%m/%Y")
     prompt = f"""Hoy es {hoy}. Tienes TEXTO ENCONTRADO EN INTERNET sobre: «{tema_txt}» ({descripcion}).
 Usa EXCLUSIVAMENTE ese texto; no uses tu memoria. Extrae los modelos CONCRETOS (marca + modelo, sin memoria ni color) que los artículos
-recomiendan o destacan para ese tema, solo de 2025 o 2026 y a la venta en España, sin duplicados, máximo {POR_ETIQUETA}. Si el texto no da
+recomiendan o destacan para ese tema, SOLO lanzados en los últimos 12 meses (desde {(date.today().replace(day=1) - __import__('datetime').timedelta(days=365)).strftime('%m/%Y')}); descarta cualquier modelo anterior aunque aparezca en el texto, y que estén a la venta en España, sin duplicados, máximo {POR_ETIQUETA}. Si el texto no da
 modelos concretos, devuelve la lista vacía.
 
 Responde ÚNICAMENTE con JSON: {{"modelos": ["Marca Modelo", ...]}}
