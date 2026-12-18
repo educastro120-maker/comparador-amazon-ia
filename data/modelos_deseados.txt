@@ -63,3 +63,9 @@
 # hecho: smartphone | iPhone 17 Pro Max | 
 # hecho: smartphone | Xiaomi 15 Pro | 
 # hecho: smartphone | Honor Magic 7 Pro | 
+# --- semillas por etiqueta 18/12/2026 ---
+# hecho: smartwatch | Huawei Watch Fit 4 Pro | 
+# hecho: smartwatch | Google Pixel Watch 4 | 
+# hecho: smartwatch | Samsung Galaxy Watch FE | 
+# hecho: smartwatch | Samsung Galaxy Watch Ultra2 | 
+# no encontrado: smartwatch | Garmin Fenix 8 Pro | 

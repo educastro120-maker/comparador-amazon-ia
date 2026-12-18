@@ -7002,7 +7002,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://www.europapress.es/portaltic/videojuegos/noticia-zte-lanza-espana-nubia-neo-gt-special-edition-movil-gaming-refrigeracion-liquida-activa-pantalla-144hz-20261215105215.html",
       "https://cincodias.elpais.com/smartlife/smartphones/2026-06-04/nubia-neo-5-gt-espana-caracteristicas-precio.html?outputType=amp",
@@ -7014,7 +7014,8 @@
     "descubierto_el": "2026-12-18",
     "verificar": true,
     "etiquetas_pedidas": "",
-    "prioridad": true
+    "prioridad": true,
+    "publicado_el": "2026-12-18"
   },
   {
     "marca": "Honor",
@@ -7028,7 +7029,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://es.mobileinto.com/Honor-Magic-8-Lite",
       "https://www.xataka.com/analisis/honor-magic8-lite-analisis-caracteristicas-precio-especificaciones",
@@ -7040,7 +7041,8 @@
     "descubierto_el": "2026-12-18",
     "verificar": true,
     "etiquetas_pedidas": "",
-    "prioridad": true
+    "prioridad": true,
+    "publicado_el": "2026-12-18"
   },
   {
     "marca": "Huawei",
@@ -7054,7 +7056,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://androidphoria.com/moviles/huawei-mate-x7-caracteristicas-precio",
       "https://laverdadnoticias.com/futuro-ahora/huawei-mate-x7?amp=1",
@@ -7066,7 +7068,8 @@
     "descubierto_el": "2026-12-18",
     "verificar": true,
     "etiquetas_pedidas": "",
-    "prioridad": true
+    "prioridad": true,
+    "publicado_el": "2026-12-18"
   },
   {
     "marca": "Motorola",
@@ -7106,7 +7109,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://comprasmartphone.com/telefonos/honor-magic7-pro",
       "https://computerhoy.20minutos.es/moviles/he-analizado-honor-magic-7-pro-tiene-mejor-camara-he-visto-anos-1435330",
@@ -7118,6 +7121,259 @@
     "descubierto_el": "2026-12-18",
     "verificar": true,
     "etiquetas_pedidas": "",
-    "prioridad": true
+    "prioridad": true,
+    "publicado_el": "2026-12-18"
+  },
+  {
+    "marca": "HMD",
+    "modelo_corto": "Fusion",
+    "busqueda": "HMD Fusion smartphone",
+    "titulo": "HMD Fusion Smartphone 6,56 pulgadas 120Hz, 108 MP, 5000 mAh",
+    "especificaciones": "Smartphone con panel IPS de 6,56 pulgadas, resolución 1080p+ y tasa de refresco de 120 Hz. Incorpora el procesador Snapdragon 7s Gen 2, hasta 12 GB de RAM y 256 GB de almacenamiento. Sistema fotográfico con cámara principal de 108 megapíxeles y cámara frontal de 50 megapíxeles. Batería de 5.000 mAh.",
+    "precio": "209.00€",
+    "fecha_lanzamiento": "",
+    "categoria": "smartphone",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://phonesdata.com/es/smartphones/hmd",
+      "https://androidphoria.com/android-tag/hmd/feed",
+      "https://www.kimovil.com/es/precios-telefonos-hmd",
+      "https://es.shop.hmd.com",
+      "https://www.xatakandroid.com/moviles-android/hmd-skyline-caracteristicas-precio-ficha-tecnica",
+      "https://www.20minutos.es/tecnologia/moviles-dispositivos/hmd-prepara-nuevos-moviles-gama-media-europa_7054546_0.html"
+    ],
+    "descubierto_el": "2026-12-18",
+    "verificar": true,
+    "publicado_el": "2026-12-18"
+  },
+  {
+    "marca": "ZTE",
+    "modelo_corto": "nubia Neo 5",
+    "busqueda": "ZTE nubia Neo 5",
+    "titulo": "ZTE nubia Neo 5 Smartphone Gaming, Pantalla AMOLED 6,8\", IA Gaming, 144Hz",
+    "especificaciones": "Dispositivo de la serie gaming con pantalla AMOLED de 6,8 pulgadas, resolución 1,5K y 144 Hz de refresco. Alcanza un brillo máximo de 4.500 nits. Equipado con batería de doble celda de 6.210 mAh y carga rápida de 45 W en el mercado europeo. Incluye funciones de IA gaming, altavoces estéreo DTS:X Ultra y motor lineal X-Axis. Diseño optimizado para usuarios de la generación Z con iluminación LED personalizable.",
+    "precio": "299.00€",
+    "fecha_lanzamiento": "2026-04",
+    "categoria": "smartphone",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.elperiodico.com/es/mobile-world-congress/20260303/zte-presenta-nueva-serie-nubia-127497418",
+      "https://computerhoy.20minutos.es/moviles/zte-lanza-serie-nubia-neo-5-para-tener-una-consola-gaming-escondida-un-movil_6940676_0.html",
+      "https://cafeconpodcast.com/zte-nubia-air-el-smartphone-mas-delgado",
+      "https://cincodias.elpais.com/smartlife/smartphones/2025-04-30/zte-nubia-focus-2-y-focus-2-ultra-llegan-espana-camara-anillo.html?outputType=amp",
+      "https://www.movilzona.es/moviles/zte",
+      "https://hiraoka.com.pe/blog/post/guia-de-celulares-zte-modelos-caracteristicas-y-precios"
+    ],
+    "descubierto_el": "2026-12-18",
+    "verificar": true,
+    "publicado_el": "2026-12-18"
+  },
+  {
+    "marca": "ZTE",
+    "modelo_corto": "nubia Neo 5 Max",
+    "busqueda": "ZTE nubia Neo 5 Max",
+    "titulo": "ZTE nubia Neo 5 Max Smartphone Gaming, Pantalla 7,5\", 144Hz, IA Gaming",
+    "especificaciones": "Modelo de gran formato con pantalla de 7,5 pulgadas, resolución 1,5K y tasa de refresco de 144 Hz. Brillo máximo de 4.500 nits. Incluye batería de doble celda de 6.210 mAh con carga rápida de 45 W en Europa. Dispone de refrigeración avanzada, altavoces estéreo DTS:X Ultra y motor lineal X-Axis. Orientado a jóvenes gamers con integración de IA para juegos y diseño plano.",
+    "precio": "599.00€",
+    "fecha_lanzamiento": "2026-04",
+    "categoria": "smartphone",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "pendiente",
+    "fuentes": [
+      "https://www.elperiodico.com/es/mobile-world-congress/20260303/zte-presenta-nueva-serie-nubia-127497418",
+      "https://computerhoy.20minutos.es/moviles/zte-lanza-serie-nubia-neo-5-para-tener-una-consola-gaming-escondida-un-movil_6940676_0.html",
+      "https://cafeconpodcast.com/zte-nubia-air-el-smartphone-mas-delgado",
+      "https://cincodias.elpais.com/smartlife/smartphones/2025-04-30/zte-nubia-focus-2-y-focus-2-ultra-llegan-espana-camara-anillo.html?outputType=amp",
+      "https://www.movilzona.es/moviles/zte",
+      "https://hiraoka.com.pe/blog/post/guia-de-celulares-zte-modelos-caracteristicas-y-precios"
+    ],
+    "descubierto_el": "2026-12-18",
+    "verificar": true
+  },
+  {
+    "marca": "ZTE",
+    "modelo_corto": "nubia Air",
+    "busqueda": "ZTE nubia Air",
+    "titulo": "ZTE nubia Air Smartphone Ultradelgado, 6,7mm, AMOLED 6,78\", 5000 mAh",
+    "especificaciones": "Smartphone de diseño ultradelgado con solo 6,7 mm de grosor. Pantalla AMOLED de 6,78 pulgadas, resolución 1224×2720 píxeles (440 PPI), 120 Hz y 4.500 nits de brillo. Protección Corning Gorilla Glass 7i, certificaciones IP68 e IP69 (inmersión 1,5 metros, 30 minutos). Procesador octa-core de 6 nm, 8 GB de RAM física (ampliables a 20 GB virtuales) y 256 GB de almacenamiento. Batería de 5.000 mAh. Resistencia probada de 600.000 pulsaciones y 6.000 caídas.",
+    "precio": "269.00€",
+    "fecha_lanzamiento": "2026-10",
+    "categoria": "smartphone",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "pendiente",
+    "fuentes": [
+      "https://www.elperiodico.com/es/mobile-world-congress/20260303/zte-presenta-nueva-serie-nubia-127497418",
+      "https://computerhoy.20minutos.es/moviles/zte-lanza-serie-nubia-neo-5-para-tener-una-consola-gaming-escondida-un-movil_6940676_0.html",
+      "https://cafeconpodcast.com/zte-nubia-air-el-smartphone-mas-delgado",
+      "https://cincodias.elpais.com/smartlife/smartphones/2025-04-30/zte-nubia-focus-2-y-focus-2-ultra-llegan-espana-camara-anillo.html?outputType=amp",
+      "https://www.movilzona.es/moviles/zte",
+      "https://hiraoka.com.pe/blog/post/guia-de-celulares-zte-modelos-caracteristicas-y-precios"
+    ],
+    "descubierto_el": "2026-12-18",
+    "verificar": true
+  },
+  {
+    "marca": "Huawei",
+    "modelo_corto": "MatePad Air (2026)",
+    "busqueda": "Huawei MatePad Air (2026)",
+    "titulo": "Huawei MatePad Air (2026) Tablet 12\" OLED PaperMatte 8+256GB 144Hz 10100 mAh",
+    "especificaciones": "El Huawei MatePad Air (2026) cuenta con unas dimensiones de 270 x 183 x 5,3 mm y un peso de 509 gramos. Incorpora una pantalla OLED PaperMatte de 12 pulgadas con resolución de 2.800 x 1.840 px, formato 3:2, tasa de refresco de 144 Hz, brillo pico de 1.200 nits y contraste de 2.000.000:1. En su interior integra el procesador Kirin T93C junto a la GPU Maleoon 920, con opciones de memoria de 8 o 12 GB y un almacenamiento interno de 256 GB. Dispone de una cámara trasera de 50 MP con apertura f/1.8 y una cámara frontal de 12 MP con apertura f/2.2. En el apartado de conectividad ofrece Wi-Fi 7 y USB-C 3.1, además de un sistema de sonido con 6 altavoces HUAWEI Sound. La batería cuenta con una capacidad de 10.100 mAh y soporta carga rápida de 66W. Funciona bajo el sistema operativo HarmonyOS 4.3 y es compatible con el M-Pencil de 3ª generación y el Huawei Glide Keyboard.",
+    "precio": "594.00€",
+    "fecha_lanzamiento": "2026-12",
+    "categoria": "tablet",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.kimovil.com/es/donde-comprar-huawei-matepad-air-2026",
+      "https://www.xataka.com/analisis/huawei-matepad-air-2026-analisis-caracteristicas-precio-especificaciones",
+      "https://consumer.huawei.com/co/offer/tyc/T%C3%A9rminos-y-Condiciones-Navidad-26",
+      "https://www.youtube.com/watch?v=PSjcgRvvnbs",
+      "https://www.youtube.com/watch?v=PSjcgRvvnbs&vl=en-US",
+      "https://www.amazon.es/HUAWEI-PaperMatte-Ultran%C3%ADtida-SuperCharge-Bluetooth/dp/B0G48NSKDK"
+    ],
+    "descubierto_el": "2026-12-18",
+    "verificar": true,
+    "publicado_el": "2026-12-18"
+  },
+  {
+    "marca": "OnePlus",
+    "modelo_corto": "Pad",
+    "busqueda": "OnePlus Pad",
+    "titulo": "OnePlus Pad Tablet 11.61\" 144Hz, 8GB RAM, 128GB, MediaTek Dimensity 9000",
+    "especificaciones": "Tablet de alta gama con pantalla IPS LCD de 11,61 pulgadas, resolución de 2800 x 2000 píxeles (296 ppp) y formato 7:5. Ofrece una tasa de refresco de 144 Hz adaptativa en 5 niveles (30, 60, 90, 120 o 144 Hz) y un brillo máximo de 500 nits. Equipada con el procesador MediaTek Dimensity 9000 de ocho núcleos (1 x 3,05 GHz + 3 x 2,85 GHz + 4 x 1,8 GHz), 8 GB de memoria RAM LPDDR5 y 128 GB de almacenamiento interno UFS 3.1 no ampliable. Incluye altavoces estéreo compatibles con Dolby Atmos y soporte para Dolby Vision.",
+    "precio": "499.00€",
+    "fecha_lanzamiento": "",
+    "categoria": "tablet",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.chollometro.com/categorias/oneplus-pad",
+      "https://www.xatakamovil.com/guias-de-compra/mejor-tablet-calidad-precio?render=menu",
+      "https://www.chollometro.com/categorias/oneplus-pad-comentados",
+      "https://www.kimovil.com/es/donde-comprar-oneplus-pad-4",
+      "https://www.xataka.com/tablets/oneplus-pad-2-caracteristicas-precio-ficha-tecnica",
+      "https://www.avpasion.com/puedes-comprar-espana-oneplus-pad-gran-opcion"
+    ],
+    "descubierto_el": "2026-12-18",
+    "verificar": true
+  },
+  {
+    "marca": "OnePlus",
+    "modelo_corto": "Pad 2",
+    "busqueda": "OnePlus Pad 2",
+    "titulo": "OnePlus Pad 2 Tablet 12.1\" 144Hz, Snapdragon 8 Gen 3, 12GB RAM, 256GB",
+    "especificaciones": "Tablet con pantalla IPS LCD de 12,1 pulgadas y resolución 3K de 3000 x 2120 píxeles en formato 7:5. Alcanza un brillo máximo de 900 nits y una tasa de refresco de hasta 144 Hz. Integra el procesador Qualcomm Snapdragon 8 Gen 3, 12 GB de RAM y 256 GB de almacenamiento interno. Cuenta con una batería de 9510 mAh con carga rápida de 67W. Dispone de seis altavoces estéreo, conectividad WiFi y NFC, y funciona con Android 14 y OxygenOS 14.1.",
+    "precio": "549.00€",
+    "fecha_lanzamiento": "",
+    "categoria": "tablet",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.chollometro.com/categorias/oneplus-pad",
+      "https://www.xatakamovil.com/guias-de-compra/mejor-tablet-calidad-precio?render=menu",
+      "https://www.chollometro.com/categorias/oneplus-pad-comentados",
+      "https://www.kimovil.com/es/donde-comprar-oneplus-pad-4",
+      "https://www.xataka.com/tablets/oneplus-pad-2-caracteristicas-precio-ficha-tecnica",
+      "https://www.avpasion.com/puedes-comprar-espana-oneplus-pad-gran-opcion"
+    ],
+    "descubierto_el": "2026-12-18",
+    "verificar": true
+  },
+  {
+    "marca": "Huawei",
+    "modelo_corto": "Watch Fit 4 Pro",
+    "busqueda": "Huawei Watch Fit 4 Pro",
+    "titulo": "Huawei Watch Fit 4 Pro, pantalla zafiro 3000 nits, GPS doble banda, buceo",
+    "especificaciones": "Smartwatch con cuerpo de aluminio y bisel de titanio, protegido por cristal de zafiro. Su pantalla AMOLED de 1,82 pulgadas alcanza un brillo máximo de 3000 nits y una resolución de 480 x 408 píxeles. Pesa 30,4 gramos y tiene un grosor de 9,3 mm. Integra GPS de doble banda, GLONASS, Galileo, QZSS y BeiDou. Ofrece hasta 10 días de autonomía con carga completa en 60 minutos. Incluye modo de buceo hasta 40 metros, resistencia 5 ATM e IP6X, sensor Huawei TruSense con ECG, barómetro y mapas offline. Compatible con Bluetooth 5.2 y WiFi de 2.4 GHz.",
+    "precio": "279.00€",
+    "fecha_lanzamiento": "2025-05",
+    "categoria": "smartwatch",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://androidphoria.com/gadgets/huawei-watch-fit-4-y-fit-4-pro",
+      "https://www.larazon.es/tecnologia-consumo/nuevos-huawei-watch-fit-4-pueden-comprar-espana-caracteristicas-disponibilidad-precios-nuevos-smartwatches-baratos-marca_202505156825cf68176f225ec6228ddf.html",
+      "https://www.xataka.com/relojes-inteligentes/huawei-watch-fit-4-huawei-watch-fit-4-pro-caracteristicas-precio-ficha-tecnica",
+      "https://www.larazon.es/tecnologia-consumo/analisis/huawei-watch-fit-4-pro-analisis-pulsera-que-quiso-ser-reloj-casi-consigue-evoluciona-mas-estilo-precis_2025051868297a54f7f20a10d040df68.html",
+      "https://www.correrunamaraton.com/huawei-watch-fit-4-pro-review",
+      "https://cincodias.elpais.com/smartlife/gadgets/2025-05-16/los-huawei-watch-fit-4-y-fit-4-pro-ya-son-oficiales-caracteristicas-disponibilidad-y-precio.html"
+    ],
+    "descubierto_el": "2026-12-18",
+    "verificar": true,
+    "etiquetas_pedidas": "",
+    "prioridad": true,
+    "publicado_el": "2026-12-18"
+  },
+  {
+    "marca": "Samsung",
+    "modelo_corto": "Galaxy Watch FE",
+    "busqueda": "Samsung Galaxy Watch FE",
+    "titulo": "Samsung Galaxy Watch FE Smartwatch con pantalla Super AMOLED de 1,2 pulgadas, Wear OS y conectividad Bluetooth",
+    "especificaciones": "El Samsung Galaxy Watch FE cuenta con una pantalla Super AMOLED de 1,2 pulgadas con resolución de 396 x 396 píxeles y cristal de zafiro. Integra un procesador Exynos W920 de 2 núcleos a 1,18 GHz, acompañado de 1,5 GB de memoria RAM y 16 GB de almacenamiento interno. Funciona con el sistema operativo Wear OS y una batería de 247 mAh con carga inalámbrica. Su diseño ofrece un peso de 26,6 g o 27 g y unas dimensiones de 39,3 x 40,4 x 9,8 mm. Dispone de conectividad Bluetooth 5.3, Wi-Fi, NFC y GPS, además de resistencia al agua de 50 m / 5 ATM / IP68 y certificación militar. Incorpora múltiples sensores para el seguimiento de la salud y el deporte, incluyendo frecuencia cardiaca, electrocardiograma, oxígeno en sangre, acelerómetro y barómetro.",
+    "precio": "178.80€",
+    "fecha_lanzamiento": "2024-06",
+    "categoria": "smartwatch",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.idealo.es/precios/204465696/samsung-galaxy-watch-fe.html",
+      "https://www.xatakamovil.com/samsung/samsung-galaxy-watch-fe-caracteristicas-precio-ficha-tecnica",
+      "https://www.samsung.com/es/watches/galaxy-watch/galaxy-watch-fe-40mm-black-bt-sm-r861nzkaphe",
+      "https://www.mobile57.com/es/smart-watches/samsung-galaxy-watch-fe-14474",
+      "https://global.techradar.com/es-es/health-fitness/smartwatches/es-oficial-nuevo-samsung-galaxy-watch-fe-asi-es-la-respuesta-de-samsung-al-apple-watch-se",
+      "https://www.ldlc.com/es-es/ficha/PB00627299.html"
+    ],
+    "descubierto_el": "2026-12-18",
+    "verificar": true,
+    "etiquetas_pedidas": "",
+    "prioridad": true,
+    "publicado_el": "2026-12-18"
+  },
+  {
+    "marca": "Samsung",
+    "modelo_corto": "Galaxy Watch Ultra2",
+    "busqueda": "Samsung Galaxy Watch Ultra2",
+    "titulo": "Samsung Galaxy Watch Ultra2, Smartwatch con pantalla de 1,52 pulgadas, 5000 nits, caja de titanio y GPS de doble banda",
+    "especificaciones": "Reloj inteligente con caja de titanio de 47 mm y 10,7 mm de grosor, con un peso de 61,5 g. Cuenta con una pantalla Super AMOLED de 1,52 pulgadas con resolución de 498 x 498 píxeles y un brillo máximo de 5000 nits, protegida por cristal de zafiro. Equipado con el procesador Snapdragon Wear Elite de 3 nm, 2 GB de RAM y 64 GB de almacenamiento. Funciona con Wear OS 7 y la interfaz One UI 9 Watch. Su batería de 800 mAh ofrece hasta 80 horas de uso. Incluye GPS de doble frecuencia L1+L5, Bluetooth 6.0, Wi-Fi, LTE y NFC. Posee resistencia 10 ATM, IP69K, MIL-STD-810H y certificación EN13319 para buceo hasta 40 m. Sensores: BioActive, ECG, temperatura, barómetro y acelerómetro.",
+    "precio": "749.00€",
+    "fecha_lanzamiento": "2026-12",
+    "categoria": "smartwatch",
+    "link_afiliado": "",
+    "asin": "",
+    "imagen": "",
+    "estado": "publicado",
+    "fuentes": [
+      "https://www.samsung.com/es/watches/galaxy-watch-ultra2/buy",
+      "https://www.correrunamaraton.com/comparar/relojes/samsung-galaxy-watch-ultra-2",
+      "https://www.xatakamovil.com/territorio-samsung/samsung-galaxy-watch-ultra2-galaxy-watch9-caracteristicas-precio-ficha-tecnica",
+      "https://www.xataka.com/analisis/samsung-galaxy-watch-ultra2-analisis-caracteristicas-precio-especificaciones",
+      "https://www.samsung.com/es/watches/galaxy-watch/galaxy-watch-ultra2-titanium-silver-lte-sm-l715fzsaeub.html",
+      "https://www.mediamarkt.es/es/product/_smartwatch-samsung-galaxy-watch-ultra-2-lte-47-mm-4g-147-qualcomm-sw6100-64-gb-2-gb-ram-800-mah-wear-os-titanio-gris-1669288.html"
+    ],
+    "descubierto_el": "2026-12-18",
+    "verificar": true,
+    "etiquetas_pedidas": "",
+    "prioridad": true,
+    "publicado_el": "2026-12-18"
   }
 ]

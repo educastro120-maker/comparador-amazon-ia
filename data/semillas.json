@@ -13,5 +13,20 @@
     "fecha": "2026-12-18",
     "modelos_leidos": 20,
     "añadidos": 7
+  },
+  "Top smartwatches económicos (menos de 100€)": {
+    "fecha": "2026-12-18",
+    "modelos_leidos": 16,
+    "añadidos": 4
+  },
+  "Top Smartwatches gama media (entre 100€ y 300€)": {
+    "fecha": "2026-12-18",
+    "modelos_leidos": 11,
+    "añadidos": 1
+  },
+  "Top Smartwatches gama alta (más de 300€)": {
+    "fecha": "2026-12-18",
+    "modelos_leidos": 11,
+    "añadidos": 0
   }
 }
