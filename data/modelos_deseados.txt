@@ -22,5 +22,44 @@
 # --- más vendidos detectados el 17/12/2026 ---
 # no encontrado: tablet | Apple iPad 11 Inch |
 # --- más vendidos detectados el 17/12/2026 ---
-smartwatch | Blackview Kids Smart Watch |
-smartwatch | Blackview Men's Smart Watch |
+# no encontrado: smartwatch | Blackview Kids Smart Watch |
+# no encontrado: smartwatch | Blackview Men's Smart Watch |
+# --- semillas por etiqueta 18/12/2026 ---
+# no encontrado: smartphone | Samsung Galaxy A16 | 
+# no encontrado: smartphone | Motorola Moto G85 | 
+# no encontrado: smartphone | POCO X6 Pro | 
+# hecho: smartphone | Nothing Phone | 
+# no encontrado: smartphone | POCO M8 Pro | 
+# hecho: smartphone | ZTE Blade L9 | 
+# hecho: smartphone | Xiaomi Redmi A5 | 
+# no encontrado: smartphone | Motorola Moto G86 | 
+# hecho: smartphone | Samsung Galaxy A17 | 
+# hecho: smartphone | Redmi 15 | 
+# no encontrado: smartphone | Samsung Galaxy A26 | 
+# no encontrado: smartphone | Vivo V50 Lite | 
+# no encontrado: smartphone | realme 14T | 
+# hecho: smartphone | POCO X7 Pro | 
+# no encontrado: smartphone | Samsung Galaxy A36 | 
+# hecho: smartphone | Motorola Edge 60 Fusion | 
+# hecho: smartphone | Xiaomi Redmi Note 15 | 
+# no encontrado: smartphone | Samsung Galaxy A56 | 
+# no encontrado: smartphone | Samsung Galaxy A57 | 
+# hecho: smartphone | Honor Magic7 Lite | 
+# no encontrado: smartphone | Oppo Reno13 FS | 
+# hecho: smartphone | Redmi Note 14 Pro+ | 
+# no encontrado: smartphone | OPPO Reno 14 | 
+# no encontrado: smartphone | Xiaomi Redmi Note 15 Pro | 
+# hecho: smartphone | Google Pixel 8A | 
+# no encontrado: smartphone | Samsung Galaxy A55 | 
+# hecho: smartphone | Realme 16 Pro | 
+# hecho: smartphone | Redmagic 11 Air | 
+# hecho: smartphone | ZTE Nubia Neo 5 GT | 
+# hecho: smartphone | Honor Magic 8 Lite | 
+# no encontrado: smartphone | Oppo Reno16 F | 
+# hecho: smartphone | iPhone 18 Pro | 
+# hecho: smartphone | iPhone 17 Pro | 
+# hecho: smartphone | Huawei Mate X7 | 
+# hecho: smartphone | Motorola Signature | 
+# hecho: smartphone | iPhone 17 Pro Max | 
+# hecho: smartphone | Xiaomi 15 Pro | 
+# hecho: smartphone | Honor Magic 7 Pro | 

@@ -1,13 +1,20 @@
 {
   "smartphone": {
-    "actualizado": "2026-12-17",
-    "fuente": "androidpremium.es",
-    "url": "https://androidpremium.es/moviles-mas-vendidos-espana-amazon-2026",
-    "fecha": "2026-10-06",
+    "actualizado": "2026-12-18",
+    "fuente": "NETZWELT",
+    "url": "https://www.netzwelt.de/vergleich/smartphone-bestseller-amazon-dezember-test.html",
+    "fecha": "2026-12-02",
     "posiciones": {
-      "google-pixel-10a": 3,
-      "alcatel-tmax-10": 11,
-      "xiaomi-xiaomi-17": 12
+      "apple-iphone-17": 1,
+      "google-pixel-10a": 2,
+      "apple-iphone-18-pro": 3,
+      "google-pixel-11-pro": 4,
+      "samsung-galaxy-a17-5g": 5,
+      "samsung-galaxy-s26": 6,
+      "google-pixel-11-pro-xl": 7,
+      "apple-iphone-17e": 8,
+      "samsung-galaxy-a57-5g": 9,
+      "samsung-galaxy-s26-ultra": 10
     }
   },
   "smartwatch": {

@@ -1,0 +1,17 @@
+{
+  "Top Smartphones económicos (menos de 200€)": {
+    "fecha": "2026-12-18",
+    "modelos_leidos": 35,
+    "añadidos": 17
+  },
+  "Top Smartphones gama media (entre 200€ y 500€)": {
+    "fecha": "2026-12-18",
+    "modelos_leidos": 34,
+    "añadidos": 14
+  },
+  "Top smartphones gama alta (más de 500€)": {
+    "fecha": "2026-12-18",
+    "modelos_leidos": 20,
+    "añadidos": 7
+  }
+}
