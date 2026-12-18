@@ -93,6 +93,14 @@ jobs:
       - name: Instalar dependencias
         run: pip install requests google-genai
 
+      - name: 0) Semillas por etiqueta (busca modelos nuevos por tema y los apunta en modelos_deseados.txt)
+        if: ${{ (github.event.inputs.descubrir || 'si') != 'no' }}
+        timeout-minutes: 10
+        continue-on-error: true
+        env:
+          SEMILLAS_POR_EJECUCION: "3"
+        run: python semillas_etiquetas.py
+
       - name: 1) Descubrir productos nuevos (Tavily + Gemini, gratis)
         if: ${{ (github.event.inputs.descubrir || 'si') != 'no' }}
         timeout-minutes: 25
