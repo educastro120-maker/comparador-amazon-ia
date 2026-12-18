@@ -420,7 +420,7 @@ def buscar_modelos_deseados(hoy, estado, cola, publicados, ids_conocidos, limite
             encontrado = False
             # Solo vale el MISMO modelo: contiene todas las palabras pedidas y no añade una variante (XL, Pro, Ultra, Plus...)
             # que tú no pediste. Primero los más parecidos (menos palabras de más en el nombre del modelo).
-            VARIANTES = {"xl", "pro", "ultra", "plus", "max", "mini", "fold", "flip", "fe", "lite", "se", "air", "edge", "neo", "gt", "turbo", "prime", "active", "classic", "ultimate", "5g", "4g"}
+            VARIANTES = {"xl", "pro", "ultra", "plus", "max", "mini", "fold", "flip", "fe", "lite", "se", "air", "edge", "neo", "gt", "turbo", "prime", "active", "classic", "ultimate"}   # 5G/4G/LTE no cuentan como variante: casi todos los móviles actuales son 5G
             pedidas = set(fichas)
             candidatos = []
             for p in productos:
