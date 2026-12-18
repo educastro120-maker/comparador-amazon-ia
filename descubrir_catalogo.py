@@ -217,7 +217,7 @@ def _creditos_por_busqueda():
     return 2 if TAVILY_PROFUNDIDAD == "advanced" else 1
 
 
-def buscar_tavily(consulta, estado, reciente=None):
+def buscar_tavily(consulta, estado, reciente=None, dominios=None):
     """Una búsqueda. Devuelve la lista de resultados [{title, url, content}]. Lanza SinCupo si ya no se puede."""
     mes = date.today().strftime("%Y-%m")
     uso = estado.setdefault("tavily", {})
@@ -232,6 +232,8 @@ def buscar_tavily(consulta, estado, reciente=None):
         cuerpo["chunks_per_source"] = 3
     if reciente:   # «week» / «month»: solo páginas publicadas en ese periodo (si tu plan no lo admite, se repite sin él)
         cuerpo["time_range"] = reciente
+    if dominios:   # solo estas webs (p. ej. las españolas)
+        cuerpo["include_domains"] = list(dominios)
     cabeceras = {"Authorization": f"Bearer {TAVILY_API_KEY}", "Content-Type": "application/json"}
     r = None
     for intento in (1, 2):
