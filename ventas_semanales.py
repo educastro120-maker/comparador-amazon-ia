@@ -64,7 +64,7 @@ def anadir_deseados(cat, nombres):
         n = re.sub(r"\s+", " ", n).strip()
         n = re.sub(r"\b\d+\s?\+(?=\s|$)|\b(Inch|Pulgadas)\b", "", n, flags=re.I)   # «4+128», «11 Inch»: configuraciones, no el nombre del modelo
         n = re.sub(r"\s+", " ", n).strip()
-        if len(n.split()) < 2 or dc.slugify(n) in conocido or len(nuevas) >= 8:
+        if len(n.split()) < 2 or not re.search(r"\d", n) or dc.slugify(n) in conocido or len(nuevas) >= 8:
             continue
         if n.split()[0].lower() not in MARCAS_FIABLES:
             continue   # marcas desconocidas o genéricas: no se crean entradas
@@ -135,12 +135,6 @@ def main():
             ultima = date.fromisoformat(previo.get("actualizado", "2000-01-01"))
         except ValueError:
             ultima = date(2000, 1, 1)
-        if not FORZAR and hoy - ultima < timedelta(days=6):
-            print(f"⏭️ [{cat}] ranking de ventas actualizado el {ultima:%d/%m/%Y}: no toca todavía.")
-            continue
-        if sum(1 for r in registro.values() if isinstance(r, dict) and str(r.get("categoria", "")).lower() == cat and r.get("post_id")) < 3:
-            print(f"⏭️ [{cat}] todavía hay muy pocas entradas.")
-            continue
         d = cfg["descripcion"]
         manual = leer_manual(cat)
         if manual:
@@ -157,6 +151,13 @@ def main():
                 dc.guardar_json(RUTA_VENTAS, ventas)
                 print(f"   ✅ [{cat}] guardado.")
             continue
+        if not FORZAR and hoy - ultima < timedelta(days=6):
+            print(f"⏭️ [{cat}] ranking de ventas actualizado el {ultima:%d/%m/%Y}: no toca todavía.")
+            continue
+        if sum(1 for r in registro.values() if isinstance(r, dict) and str(r.get("categoria", "")).lower() == cat and r.get("post_id")) < 3:
+            print(f"⏭️ [{cat}] todavía hay muy pocas entradas.")
+            continue
+        d = cfg["descripcion"]
         print(f"\n📈 [{cat}] Buscando el ranking de más vendidos de {d}...")
         textos = []
         try:
