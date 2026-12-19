@@ -53,12 +53,14 @@ def tema(e):
 
 def pedir_modelos(descripcion, tema_txt, contexto):
     hoy = date.today().strftime("%d/%m/%Y")
+    limite = (date.today().replace(day=1) - __import__("datetime").timedelta(days=396)).strftime("%Y-%m")
     prompt = f"""Hoy es {hoy}. Tienes TEXTO ENCONTRADO EN INTERNET sobre: «{tema_txt}» ({descripcion}).
-Usa EXCLUSIVAMENTE ese texto; no uses tu memoria. Extrae los modelos CONCRETOS (marca + modelo, sin memoria ni color) que los artículos
-recomiendan o destacan para ese tema, SOLO lanzados en los últimos 12 meses (desde {(date.today().replace(day=1) - __import__('datetime').timedelta(days=365)).strftime('%m/%Y')}); descarta cualquier modelo anterior aunque aparezca en el texto, y que estén a la venta en España, sin duplicados, máximo {POR_ETIQUETA}. Si el texto no da
-modelos concretos, devuelve la lista vacía.
+Usa EXCLUSIVAMENTE ese texto; no uses tu memoria. Extrae los modelos CONCRETOS (marca + modelo con su número o versión exacta, sin memoria ni color)
+que los artículos recomiendan o destacan para ese tema, a la venta en España, sin duplicados, máximo {POR_ETIQUETA}.
+Para cada uno indica su fecha de lanzamiento (AAAA-MM) según el texto; si el texto no la da, pon la que conozcas con seguridad o "" si dudas.
+Solo interesan modelos lanzados desde {limite}. No pongas líneas genéricas sin modelo (p. ej. «Nothing Phone»). Si no hay modelos concretos, lista vacía.
 
-Responde ÚNICAMENTE con JSON: {{"modelos": ["Marca Modelo", ...]}}
+Responde ÚNICAMENTE con JSON: {{"modelos": [{{"modelo": "Marca Modelo", "lanzamiento": "AAAA-MM"}}]}}
 
 TEXTO ENCONTRADO:
 {contexto}"""
@@ -68,7 +70,16 @@ TEXTO ENCONTRADO:
                                                   config=types.GenerateContentConfig(response_mime_type="application/json", temperature=0.0, max_output_tokens=4096))
             d = dc.json_desde_texto(r.text)
             if isinstance(d, dict):
-                return [str(x) for x in d.get("modelos", []) if x]
+                out = []
+                for x in d.get("modelos", []):
+                    nombre, fecha = (x.get("modelo"), str(x.get("lanzamiento", ""))[:7]) if isinstance(x, dict) else (x, "")
+                    if not nombre:
+                        continue
+                    if not re.match(r"^\d{4}-\d{2}$", fecha) or fecha < limite:   # sin fecha fiable o anterior al límite: fuera
+                        print(f"   ⏭️ Descartado «{nombre}»: lanzamiento {fecha or 'desconocido'} (solo desde {limite}).")
+                        continue
+                    out.append(str(nombre))
+                return out
         except Exception as err:
             print(f"   ⚠️ Fallo con {modelo}: {type(err).__name__} -> {str(err)[:140]}")
     return []
@@ -133,7 +144,7 @@ def main():
         añadidas = 0
         for m in modelos:
             n = limpiar_nombre(m)
-            if len(n.split()) < 2 or n.split()[0].lower() not in MARCAS_FIABLES or añadidas >= POR_ETIQUETA:
+            if len(n.split()) < 2 or not re.search(r"\d", n) or n.split()[0].lower() not in MARCAS_FIABLES or añadidas >= POR_ETIQUETA:
                 continue
             if emparejar(n, registro, cat) or dc.slugify(n) in conocido:
                 continue
