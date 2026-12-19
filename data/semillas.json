@@ -28,5 +28,20 @@
     "fecha": "2026-12-18",
     "modelos_leidos": 11,
     "añadidos": 0
+  },
+  "Top 10 smartphones con mejor cámara": {
+    "fecha": "2026-12-19",
+    "modelos_leidos": 29,
+    "añadidos": 9
+  },
+  "Top 10 Smartphones calidad-precio": {
+    "fecha": "2026-12-19",
+    "modelos_leidos": 30,
+    "añadidos": 17
+  },
+  "Top 10 smartwatches calidad-precio": {
+    "fecha": "2026-12-19",
+    "modelos_leidos": 20,
+    "añadidos": 1
   }
 }
