@@ -1,71 +1,24 @@
 # Formato: categoria | Marca Modelo | etiquetas
-# hecho: tablet | Realme Pad 2 | compactas
-# hecho: tablet | Realme Pad 3 | compactas
-# no encontrado: tablet | Apple iPad Pro 13" (M5, Wi-Fi + Cellular) | sim
-# no encontrado: tablet | Samsung Galaxy Tab S12 Ultra 5G | sim
-# hecho: tablet | Apple iPad Air 11" (M4, Wi-Fi + Cellular) | sim
-# no encontrado: tablet | Samsung Galaxy Tab S11 5G | sim
-# hecho: tablet | Apple iPad mini (2026, OLED, Wi-Fi + Cellular) | sim
-# hecho: tablet | Samsung Galaxy Tab S10 FE 5G | sim
-# hecho: tablet | Xiaomi Redmi Pad 2 Pro 5G | sim
-# hecho: tablet | OnePlus Pad Go 2 5G | sim
-# hecho: tablet | Samsung Galaxy Tab A11+ 5G | sim
-# hecho: tablet | Lenovo ThinkTab X11 5G | sim
+tablet | Apple iPad Pro 13" (M5, Wi-Fi + Cellular) | sim
+tablet | Samsung Galaxy Tab S12 Ultra 5G | sim
+
 # --- más vendidos detectados el 17/12/2026 ---
-# hecho: smartphone | POCO C81 Pro 4+ |
-# no encontrado: smartphone | REDMI Note 17 6+ |
-# hecho: smartphone | REDMI Note 15 Pro+ |
-# hecho: smartphone | iPhone 14 |
-# no encontrado: smartphone | REDMI Note 17 Pro |
-# no encontrado: smartphone | REDMI Note 17 Pro MAX |
-# no encontrado: smartphone | Funker C200 |
+smartphone | REDMI Note 17 Pro MAX |
+
 # --- más vendidos detectados el 17/12/2026 ---
-# no encontrado: tablet | Apple iPad 11 Inch |
+tablet | Apple iPad 11 Inch |
+
 # --- más vendidos detectados el 17/12/2026 ---
-# no encontrado: smartwatch | Blackview Kids Smart Watch |
-# no encontrado: smartwatch | Blackview Men's Smart Watch |
+smartwatch | Blackview Kids Smart Watch |
+smartwatch | Blackview Men's Smart Watch |
+
 # --- semillas por etiqueta 18/12/2026 ---
-# no encontrado: smartphone | Samsung Galaxy A16 | 
-# no encontrado: smartphone | Motorola Moto G85 | 
-# no encontrado: smartphone | POCO X6 Pro | 
-# hecho: smartphone | Nothing Phone | 
-# no encontrado: smartphone | POCO M8 Pro | 
-# hecho: smartphone | ZTE Blade L9 | 
-# hecho: smartphone | Xiaomi Redmi A5 | 
-# no encontrado: smartphone | Motorola Moto G86 | 
-# hecho: smartphone | Samsung Galaxy A17 | 
-# hecho: smartphone | Redmi 15 | 
-# no encontrado: smartphone | Samsung Galaxy A26 | 
-# no encontrado: smartphone | Vivo V50 Lite | 
-# no encontrado: smartphone | realme 14T | 
-# hecho: smartphone | POCO X7 Pro | 
-# no encontrado: smartphone | Samsung Galaxy A36 | 
-# hecho: smartphone | Motorola Edge 60 Fusion | 
-# hecho: smartphone | Xiaomi Redmi Note 15 | 
-# no encontrado: smartphone | Samsung Galaxy A56 | 
-# no encontrado: smartphone | Samsung Galaxy A57 | 
-# hecho: smartphone | Honor Magic7 Lite | 
-# no encontrado: smartphone | Oppo Reno13 FS | 
-# hecho: smartphone | Redmi Note 14 Pro+ | 
-# no encontrado: smartphone | OPPO Reno 14 | 
-# no encontrado: smartphone | Xiaomi Redmi Note 15 Pro | 
-# hecho: smartphone | Google Pixel 8A | 
-# no encontrado: smartphone | Samsung Galaxy A55 | 
-# hecho: smartphone | Realme 16 Pro | 
-# hecho: smartphone | Redmagic 11 Air | 
-# hecho: smartphone | ZTE Nubia Neo 5 GT | 
-# hecho: smartphone | Honor Magic 8 Lite | 
-# no encontrado: smartphone | Oppo Reno16 F | 
-# hecho: smartphone | iPhone 18 Pro | 
-# hecho: smartphone | iPhone 17 Pro | 
-# hecho: smartphone | Huawei Mate X7 | 
-# hecho: smartphone | Motorola Signature | 
-# hecho: smartphone | iPhone 17 Pro Max | 
-# hecho: smartphone | Xiaomi 15 Pro | 
-# hecho: smartphone | Honor Magic 7 Pro | 
+smartphone | Motorola Moto G85 | 
+smartphone | POCO X6 Pro | 
+Smartphone | Vivo V50 Lite | 
+smartphone | Oppo Reno13 FS | 
+smartphone | OPPO Reno 14 | 
+smartphone | Samsung Galaxy A55 | 
+smartphone | Oppo Reno16 F | 
 # --- semillas por etiqueta 18/12/2026 ---
-# hecho: smartwatch | Huawei Watch Fit 4 Pro | 
-# hecho: smartwatch | Google Pixel Watch 4 | 
-# hecho: smartwatch | Samsung Galaxy Watch FE | 
-# hecho: smartwatch | Samsung Galaxy Watch Ultra2 | 
-# no encontrado: smartwatch | Garmin Fenix 8 Pro | 
+smartwatch | Garmin Fenix 8 Pro | 
