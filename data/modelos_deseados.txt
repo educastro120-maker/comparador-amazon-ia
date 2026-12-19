@@ -50,3 +50,13 @@
 # hecho: smartphone | Samsung Galaxy A27 | 
 # hecho: smartphone | Vivo V70 | 
 # hecho: smartwatch | Google Pixel Watch 4 | 
+# --- más vendidos detectados el 19/12/2026 ---
+smartphone | POCO C95 Pro |
+smartphone | Xiaomi Redmi Note 15 Pro+ |
+smartphone | Samsung Galaxy A18 |
+# --- más vendidos detectados el 19/12/2026 ---
+tablet | Lenovo Tab 10.1" |
+tablet | TECLAST P50T |
+tablet | Amazon Alexa Tablet 8 |
+tablet | Amazon Kids Tablet 11 |
+tablet | TECLAST T65 |

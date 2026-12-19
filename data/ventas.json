@@ -1,46 +1,48 @@
 {
   "smartphone": {
-    "actualizado": "2026-12-18",
-    "fuente": "NETZWELT",
-    "url": "https://www.netzwelt.de/vergleich/smartphone-bestseller-amazon-dezember-test.html",
-    "fecha": "2026-12-02",
+    "actualizado": "2026-12-19",
+    "fuente": "Amazon.es (ranking manual)",
+    "url": "",
+    "fecha": "2026-12-19",
     "posiciones": {
-      "apple-iphone-17": 1,
-      "google-pixel-10a": 2,
-      "apple-iphone-18-pro": 3,
-      "google-pixel-11-pro": 4,
-      "samsung-galaxy-a17-5g": 5,
-      "samsung-galaxy-s26": 6,
-      "google-pixel-11-pro-xl": 7,
-      "apple-iphone-17e": 8,
-      "samsung-galaxy-a57-5g": 9,
-      "samsung-galaxy-s26-ultra": 10
+      "poco-c81-pro": 1,
+      "xiaomi-redmi-note-17": 2,
+      "google-pixel-10a": 3,
+      "xiaomi-xiaomi-17": 4,
+      "apple-iphone-18-pro": 7,
+      "poco-x8-pro": 8,
+      "xiaomi-17-pro": 9
     }
   },
   "smartwatch": {
-    "actualizado": "2026-12-17",
-    "fuente": "Amazon.es Best Sellers: The most popular items in Smartwatches",
-    "url": "https://www.amazon.es/-/en/gp/bestsellers/electronics/3457446031",
-    "fecha": "",
+    "actualizado": "2026-12-19",
+    "fuente": "Amazon.es (ranking manual)",
+    "url": "",
+    "fecha": "2026-12-19",
     "posiciones": {
-      "apple-watch-se-3": 5,
-      "garmin-vivoactive-6": 7,
-      "amazfit-active-max": 8,
-      "amazfit-active-2": 10
+      "xiaomi-redmi-watch-6-active": 1,
+      "xiaomi-redmi-watch-6-lite": 2,
+      "apple-watch-se-3": 3,
+      "amazfit-active-2": 4,
+      "garmin-vivoactive-6": 5,
+      "garmin-vivoactive-5": 6,
+      "amazfit-active-max": 7,
+      "amazfit-bip-max": 8,
+      "xiaomi-redmi-watch-6": 9,
+      "amazfit-active-3-premium": 10
     }
   },
   "tablet": {
-    "actualizado": "2026-12-15",
-    "fuente": "Euribor.com.es",
-    "url": "https://www.euribor.com.es/2026/12/12/mejores-tablets-calidad-precio",
-    "fecha": "2026-12-12",
+    "actualizado": "2026-12-19",
+    "fuente": "Amazon.es (ranking manual)",
+    "url": "",
+    "fecha": "2026-12-19",
     "posiciones": {
-      "xiaomi-redmi-pad-2": 1,
-      "xiaomi-pad-7": 3,
-      "samsung-galaxy-tab-s10-fe": 4,
-      "lenovo-idea-tab": 5,
-      "samsung-galaxy-tab-a11": 6,
-      "oneplus-pad-3": 7
+      "apple-ipad-11-a16": 1,
+      "samsung-galaxy-tab-a11": 2,
+      "apple-ipad-air-m4": 5,
+      "xiaomi-redmi-pad-2": 6,
+      "lenovo-idea-tab": 7
     }
   }
 }

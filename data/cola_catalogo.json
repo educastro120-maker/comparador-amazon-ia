@@ -7211,7 +7211,7 @@
     "link_afiliado": "",
     "asin": "",
     "imagen": "",
-    "estado": "pendiente",
+    "estado": "publicado",
     "fuentes": [
       "https://www.elperiodico.com/es/mobile-world-congress/20260303/zte-presenta-nueva-serie-nubia-127497418",
       "https://computerhoy.20minutos.es/moviles/zte-lanza-serie-nubia-neo-5-para-tener-una-consola-gaming-escondida-un-movil_6940676_0.html",
@@ -7221,7 +7221,8 @@
       "https://hiraoka.com.pe/blog/post/guia-de-celulares-zte-modelos-caracteristicas-y-precios"
     ],
     "descubierto_el": "2026-12-18",
-    "verificar": true
+    "verificar": true,
+    "publicado_el": "2026-12-19"
   },
   {
     "marca": "Huawei",

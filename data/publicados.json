@@ -9022,7 +9022,13 @@
     "badge": "EXCELENCIA EN GAMA MEDIA",
     "puntuacion": 9.1,
     "fecha": "2026-12-19",
-    "fecha_lanzamiento": "2024-00"
+    "fecha_lanzamiento": "2024-00",
+    "video_id": "Ggx6UxNnApY",
+    "video_titulo": "NO COMPRES el moto g85 sin ver este video",
+    "video_canal": "Isa Marcial",
+    "video_fecha": "2026-12-19",
+    "video_estado": "auto",
+    "video_posicion": "final"
   },
   "poco-x6-pro": {
     "categoria": "smartphone",
@@ -9040,7 +9046,13 @@
     "badge": "BEST SELLER RENDIMIENTO GAMING",
     "puntuacion": 9.4,
     "fecha": "2026-12-19",
-    "fecha_lanzamiento": "2024-01"
+    "fecha_lanzamiento": "2024-01",
+    "video_id": "sGET0sy4xYs",
+    "video_titulo": "LO MEJOR y PEOR!🤔Xiaomi POCO X6 PRO 5G | REVIEW tras 60 DÍAS",
+    "video_canal": "eSavants",
+    "video_fecha": "2026-12-19",
+    "video_estado": "auto",
+    "video_posicion": "final"
   },
   "vivo-v50-lite-5g": {
     "categoria": "smartphone",
@@ -9058,7 +9070,13 @@
     "badge": "BATERÍA GIGANTE Y CARGA ULTRA RÁPIDA",
     "puntuacion": 9.1,
     "fecha": "2026-12-19",
-    "fecha_lanzamiento": "2025-04"
+    "fecha_lanzamiento": "2025-04",
+    "video_id": "7hND-UY4GzE",
+    "video_titulo": "VIVO V50 LITE | Review en Español",
+    "video_canal": "Carlos Vassan",
+    "video_fecha": "2026-12-19",
+    "video_estado": "auto",
+    "video_posicion": "final"
   },
   "oppo-reno13-fs-5g": {
     "categoria": "smartphone",
@@ -9076,7 +9094,9 @@
     "badge": "POTENCIA Y BATERÍA EXTREMA",
     "puntuacion": 9.4,
     "fecha": "2026-12-19",
-    "fecha_lanzamiento": ""
+    "fecha_lanzamiento": "",
+    "video_estado": "sin_resultado",
+    "video_intento": "2026-12-19"
   },
   "samsung-galaxy-a55-5g": {
     "categoria": "smartphone",
@@ -9094,7 +9114,13 @@
     "badge": "EXCELENCIA EN GAMA MEDIA",
     "puntuacion": 9.4,
     "fecha": "2026-12-19",
-    "fecha_lanzamiento": "2024-03"
+    "fecha_lanzamiento": "2024-03",
+    "video_id": "l5q4aILNUrU",
+    "video_titulo": "Lo admito: ES BUENO | Galaxy A55 Review",
+    "video_canal": "Domingo Gomes",
+    "video_fecha": "2026-12-19",
+    "video_estado": "auto",
+    "video_posicion": "final"
   },
   "oppo-reno16-f": {
     "categoria": "smartphone",
@@ -9112,7 +9138,9 @@
     "badge": "MÁXIMA RESISTENCIA Y BATERÍA EXTREMA",
     "puntuacion": 9.4,
     "fecha": "2026-12-19",
-    "fecha_lanzamiento": "2026-06"
+    "fecha_lanzamiento": "2026-06",
+    "video_estado": "sin_resultado",
+    "video_intento": "2026-12-19"
   },
   "google-pixel-9-pro": {
     "categoria": "smartphone",
@@ -9130,7 +9158,13 @@
     "badge": "REFERENCIA EN GEMA Y FOTOGRAFÍA MÓVIL",
     "puntuacion": 9.4,
     "fecha": "2026-12-19",
-    "fecha_lanzamiento": "2024-08"
+    "fecha_lanzamiento": "2024-08",
+    "video_id": "DB8crHGqvp4",
+    "video_titulo": "DURAS PRUEBAS del PIXEL 9 PRO!!!!!!! Anna contenta, yo muy loco...",
+    "video_canal": "Tecnonauta",
+    "video_fecha": "2026-12-19",
+    "video_estado": "auto",
+    "video_posicion": "final"
   },
   "apple-iphone-16-plus": {
     "categoria": "smartphone",
@@ -9148,7 +9182,13 @@
     "badge": "PANTALLA XXL Y POTENCIA ABSOLUTA",
     "puntuacion": 9.4,
     "fecha": "2026-12-19",
-    "fecha_lanzamiento": "2024-09"
+    "fecha_lanzamiento": "2024-09",
+    "video_id": "rC4Qyd5lXkI",
+    "video_titulo": "iPhone 16 y 16 Plus REVIEW!! Un AÑO PERDIDO",
+    "video_canal": "Topes de Gama",
+    "video_fecha": "2026-12-19",
+    "video_estado": "auto",
+    "video_posicion": "final"
   },
   "google-pixel-10-pro": {
     "categoria": "smartphone",
@@ -9166,7 +9206,13 @@
     "badge": "IA Y FOTOGRAFÍA MÓVIL DE ÚLTIMA GENERACIÓN",
     "puntuacion": 9.4,
     "fecha": "2026-12-19",
-    "fecha_lanzamiento": "2025-08"
+    "fecha_lanzamiento": "2025-08",
+    "video_id": "72YtwEDzspw",
+    "video_titulo": "ESPECTACULAR!!! Pixel 10 Pro XL REVIEW",
+    "video_canal": "Topes de Gama",
+    "video_fecha": "2026-12-19",
+    "video_estado": "auto",
+    "video_posicion": "final"
   },
   "xiaomi-15-ultra": {
     "categoria": "smartphone",
@@ -9403,5 +9449,29 @@
     "fecha_lanzamiento": "2025-09",
     "video_estado": "sin_resultado",
     "video_intento": "2026-12-19"
+  },
+  "zte-nubia-air": {
+    "categoria": "smartphone",
+    "marca": "ZTE",
+    "modelo": "nubia Air",
+    "titulo": "ZTE nubia Air Smartphone Ultradelgado, 6,7mm, AMOLED 6,78\", 5000 mAh",
+    "url_post": "https://topcomparador.es/?p=3723",
+    "post_id": 3723,
+    "link_afiliado": "https://www.amazon.es/s?k=ZTE+nubia+Air&tag=topcomparad00-21",
+    "tiene_link_corto": false,
+    "precio": "269.00€",
+    "imagen": "",
+    "tiene_imagen": false,
+    "resumen": "El ZTE nubia Air redefine los estándares de la gama media al combinar un perfil extraordinariamente ultradelgado de tan solo 6,7 milímetros con una robustez estructural sobresaliente, avalada por certificaciones IP68 e IP69 contra inmersión y chorros de agua a alta presión. Su magnífica pantalla AMOLED de 6,78 pulgadas deslumbra con resolución 1224×2720 píxeles, 120 Hz de fluidez y un pico de bril",
+    "badge": "MÁXIMA FINAZA Y RESISTENCIA",
+    "puntuacion": 9.2,
+    "fecha": "2026-12-19",
+    "fecha_lanzamiento": "2026-10",
+    "video_id": "HMwDfZvt4yE",
+    "video_titulo": "4 Veces más barato que el iPhone AIR! Nubia Air REVIEW",
+    "video_canal": "Topes de Gama",
+    "video_fecha": "2026-12-19",
+    "video_estado": "auto",
+    "video_posicion": "final"
   }
 }
