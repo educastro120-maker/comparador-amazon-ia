@@ -197,7 +197,7 @@ def titulos_publicados_en_wp():
     return titulos
 
 
-PALABRAS_VARIANTE = {"pro", "plus", "ultra", "max", "lite", "classic", "fe", "mini", "se", "air", "neo", "turbo", "edge", "fold", "flip", "gt", "active", "xl", "prime", "ultimate"}
+PALABRAS_VARIANTE = {"pro", "plus", "ultra", "max", "lite", "classic", "fe", "mini", "se", "air", "neo", "turbo", "edge", "fold", "flip", "gt", "active", "xl", "prime", "ultimate", "f", "fs"}
 RUTA_YA_CREADOS = os.path.join(CARPETA_DATOS, "ya_creados.txt")   # TÚ: lista de productos que ya tienen entrada (uno por línea)
 
 
@@ -514,11 +514,13 @@ def estimar_precio_para_etiqueta(producto, ficha):
         d = llamar_gemini_con_respaldo(
             f"Indica el precio de venta habitual en España, en euros, de {producto['marca']} {producto['modelo_corto']} (versión base) "
             f"según estos datos: {ficha[:1500]}. Responde SOLO con JSON: {{\"precio_eur\": numero o null}}. "
-            "Si no estás seguro, pon null; no inventes.")
+            "Da tu mejor estimación aproximada del precio de lanzamiento en España (basta para saber si es económico, medio o de gama alta); "
+            "pon null solo si no conoces el modelo.")
         v = etiquetado.a_numero((d or {}).get("precio_eur")) if isinstance(d, dict) else None
         if v and 20 <= v <= 5000:
             print(f"   💶 Sin precio en el catálogo: se estima ~{v:g} € solo para elegir la etiqueta de gama (no se publica).")
             return f"{v:g} €"
+        print("   ⚠️ La IA no pudo estimar el precio: esta entrada no llevará etiqueta de gama (ponla a mano si quieres).")
     except Exception as err:
         print(f"   ⚠️ No se pudo estimar el precio: {err}")
     return producto["precio"]
