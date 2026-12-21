@@ -1,9 +1,9 @@
 {
   "smartphone": {
-    "actualizado": "2026-12-20",
+    "actualizado": "2026-12-21",
     "fuente": "Amazon.es (ranking manual)",
     "url": "",
-    "fecha": "2026-12-20",
+    "fecha": "2026-12-21",
     "posiciones": {
       "poco-c81-pro": 1,
       "xiaomi-redmi-note-17": 2,
@@ -15,10 +15,10 @@
     }
   },
   "smartwatch": {
-    "actualizado": "2026-12-20",
+    "actualizado": "2026-12-21",
     "fuente": "Amazon.es (ranking manual)",
     "url": "",
-    "fecha": "2026-12-20",
+    "fecha": "2026-12-21",
     "posiciones": {
       "xiaomi-redmi-watch-6-active": 1,
       "xiaomi-redmi-watch-6-lite": 2,
@@ -33,10 +33,10 @@
     }
   },
   "tablet": {
-    "actualizado": "2026-12-20",
+    "actualizado": "2026-12-21",
     "fuente": "Amazon.es (ranking manual)",
     "url": "",
-    "fecha": "2026-12-20",
+    "fecha": "2026-12-21",
     "posiciones": {
       "apple-ipad-11-a16": 1,
       "samsung-galaxy-tab-a11": 2,
