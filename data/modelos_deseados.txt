@@ -1,21 +1,21 @@
 # Formato: categoria | Marca Modelo | etiquetas
-# no encontrado: tablet | Samsung Galaxy Tab S12 Ultra 5G | sim
+tablet | Samsung Galaxy Tab S12 Ultra | sim
 
 
 
 # --- más vendidos detectados el 17/12/2026 ---
-# no encontrado: tablet | Apple iPad 11 Inch |
+tablet | Apple iPad 11 Inch |
 
 # --- más vendidos detectados el 17/12/2026 ---
-# no encontrado: smartwatch | Blackview Kids Smart Watch |
-# no encontrado: smartwatch | Blackview Men's Smart Watch |
+smartwatch | Blackview Kids Smart Watch |
+smartwatch | Blackview Men's Smart Watch |
 
 # --- semillas por etiqueta 18/12/2026 ---
-# no encontrado: smartphone | Xiaomi 16T Pro | 
-# no encontrado: smartphone | RealMe GT 7 SE | 
-# no encontrado: smartphone | Motorola Edge 70 Neo | 
-# no encontrado: smartphone | Honor 110 | 
-# no encontrado: smartphone | Oppo Reno 14 Pro | 
+smartphone | Xiaomi 16T Pro | 
+smartphone | RealMe GT 7 SE | 
+smartphone | Motorola Edge 70 Neo | 
+smartphone | Honor 110 | 
+smartphone | Oppo Reno 14 Pro | 
 # --- más vendidos detectados el 19/12/2026 ---
 smartphone | POCO C95 Pro |
 smartphone | Xiaomi Redmi Note 15 Pro+ |
