@@ -1,24 +1,25 @@
 {
   "smartphone": {
-    "actualizado": "2026-12-31",
+    "actualizado": "2027-01-01",
     "fuente": "Amazon.es (ranking manual)",
     "url": "",
-    "fecha": "2026-12-31",
+    "fecha": "2027-01-01",
     "posiciones": {
       "poco-c81-pro": 1,
       "xiaomi-redmi-note-17": 2,
       "google-pixel-10a": 3,
       "xiaomi-xiaomi-17": 4,
+      "poco-c95-pro": 5,
       "apple-iphone-18-pro": 7,
       "poco-x8-pro": 8,
       "xiaomi-17-pro": 9
     }
   },
   "smartwatch": {
-    "actualizado": "2026-12-31",
+    "actualizado": "2027-01-01",
     "fuente": "Amazon.es (ranking manual)",
     "url": "",
-    "fecha": "2026-12-31",
+    "fecha": "2027-01-01",
     "posiciones": {
       "xiaomi-redmi-watch-6-active": 1,
       "xiaomi-redmi-watch-6-lite": 2,
@@ -33,16 +34,19 @@
     }
   },
   "tablet": {
-    "actualizado": "2026-12-31",
+    "actualizado": "2027-01-01",
     "fuente": "Amazon.es (ranking manual)",
     "url": "",
-    "fecha": "2026-12-31",
+    "fecha": "2027-01-01",
     "posiciones": {
       "apple-ipad-11-a16": 1,
       "samsung-galaxy-tab-a11": 2,
+      "lenovo-tab-10-1": 3,
       "apple-ipad-air-m4": 5,
       "xiaomi-redmi-pad-2": 6,
-      "lenovo-idea-tab": 7
+      "lenovo-idea-tab": 7,
+      "amazon-alexa-tablet-8": 8,
+      "amazon-kids-tablet-11": 9
     }
   }
 }

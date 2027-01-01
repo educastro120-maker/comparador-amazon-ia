@@ -2,17 +2,20 @@
 
 
 # --- más vendidos detectados el 19/12/2026 ---
-smartphone | POCO C95 Pro |
-smartphone | Xiaomi Redmi Note 15 Pro+ |
-smartphone | Samsung Galaxy A18 |
-Smartphone | Vivo S70 | novedades, gama-media, camara
-Smartphone | Vivo S70 Pro | novedades, gama-alta, camara
-Smartphone | Vivo V80 FE | novedades, gama-media, calidad-precio
-Smartphone | iQOO 16 | novedades, gama-alta, gaming, potencia, bateria-larga
-Smartphone | iQOO 16s | novedades, gama-alta, calidad-precio, bateria-larga
+# hecho: smartphone | POCO C95 Pro |
+# hecho: smartphone | Xiaomi Redmi Note 15 Pro+ |
+# hecho: smartphone | Samsung Galaxy A18 |
+# hecho: Smartphone | Vivo S70 | novedades, gama-media, camara
+# hecho: Smartphone | Vivo S70 Pro | novedades, gama-alta, camara
+# no encontrado: Smartphone | Vivo V80 FE | novedades, gama-media, calidad-precio
+# no encontrado: Smartphone | iQOO 16 | novedades, gama-alta, gaming, potencia, bateria-larga
+# hecho: Smartphone | iQOO 16s | novedades, gama-alta, calidad-precio, bateria-larga
 
 # --- más vendidos detectados el 19/12/2026 ---
-tablet | Lenovo Tab 10.1" |
-tablet | Amazon Alexa Tablet 8 | 
-tablet | Amazon Kids Tablet 11 | niños
-tablet | Samsung Galaxy Tab S12 Ultra | sim
+# hecho: tablet | Lenovo Tab 10.1" |
+# hecho: tablet | Amazon Alexa Tablet 8 | 
+# hecho: tablet | Amazon Kids Tablet 11 | niños
+# hecho: tablet | Samsung Galaxy Tab S12 Ultra | sim
+# --- más vendidos detectados el 01/01/2027 ---
+tablet | TECLAST P50T |
+tablet | TECLAST T65 |
