@@ -1,23 +1,18 @@
 # Formato: categoria | Marca Modelo | etiquetas
-tablet | Samsung Galaxy Tab S12 Ultra | sim
 
-# --- más vendidos detectados el 17/12/2026 ---
-smartwatch | Blackview Kids Smart Watch |
-smartwatch | Blackview Men's Smart Watch |
 
-# --- semillas por etiqueta 18/12/2026 ---
-smartphone | Xiaomi 16T Pro | 
-smartphone | RealMe GT 7 SE | 
-smartphone | Motorola Edge 70 Neo | 
-smartphone | Honor 110 | 
-smartphone | Oppo Reno 14 Pro | 
 # --- más vendidos detectados el 19/12/2026 ---
 smartphone | POCO C95 Pro |
 smartphone | Xiaomi Redmi Note 15 Pro+ |
 smartphone | Samsung Galaxy A18 |
+Smartphone | Vivo S70 | novedades, gama-media, camara
+Smartphone | Vivo S70 Pro | novedades, gama-alta, camara
+Smartphone | Vivo V80 FE | novedades, gama-media, calidad-precio
+Smartphone | iQOO 16 | novedades, gama-alta, gaming, potencia, bateria-larga
+Smartphone | iQOO 16s | novedades, gama-alta, calidad-precio, bateria-larga
+
 # --- más vendidos detectados el 19/12/2026 ---
 tablet | Lenovo Tab 10.1" |
-tablet | TECLAST P50T |
-tablet | Amazon Alexa Tablet 8 |
-tablet | Amazon Kids Tablet 11 |
-tablet | TECLAST T65 |
+tablet | Amazon Alexa Tablet 8 | 
+tablet | Amazon Kids Tablet 11 | niños
+tablet | Samsung Galaxy Tab S12 Ultra | sim
