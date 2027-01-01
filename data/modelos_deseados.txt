@@ -1,11 +1,6 @@
 # Formato: categoria | Marca Modelo | etiquetas
 tablet | Samsung Galaxy Tab S12 Ultra | sim
 
-
-
-# --- más vendidos detectados el 17/12/2026 ---
-tablet | Apple iPad 11 Inch |
-
 # --- más vendidos detectados el 17/12/2026 ---
 smartwatch | Blackview Kids Smart Watch |
 smartwatch | Blackview Men's Smart Watch |
