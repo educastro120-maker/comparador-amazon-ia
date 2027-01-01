@@ -17,5 +17,14 @@
 # hecho: tablet | Amazon Kids Tablet 11 | niños
 # hecho: tablet | Samsung Galaxy Tab S12 Ultra | sim
 # --- más vendidos detectados el 01/01/2027 ---
-tablet | TECLAST P50T |
-tablet | TECLAST T65 |
+# no encontrado: tablet | TECLAST P50T |
+# hecho: tablet | TECLAST T65 |
+# --- semillas por etiqueta 01/01/2027 ---
+# no encontrado: smartphone | Honor Magic9 | 
+# no encontrado: smartphone | OPPO Find X9s Pro | 
+# hecho: smartphone | POCO F9 Ultra | 
+# hecho: smartphone | Huawei Mate 90 Pro Max | 
+# hecho: smartphone | Huawei Mate 90 RS Ultimate Design | 
+# hecho: smartphone | POCO F9 Pro | 
+# no encontrado: smartphone | vivo X500 | 
+# no encontrado: smartphone | vivo X300s | 

@@ -63,5 +63,20 @@
     "fecha": "2027-01-01",
     "modelos_leidos": 0,
     "añadidos": 0
+  },
+  "Top 10 Smartphones con mejor batería": {
+    "fecha": "2027-01-01",
+    "modelos_leidos": 11,
+    "añadidos": 8
+  },
+  "Top 10 Smartphones para jugar": {
+    "fecha": "2027-01-01",
+    "modelos_leidos": 0,
+    "añadidos": 0
+  },
+  "Top 10 Smartphones con mejor pantalla": {
+    "fecha": "2027-01-01",
+    "modelos_leidos": 12,
+    "añadidos": 0
   }
 }
