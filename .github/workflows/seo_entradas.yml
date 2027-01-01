@@ -1,0 +1,40 @@
+name: SEO de entradas existentes (Rank Math)
+
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "prueba (no toca nada) o si (aplica)"
+        default: "prueba"
+      lote:
+        description: "Cuántas entradas (un número, o todas)"
+        default: "20"
+      ids:
+        description: "Opcional: IDs de entrada separados por coma"
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: robot-topcomparador
+  cancel-in-progress: false
+
+jobs:
+  seo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      WP_URL: ${{ secrets.WP_URL }}
+      WP_USER: ${{ secrets.WP_USER }}
+      WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+      SEO_MODO: ${{ github.event.inputs.modo }}
+      LOTE: ${{ github.event.inputs.lote }}
+      IDS: ${{ github.event.inputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests
+      - run: python seo_entradas.py
