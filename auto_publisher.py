@@ -937,6 +937,12 @@ def procesar_y_publicar(producto):
             "spec_cuerpo": str(s.get('construccion', []))
         })
 
+    try:   # título SEO corto, descripción y palabra clave para Rank Math (si WordPress no los admite, se ignoran)
+        import seo_meta
+        meta_payload.update(seo_meta.seo_para(producto["marca"], producto["modelo_corto"], categoria_str))
+    except Exception as err:
+        print(f"   ⚠️ No se pudo preparar el SEO de la entrada: {err}")
+
     wp_endpoint = f"{WP_URL}/wp-json/wp/v2/posts"
     payload = {
         "title": f"Análisis y Opinión: {producto['titulo']}",
