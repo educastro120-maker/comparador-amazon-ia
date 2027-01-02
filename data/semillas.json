@@ -78,5 +78,20 @@
     "fecha": "2027-01-01",
     "modelos_leidos": 12,
     "añadidos": 0
+  },
+  "Top 10 Smartphones compactos": {
+    "fecha": "2027-01-02",
+    "modelos_leidos": 3,
+    "añadidos": 3
+  },
+  "Top 10 Smartphones plegables": {
+    "fecha": "2027-01-02",
+    "modelos_leidos": 1,
+    "añadidos": 1
+  },
+  "Top 10 Smartphones para mayores": {
+    "fecha": "2027-01-02",
+    "modelos_leidos": 0,
+    "añadidos": 0
   }
 }

@@ -28,3 +28,8 @@
 # hecho: smartphone | POCO F9 Pro | 
 # no encontrado: smartphone | vivo X500 | 
 # no encontrado: smartphone | vivo X300s | 
+# --- semillas por etiqueta 02/01/2027 ---
+# hecho: smartphone | Motorola Razr 2026 | 
+# no encontrado: smartphone | Xiaomi 18 | 
+# hecho: smartphone | Motorola Edge 2026 | 
+# hecho: smartphone | Motorola Razr Flex 27 | plegables

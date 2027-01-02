@@ -1,19 +1,19 @@
 {
   "smartphone": {
-    "indice": 102,
+    "indice": 104,
     "fallos": 0,
     "vueltas": 5,
-    "ultima_ejecucion": "2027-01-01"
+    "ultima_ejecucion": "2027-01-02"
   },
   "tavily": {
     "mes": "2027-01",
-    "creditos": 76
+    "creditos": 100
   },
   "smartwatch": {
-    "indice": 38,
+    "indice": 39,
     "fallos": 0,
     "vueltas": 1,
-    "ultima_ejecucion": "2027-01-01"
+    "ultima_ejecucion": "2027-01-02"
   },
   "smartphone:economica": {
     "indice": 31,
@@ -58,10 +58,10 @@
     "ultima_ejecucion": "2026-12-06"
   },
   "tablet": {
-    "indice": 30,
+    "indice": 32,
     "fallos": 0,
     "vueltas": 1,
-    "ultima_ejecucion": "2027-01-01"
+    "ultima_ejecucion": "2027-01-02"
   },
   "tablets": {
     "indice": 2,
